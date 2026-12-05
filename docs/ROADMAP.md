@@ -1,0 +1,6 @@
+# Roadmap
+1. Completed: historical residual placement and fixed loop studies; two-block exhaustive standard-backward 3,000-step search; six-transform × 28-route pilot and targeted followup.
+2. Pending: complete 617 three-block routes and 19,069 four-block routes under the frozen 3,000-step protocol. GPU/device change is a new protocol; record kernel, precision, clocks, seeds, compute.
+3. Factorial gradient research: select finite gain grids, componentwise and tokenwise RMS transforms, true vs modified adjoints, clipping and optimizer controls, forward sensitivity and intervention. Test >10 independent seeds; no test reuse for selection.
+4. Causal ablations: short-only, long-only, long branch removed before retraining, equal total work and equal active parameters. Tasks requiring depth and independent positive controls.
+5. Compression: compare shared to untied models at matched accuracy/work, then language modeling. Report failures, time, memory and FLOPs, never infer compression from removing parameter-free residual adds.

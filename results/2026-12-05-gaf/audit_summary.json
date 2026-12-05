@@ -1,0 +1,82 @@
+{
+  "scope": {
+    "pilot": {
+      "jobs": 336,
+      "updates": 50400,
+      "training_seconds_median": 1.0514101735000168,
+      "training_seconds_range": [
+        0.9201463979999858,
+        1.9457254110000122
+      ],
+      "test_models": 12,
+      "width": 32,
+      "batch": 16,
+      "parameters": 26592
+    },
+    "followup": {
+      "jobs": 28,
+      "updates": 42000,
+      "training_seconds_median": 27.580786325499986,
+      "training_seconds_range": [
+        8.288518484000065,
+        28.714617013999998
+      ],
+      "test_models": 28,
+      "width": 64,
+      "batch": 32,
+      "parameters": 102336
+    },
+    "confirm": {
+      "jobs": 6,
+      "updates": 9000,
+      "training_seconds_median": 26.643331210500037,
+      "training_seconds_range": [
+        26.04440407000004,
+        27.395000722999953
+      ],
+      "test_models": 6,
+      "width": 64,
+      "batch": 32,
+      "parameters": 102336
+    }
+  },
+  "audit": {
+    "pilot": {
+      "jobs_complete": 336,
+      "paired_initial_hashes": true,
+      "paired_training_stream_hashes": true,
+      "test_weights_hashes_and_accuracy_recomputed": 12,
+      "nonfinite_failures": 0
+    },
+    "followup": {
+      "jobs_complete": 28,
+      "paired_initial_hashes": true,
+      "paired_training_stream_hashes": true,
+      "test_weights_hashes_and_accuracy_recomputed": 28,
+      "nonfinite_failures": 0
+    },
+    "confirm": {
+      "jobs_complete": 6,
+      "paired_initial_hashes": true,
+      "paired_training_stream_hashes": true,
+      "test_weights_hashes_and_accuracy_recomputed": 6,
+      "nonfinite_failures": 0
+    }
+  },
+  "new_completed_training_runs": 370,
+  "new_optimizer_updates": 101400,
+  "original_3000_step_route_search": {
+    "enumerated": 19714,
+    "completed_topologies": 28,
+    "pending_candidate_jobs": 39372,
+    "pending_controls": 4
+  },
+  "prior_studies_reported_runs": {
+    "2026-11-24": 153,
+    "2026-12-02": 62,
+    "2026-12-05-routes": 58
+  },
+  "test_scope": "12 pilot winners selected by validation; all 28 followup runs; all 6 independently seeded paired checks",
+  "actual_hardware": "AMD EPYC 9V74, reported 2596.15 MHz (not fixed), 4 CPU workers, torch 2.10.0+cpu, numpy 2.3.5, Python 3.13.5, FP32 SDPA",
+  "metadata_caveat": "Imported hardware() reports batch=32 even for pilot; authoritative job.batch is 16 for pilot, 32 otherwise. Probe = first 8 actual train batches, not full training stream. Shallow A contains an unused B in saved model. CPU graph branches executed sequentially."
+}

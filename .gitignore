@@ -1,0 +1,7 @@
+__pycache__/
+*.pt
+*.npz
+route_search/runs/
+route_search/gaf/
+route_search/jobs.jsonl
+route_search/residual_free_routes_19714.jsonl

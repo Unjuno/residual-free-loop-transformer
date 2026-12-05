@@ -1,0 +1,146 @@
+{
+  "jobs": [
+    {
+      "id": "M2-b52f03374e1dae52df92_identity_addition_s6103",
+      "route_id": "M2-b52f03374e1dae52df92",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6103,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "gaf/confirm",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "M2-b52f03374e1dae52df92_gain2_addition_s6103",
+      "route_id": "M2-b52f03374e1dae52df92",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6103,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "gaf/confirm",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "M2-b52f03374e1dae52df92_identity_addition_s6104",
+      "route_id": "M2-b52f03374e1dae52df92",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6104,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "gaf/confirm",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "M2-b52f03374e1dae52df92_gain2_addition_s6104",
+      "route_id": "M2-b52f03374e1dae52df92",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6104,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "gaf/confirm",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "M2-b52f03374e1dae52df92_identity_addition_s6105",
+      "route_id": "M2-b52f03374e1dae52df92",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6105,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "gaf/confirm",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "M2-b52f03374e1dae52df92_gain2_addition_s6105",
+      "route_id": "M2-b52f03374e1dae52df92",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6105,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "gaf/confirm",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    }
+  ],
+  "test_seed": 2026120607,
+  "test_id_n": 2048,
+  "test_ood_n": 1536,
+  "analysis": "All 3 paired seeds, no exclusions. Descriptive support threshold: gain2 OOD improvement >5 percentage points in all 3 pairs, both variants ID accuracy >=95% in all pairs. This is not a powered confirmatory significance test."
+}

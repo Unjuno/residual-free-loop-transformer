@@ -1,20 +1,18 @@
 # Residual-Free Loop Transformer (RFLT)
 
-Public research project / 残差接続なしの計算経路と勾配伝播の研究.
+Public research: residual-free forward computation routes and backward-only gradient transformations. 日本語の研究報告と再現コードを公開する。
 
-## Objective
-Study when Transformers can learn without identity residual connections. Separate (A) finite exhaustive search over serial, parallel and recurrent computation routes and (B) backward-only gradient transport transforms, then test their interaction. Weight sharing and compression are separate endpoints. No input reinjection or identity bypass in candidate forward graphs; residual controls are explicitly labeled.
+## Current findings (2026-12-05 JST)
+- Earlier fixed-budget route search: 19,714 enumerated, 28 fully trained (58 runs including controls). A residual-free parallel model attained 100% on synthetic tasks. Long-branch necessity not established.
+- New **370** completed runs (336 exhaustive 150-step pilot; 28 full-width 1,500-step followups; 6 independent seed checks). In a new seed, residual-free serial ABAB remained at 6.01% memory accuracy for all six transforms, while A / BAB reached >=99.85%; shallow A alone achieved 100%.
+- Addition OOD: gain2 improved seed6102 from 63.15% to 95.70%; independently 2 seeds improved and 1 worsened. The prespecified descriptive support criterion failed. No general claim of gradient amplification, recurrence necessity, compression or LLM superiority.
+- 39,372 candidate runs and four controls remain in the original 3,000-step route protocol. No ongoing background job.
 
-## Evidence before this revision
-- A finite stagewise grammar yielded 19,714 routes (28 with two physical blocks, 617 with three, 19,069 with four; each block used twice).
-- The complete two-block route set was trained for 3,000 updates on two synthetic tasks, plus two residual controls: 58 runs, one seed (6100). Selected residual-free models achieved 100% held-out accuracy on both tasks; the plain serial ABAB memory baseline scored 6.08%.
-- Removing the long recurrent branch of one successful memory model preserved 100% accuracy on 64 diagnostic examples. This does not establish that recurrence improved training. OOD Mod4 accuracy of the selected model was 56.77%.
-- Results are limited to synthetic tasks and one training seed. The larger route families and language-model compression remain unverified.
+## Evidence and reproduction
+- [Latest report (Japanese)](results/2026-12-05-gaf/REPORT_JA.md)
+- [All 370 new runs](results/2026-12-05-gaf/all_runs.csv), [audit](results/2026-12-05-gaf/audit_summary.json)
+- [Original 28-route results](history/2026-12-05-routes/RESULTS_2026-12-05.md), [all original 58 runs](history/2026-12-05-routes/summary_n2.csv)
+- [December 2 gradient study](history/loop_gradient_report_2026-12-02.md), [November 24 study](history/loop_residual_experiment_report_2026-11-24.md), [November 21 historical literature review](history/looped_transformer_causal_review_2026-11-21.md)
+- [Research roadmap](docs/ROADMAP.md), [claim ledger](docs/CLAIMS.md), [reproduction](docs/REPRODUCIBILITY.md).
 
-## New research track
-A backward-only transform changes the input adjoint of each block visit, without changing its forward computation. Such a transformed adjoint need not be the exact gradient of the original scalar objective. Compare standard backward, constant gains, sign-preserving nonlinear transforms and bounded adaptive RMS restoration under paired initialization/data streams. Separate gradient magnitude from direction, and log actual loss, held-out accuracy and clipping.
-
-## Scope
-A finite enumeration is not a proof about arbitrary graphs. Parallel graph branches are executed serially in the CPU reference implementation. No claim of speedup, universal removal of residuals, or language-model compression is established. Full source, raw evidence, audit and new experiments are being organized as versioned research snapshots; only recorded completed runs count as evidence.
-
-研究の成功条件・反証条件・失敗例を保存し、未実施の試験を完了扱いしない。
+Forward candidates use no residual or input reinjection; all parallel branches are transformed before arithmetic-mean merge. The finite stagewise enumeration is not an enumeration of arbitrary graphs. Gradient transforms are custom adjoints, not necessarily exact gradients. CPU branches are executed sequentially. The large binary checkpoint archives are retained separately, not committed to Git. Historic 11/24 raw checkpoints were not recovered in this revision. Original route JSONL can be regenerated from the exact enumerator and verified against the locked SHA256. Historical references have not been reverified in this revision.
