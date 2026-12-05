@@ -1,0 +1,61 @@
+{
+  "protocol": {
+    "version": "route-discovery-v1",
+    "client_date": "2026-12-05",
+    "discovery_seed": 6100,
+    "tasks": [
+      "memory",
+      "addition"
+    ],
+    "steps": 3000,
+    "batch": 32,
+    "dim": 64,
+    "heads": 4,
+    "expansion": 4,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "warmup": 100,
+    "gradient_clip_norm": 1.0,
+    "dtype": "float32",
+    "dropout": 0,
+    "threads_per_worker": 1,
+    "train_rng_base": 700000,
+    "validation_seed": 2026120501,
+    "validation_n": 2048,
+    "train_probe_first_batches": 32,
+    "validation_log_every": 500,
+    "checkpoint_every": 500,
+    "test_policy": "No test generation during training; stage selection lock required.",
+    "selection": [
+      "validation_accuracy_desc",
+      "validation_loss_asc",
+      "max_serial_depth_asc",
+      "route_id_asc"
+    ],
+    "early_stopping": "No performance stopping. Nonfinite loss/grad is a numerical failure.",
+    "merge": "arithmetic_mean_of_transformed_outputs",
+    "residuals": false,
+    "input_reinjection": false,
+    "auxiliary_loss": false,
+    "backward": "full_standard_BPTT",
+    "scope": "stagewise serial-of-parallel-nonempty-serial-branches, each block exactly twice"
+  },
+  "job_count": 39434,
+  "discovery_job_count": 39428,
+  "control_job_count": 6,
+  "discovery_updates": 118284000,
+  "source_sha256": {
+    "train_routes.py": "3868f5d5358c0e128f249b6a6dd5d4f12faea1181579a340dc7f80589be60e97",
+    "route_model.py": "642bb124efbc126af740e77e9f3465d36a20d7d3ca8e8dcbcdcad09518254b17",
+    "base/experiment.py": "e32424acb9163677698ec1b810122e12cdc349d32e314aaa786e652de7ab6340",
+    "base/addition_run.py": "3911fa297c716e76b93cc57eadfe554678e47e5b006fc432c70c546a8ed4b183"
+  },
+  "manifest_sha256": "297a4744f93acde8e39f1da8afd61eb942133a8f68d201403266f46973c8d6a7",
+  "jobs_sha256": "6c6897428e5282c59da2f46f76d79882a217a53e37f81d373a59b07c5eb113e2"
+}
