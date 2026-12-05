@@ -1,0 +1,1592 @@
+{
+  "status": "completed",
+  "client_date": "2026-12-05",
+  "blocks": 2,
+  "seed": 6100,
+  "completed_candidate_runs": 56,
+  "completed_control_runs": 2,
+  "candidate_selection_changed": false,
+  "test_generated_or_models_evaluated_by_this_script": false,
+  "interpretation": "Descriptive single-seed discovery; no confirmatory PASS or seed-robustness claim.",
+  "selection_lock_sha256": "1abd9ed3a40c2bfc6257883d4ef34e325252deae668d48a7dd5cf1b726503b4d",
+  "selected_results": [
+    {
+      "task": "memory",
+      "role": "primary",
+      "job_id": "M2-bd6d617e29d8dd02d8c4_memory_s6100",
+      "route_id": "M2-bd6d617e29d8dd02d8c4",
+      "stages": [
+        [
+          "A",
+          "AB",
+          "B"
+        ]
+      ],
+      "notation": "(A|AB|B)",
+      "has_path_revisit": false,
+      "duplicate_branch": false,
+      "min_serial_depth": 1,
+      "max_serial_depth": 2,
+      "residual_control": false,
+      "parameters": 102336,
+      "train_probe": {
+        "n": 1024,
+        "correct": 1024,
+        "accuracy": 1.0,
+        "loss": 6.590182601939887e-05,
+        "by_count": {
+          "1": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 6.590182601939887e-05
+          }
+        }
+      },
+      "validation": {
+        "n": 2048,
+        "correct": 2048,
+        "accuracy": 1.0,
+        "loss": 6.64542822050862e-05,
+        "by_count": {
+          "1": {
+            "n": 2048,
+            "accuracy": 1.0,
+            "loss": 6.64542822050862e-05
+          }
+        }
+      },
+      "test_id": {
+        "n": 4096,
+        "correct": 4096,
+        "accuracy": 1.0,
+        "loss": 6.640634819632396e-05,
+        "by_count": {
+          "1": {
+            "n": 4096,
+            "accuracy": 1.0,
+            "loss": 6.640634819632396e-05,
+            "correct": 4096,
+            "accuracy_ci95_wilson": [
+              0.9990630225926348,
+              0.9999999999999999
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.9990630225926348,
+          0.9999999999999999
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_ood": null,
+      "test_difference_vs_serial_percentage_points": 93.9208984375,
+      "test_difference_vs_residual_percentage_points": 0.0,
+      "descriptive_test_accuracy_ge95": true,
+      "status": "EXPLORATORY_SINGLE_SEED_NOT_CONFIRMATORY_PASS"
+    },
+    {
+      "task": "memory",
+      "role": "secondary",
+      "job_id": "M2-b52f03374e1dae52df92_memory_s6100",
+      "route_id": "M2-b52f03374e1dae52df92",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "notation": "(A|BAB)",
+      "has_path_revisit": true,
+      "duplicate_branch": false,
+      "min_serial_depth": 1,
+      "max_serial_depth": 3,
+      "residual_control": false,
+      "parameters": 102336,
+      "train_probe": {
+        "n": 1024,
+        "correct": 1024,
+        "accuracy": 1.0,
+        "loss": 0.00013665560982190073,
+        "by_count": {
+          "1": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 0.00013665560982190073
+          }
+        }
+      },
+      "validation": {
+        "n": 2048,
+        "correct": 2048,
+        "accuracy": 1.0,
+        "loss": 0.00013956888869870454,
+        "by_count": {
+          "1": {
+            "n": 2048,
+            "accuracy": 1.0,
+            "loss": 0.00013956888869870454
+          }
+        }
+      },
+      "test_id": {
+        "n": 4096,
+        "correct": 4096,
+        "accuracy": 1.0,
+        "loss": 0.00013855096767656505,
+        "by_count": {
+          "1": {
+            "n": 4096,
+            "accuracy": 1.0,
+            "loss": 0.00013855096767656505,
+            "correct": 4096,
+            "accuracy_ci95_wilson": [
+              0.9990630225926348,
+              0.9999999999999999
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.9990630225926348,
+          0.9999999999999999
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_ood": null,
+      "test_difference_vs_serial_percentage_points": 93.9208984375,
+      "test_difference_vs_residual_percentage_points": 0.0,
+      "descriptive_test_accuracy_ge95": true,
+      "status": "EXPLORATORY_SINGLE_SEED_NOT_CONFIRMATORY_PASS"
+    },
+    {
+      "task": "memory",
+      "role": "serial",
+      "job_id": "M2-0dea90f3247f41837467_memory_s6100",
+      "route_id": "M2-0dea90f3247f41837467",
+      "stages": [
+        [
+          "ABAB"
+        ]
+      ],
+      "notation": "(ABAB)",
+      "has_path_revisit": true,
+      "duplicate_branch": false,
+      "min_serial_depth": 4,
+      "max_serial_depth": 4,
+      "residual_control": false,
+      "parameters": 102336,
+      "train_probe": {
+        "n": 1024,
+        "correct": 64,
+        "accuracy": 0.0625,
+        "loss": 2.7795944213867188,
+        "by_count": {
+          "1": {
+            "n": 1024,
+            "accuracy": 0.0625,
+            "loss": 2.7795944213867188
+          }
+        }
+      },
+      "validation": {
+        "n": 2048,
+        "correct": 125,
+        "accuracy": 0.06103515625,
+        "loss": 2.78037166595459,
+        "by_count": {
+          "1": {
+            "n": 2048,
+            "accuracy": 0.06103515625,
+            "loss": 2.78037166595459
+          }
+        }
+      },
+      "test_id": {
+        "n": 4096,
+        "correct": 249,
+        "accuracy": 0.060791015625,
+        "loss": 2.7788522243499756,
+        "by_count": {
+          "1": {
+            "n": 4096,
+            "accuracy": 0.060791015625,
+            "loss": 2.7788522243499756,
+            "correct": 249,
+            "accuracy_ci95_wilson": [
+              0.05387680089594814,
+              0.06852828814499423
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.05387680089594814,
+          0.06852828814499423
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_ood": null,
+      "test_difference_vs_serial_percentage_points": 0.0,
+      "test_difference_vs_residual_percentage_points": -93.9208984375,
+      "descriptive_test_accuracy_ge95": false,
+      "status": "EXPLORATORY_SINGLE_SEED_NOT_CONFIRMATORY_PASS"
+    },
+    {
+      "task": "memory",
+      "role": "residual",
+      "job_id": "CTRL-residual-M2_memory_s6100",
+      "route_id": "CTRL-residual-M2",
+      "stages": [
+        [
+          "ABAB"
+        ]
+      ],
+      "notation": "(ABAB)",
+      "has_path_revisit": true,
+      "duplicate_branch": false,
+      "min_serial_depth": 4,
+      "max_serial_depth": 4,
+      "residual_control": true,
+      "parameters": 102336,
+      "train_probe": {
+        "n": 1024,
+        "correct": 1024,
+        "accuracy": 1.0,
+        "loss": 0.00021847078460268676,
+        "by_count": {
+          "1": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 0.00021847078460268676
+          }
+        }
+      },
+      "validation": {
+        "n": 2048,
+        "correct": 2048,
+        "accuracy": 1.0,
+        "loss": 0.0002167126804124564,
+        "by_count": {
+          "1": {
+            "n": 2048,
+            "accuracy": 1.0,
+            "loss": 0.0002167126804124564
+          }
+        }
+      },
+      "test_id": {
+        "n": 4096,
+        "correct": 4096,
+        "accuracy": 1.0,
+        "loss": 0.00021822411508765072,
+        "by_count": {
+          "1": {
+            "n": 4096,
+            "accuracy": 1.0,
+            "loss": 0.00021822411508765072,
+            "correct": 4096,
+            "accuracy_ci95_wilson": [
+              0.9990630225926348,
+              0.9999999999999999
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.9990630225926348,
+          0.9999999999999999
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_ood": null,
+      "test_difference_vs_serial_percentage_points": 93.9208984375,
+      "test_difference_vs_residual_percentage_points": 0.0,
+      "descriptive_test_accuracy_ge95": true,
+      "status": "EXPLORATORY_SINGLE_SEED_NOT_CONFIRMATORY_PASS"
+    },
+    {
+      "task": "addition",
+      "role": "primary",
+      "job_id": "M2-af22b47802516506ec11_addition_s6100",
+      "route_id": "M2-af22b47802516506ec11",
+      "stages": [
+        [
+          "A"
+        ],
+        [
+          "A",
+          "BB"
+        ]
+      ],
+      "notation": "(A) -> (A|BB)",
+      "has_path_revisit": true,
+      "duplicate_branch": false,
+      "min_serial_depth": 2,
+      "max_serial_depth": 3,
+      "residual_control": false,
+      "parameters": 102336,
+      "train_probe": {
+        "n": 1024,
+        "correct": 1024,
+        "accuracy": 1.0,
+        "loss": 2.715875962167047e-05,
+        "by_count": {
+          "1": {
+            "n": 259,
+            "accuracy": 1.0,
+            "loss": 1.4391073818842415e-05
+          },
+          "2": {
+            "n": 264,
+            "accuracy": 1.0,
+            "loss": 1.8055516193271615e-05
+          },
+          "3": {
+            "n": 245,
+            "accuracy": 1.0,
+            "loss": 2.8666248908848502e-05
+          },
+          "4": {
+            "n": 256,
+            "accuracy": 1.0,
+            "loss": 4.802106923307292e-05
+          }
+        }
+      },
+      "validation": {
+        "n": 2048,
+        "correct": 2048,
+        "accuracy": 1.0,
+        "loss": 2.7231530111748725e-05,
+        "by_count": {
+          "1": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 1.4829100109636784e-05
+          },
+          "2": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 1.7795075109461322e-05
+          },
+          "3": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 2.5807608835748397e-05
+          },
+          "4": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 5.049433093518019e-05
+          }
+        }
+      },
+      "test_id": {
+        "n": 4096,
+        "correct": 4096,
+        "accuracy": 1.0,
+        "loss": 2.758803566393908e-05,
+        "by_count": {
+          "1": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 1.4336670574266464e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "2": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 1.834803697420284e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "3": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 2.6336079827160574e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "4": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 5.133135709911585e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.9990630225926348,
+          0.9999999999999999
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_ood": {
+        "n": 3072,
+        "correct": 1744,
+        "accuracy": 0.5677083333333334,
+        "loss": 2.4787323474884033,
+        "by_count": {
+          "5": {
+            "n": 1024,
+            "accuracy": 0.7919921875,
+            "loss": 1.217271327972412,
+            "correct": 811,
+            "accuracy_ci95_wilson": [
+              0.7660635646781272,
+              0.8157382247594406
+            ]
+          },
+          "6": {
+            "n": 1024,
+            "accuracy": 0.5302734375,
+            "loss": 2.517021417617798,
+            "correct": 543,
+            "accuracy_ci95_wilson": [
+              0.4996490077871503,
+              0.5606715790776142
+            ]
+          },
+          "7": {
+            "n": 1024,
+            "accuracy": 0.380859375,
+            "loss": 3.701904296875,
+            "correct": 390,
+            "accuracy_ci95_wilson": [
+              0.35161460715102355,
+              0.410994696155387
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.5501163474860074,
+          0.5851311955260108
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_difference_vs_serial_percentage_points": 3.3935546875,
+      "test_difference_vs_residual_percentage_points": 0.0,
+      "descriptive_test_accuracy_ge95": true,
+      "status": "EXPLORATORY_SINGLE_SEED_NOT_CONFIRMATORY_PASS"
+    },
+    {
+      "task": "addition",
+      "role": "secondary",
+      "job_id": "M2-af22b47802516506ec11_addition_s6100",
+      "route_id": "M2-af22b47802516506ec11",
+      "stages": [
+        [
+          "A"
+        ],
+        [
+          "A",
+          "BB"
+        ]
+      ],
+      "notation": "(A) -> (A|BB)",
+      "has_path_revisit": true,
+      "duplicate_branch": false,
+      "min_serial_depth": 2,
+      "max_serial_depth": 3,
+      "residual_control": false,
+      "parameters": 102336,
+      "train_probe": {
+        "n": 1024,
+        "correct": 1024,
+        "accuracy": 1.0,
+        "loss": 2.715875962167047e-05,
+        "by_count": {
+          "1": {
+            "n": 259,
+            "accuracy": 1.0,
+            "loss": 1.4391073818842415e-05
+          },
+          "2": {
+            "n": 264,
+            "accuracy": 1.0,
+            "loss": 1.8055516193271615e-05
+          },
+          "3": {
+            "n": 245,
+            "accuracy": 1.0,
+            "loss": 2.8666248908848502e-05
+          },
+          "4": {
+            "n": 256,
+            "accuracy": 1.0,
+            "loss": 4.802106923307292e-05
+          }
+        }
+      },
+      "validation": {
+        "n": 2048,
+        "correct": 2048,
+        "accuracy": 1.0,
+        "loss": 2.7231530111748725e-05,
+        "by_count": {
+          "1": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 1.4829100109636784e-05
+          },
+          "2": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 1.7795075109461322e-05
+          },
+          "3": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 2.5807608835748397e-05
+          },
+          "4": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 5.049433093518019e-05
+          }
+        }
+      },
+      "test_id": {
+        "n": 4096,
+        "correct": 4096,
+        "accuracy": 1.0,
+        "loss": 2.758803566393908e-05,
+        "by_count": {
+          "1": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 1.4336670574266464e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "2": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 1.834803697420284e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "3": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 2.6336079827160574e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "4": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 5.133135709911585e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.9990630225926348,
+          0.9999999999999999
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_ood": {
+        "n": 3072,
+        "correct": 1744,
+        "accuracy": 0.5677083333333334,
+        "loss": 2.4787323474884033,
+        "by_count": {
+          "5": {
+            "n": 1024,
+            "accuracy": 0.7919921875,
+            "loss": 1.217271327972412,
+            "correct": 811,
+            "accuracy_ci95_wilson": [
+              0.7660635646781272,
+              0.8157382247594406
+            ]
+          },
+          "6": {
+            "n": 1024,
+            "accuracy": 0.5302734375,
+            "loss": 2.517021417617798,
+            "correct": 543,
+            "accuracy_ci95_wilson": [
+              0.4996490077871503,
+              0.5606715790776142
+            ]
+          },
+          "7": {
+            "n": 1024,
+            "accuracy": 0.380859375,
+            "loss": 3.701904296875,
+            "correct": 390,
+            "accuracy_ci95_wilson": [
+              0.35161460715102355,
+              0.410994696155387
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.5501163474860074,
+          0.5851311955260108
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_difference_vs_serial_percentage_points": 3.3935546875,
+      "test_difference_vs_residual_percentage_points": 0.0,
+      "descriptive_test_accuracy_ge95": true,
+      "status": "EXPLORATORY_SINGLE_SEED_NOT_CONFIRMATORY_PASS"
+    },
+    {
+      "task": "addition",
+      "role": "serial",
+      "job_id": "M2-0dea90f3247f41837467_addition_s6100",
+      "route_id": "M2-0dea90f3247f41837467",
+      "stages": [
+        [
+          "ABAB"
+        ]
+      ],
+      "notation": "(ABAB)",
+      "has_path_revisit": true,
+      "duplicate_branch": false,
+      "min_serial_depth": 4,
+      "max_serial_depth": 4,
+      "residual_control": false,
+      "parameters": 102336,
+      "train_probe": {
+        "n": 1024,
+        "correct": 986,
+        "accuracy": 0.962890625,
+        "loss": 0.15159651637077332,
+        "by_count": {
+          "1": {
+            "n": 259,
+            "accuracy": 1.0,
+            "loss": 0.00029306026408448815
+          },
+          "2": {
+            "n": 264,
+            "accuracy": 1.0,
+            "loss": 0.0005240371683612466
+          },
+          "3": {
+            "n": 245,
+            "accuracy": 0.9877551020408163,
+            "loss": 0.022009214386343956
+          },
+          "4": {
+            "n": 256,
+            "accuracy": 0.86328125,
+            "loss": 0.584485650062561
+          }
+        }
+      },
+      "validation": {
+        "n": 2048,
+        "correct": 1981,
+        "accuracy": 0.96728515625,
+        "loss": 0.1259264200925827,
+        "by_count": {
+          "1": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 0.0002758881892077625
+          },
+          "2": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 0.0009161446942016482
+          },
+          "3": {
+            "n": 512,
+            "accuracy": 0.984375,
+            "loss": 0.03164386749267578
+          },
+          "4": {
+            "n": 512,
+            "accuracy": 0.884765625,
+            "loss": 0.470869779586792
+          }
+        }
+      },
+      "test_id": {
+        "n": 4096,
+        "correct": 3957,
+        "accuracy": 0.966064453125,
+        "loss": 0.12755686044692993,
+        "by_count": {
+          "1": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 0.00028021278558298945,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "2": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 0.0005589029751718044,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "3": {
+            "n": 1024,
+            "accuracy": 0.9814453125,
+            "loss": 0.04082220420241356,
+            "correct": 1005,
+            "accuracy_ci95_wilson": [
+              0.9712021813444669,
+              0.9880897323435631
+            ]
+          },
+          "4": {
+            "n": 1024,
+            "accuracy": 0.8828125,
+            "loss": 0.4685661196708679,
+            "correct": 904,
+            "accuracy_ci95_wilson": [
+              0.8616663349746726,
+              0.9010972150571889
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.9600682201539498,
+          0.971187302370142
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_ood": {
+        "n": 3072,
+        "correct": 1541,
+        "accuracy": 0.5016276041666666,
+        "loss": 3.781550168991089,
+        "by_count": {
+          "5": {
+            "n": 1024,
+            "accuracy": 0.6572265625,
+            "loss": 2.4521353244781494,
+            "correct": 673,
+            "accuracy_ci95_wilson": [
+              0.6276164182471224,
+              0.6856614683731064
+            ]
+          },
+          "6": {
+            "n": 1024,
+            "accuracy": 0.4677734375,
+            "loss": 4.133873462677002,
+            "correct": 479,
+            "accuracy_ci95_wilson": [
+              0.4373900448565292,
+              0.4983977175132377
+            ]
+          },
+          "7": {
+            "n": 1024,
+            "accuracy": 0.3798828125,
+            "loss": 4.758640766143799,
+            "correct": 389,
+            "accuracy_ci95_wilson": [
+              0.35065634914161425,
+              0.4100071287820619
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.48395568232078373,
+          0.5192954605400819
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_difference_vs_serial_percentage_points": 0.0,
+      "test_difference_vs_residual_percentage_points": -3.3935546875,
+      "descriptive_test_accuracy_ge95": true,
+      "status": "EXPLORATORY_SINGLE_SEED_NOT_CONFIRMATORY_PASS"
+    },
+    {
+      "task": "addition",
+      "role": "residual",
+      "job_id": "CTRL-residual-M2_addition_s6100",
+      "route_id": "CTRL-residual-M2",
+      "stages": [
+        [
+          "ABAB"
+        ]
+      ],
+      "notation": "(ABAB)",
+      "has_path_revisit": true,
+      "duplicate_branch": false,
+      "min_serial_depth": 4,
+      "max_serial_depth": 4,
+      "residual_control": true,
+      "parameters": 102336,
+      "train_probe": {
+        "n": 1024,
+        "correct": 1024,
+        "accuracy": 1.0,
+        "loss": 0.00010741427831817418,
+        "by_count": {
+          "1": {
+            "n": 259,
+            "accuracy": 1.0,
+            "loss": 3.5646604374051094e-05
+          },
+          "2": {
+            "n": 264,
+            "accuracy": 1.0,
+            "loss": 4.5530472561949864e-05
+          },
+          "3": {
+            "n": 245,
+            "accuracy": 1.0,
+            "loss": 6.313018093351275e-05
+          },
+          "4": {
+            "n": 256,
+            "accuracy": 1.0,
+            "loss": 0.00028622194076888263
+          }
+        }
+      },
+      "validation": {
+        "n": 2048,
+        "correct": 2048,
+        "accuracy": 1.0,
+        "loss": 0.00011002318933606148,
+        "by_count": {
+          "1": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 3.653322346508503e-05
+          },
+          "2": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 4.833408092963509e-05
+          },
+          "3": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 6.097261211834848e-05
+          },
+          "4": {
+            "n": 512,
+            "accuracy": 1.0,
+            "loss": 0.0002942528226412833
+          }
+        }
+      },
+      "test_id": {
+        "n": 4096,
+        "correct": 4096,
+        "accuracy": 1.0,
+        "loss": 0.00011555904347915202,
+        "by_count": {
+          "1": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 3.60760823241435e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "2": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 4.79937662021257e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "3": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 6.180502532515675e-05,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          },
+          "4": {
+            "n": 1024,
+            "accuracy": 1.0,
+            "loss": 0.0003163612855132669,
+            "correct": 1024,
+            "accuracy_ci95_wilson": [
+              0.9962625959599825,
+              1.0
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.9990630225926348,
+          0.9999999999999999
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_ood": {
+        "n": 3072,
+        "correct": 1827,
+        "accuracy": 0.5947265625,
+        "loss": 2.7553369998931885,
+        "by_count": {
+          "5": {
+            "n": 1024,
+            "accuracy": 0.8173828125,
+            "loss": 1.3248282670974731,
+            "correct": 837,
+            "accuracy_ci95_wilson": [
+              0.792547471863878,
+              0.8398457775247828
+            ]
+          },
+          "6": {
+            "n": 1024,
+            "accuracy": 0.5703125,
+            "loss": 2.813253879547119,
+            "correct": 584,
+            "accuracy_ci95_wilson": [
+              0.5397851650390455,
+              0.600314262517827
+            ]
+          },
+          "7": {
+            "n": 1024,
+            "accuracy": 0.396484375,
+            "loss": 4.127928733825684,
+            "correct": 406,
+            "accuracy_ci95_wilson": [
+              0.366963854453405,
+              0.426778654976755
+            ]
+          }
+        },
+        "accuracy_ci95_wilson": [
+          0.5772578788088627,
+          0.6119586356935278
+        ],
+        "ci_scope": "Finite Test samples conditional on one trained model; not a seed CI."
+      },
+      "test_difference_vs_serial_percentage_points": 3.3935546875,
+      "test_difference_vs_residual_percentage_points": 0.0,
+      "descriptive_test_accuracy_ge95": true,
+      "status": "EXPLORATORY_SINGLE_SEED_NOT_CONFIRMATORY_PASS"
+    }
+  ],
+  "descriptive_groups": {
+    "memory": {
+      "candidate_count": 28,
+      "test_id_ge95_count": 6,
+      "classifications": {
+        "has_path_revisit": {
+          "False": {
+            "candidate_count": 5,
+            "train_probe_ge95_count": 2,
+            "validation_ge95_count": 2,
+            "test_id_ge95_count": 2,
+            "test_id_accuracy_median": 0.056640625,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          },
+          "True": {
+            "candidate_count": 23,
+            "train_probe_ge95_count": 4,
+            "validation_ge95_count": 4,
+            "test_id_ge95_count": 4,
+            "test_id_accuracy_median": 0.060791015625,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          }
+        },
+        "duplicate_branch": {
+          "False": {
+            "candidate_count": 19,
+            "train_probe_ge95_count": 4,
+            "validation_ge95_count": 4,
+            "test_id_ge95_count": 4,
+            "test_id_accuracy_median": 0.060791015625,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          },
+          "True": {
+            "candidate_count": 9,
+            "train_probe_ge95_count": 2,
+            "validation_ge95_count": 2,
+            "test_id_ge95_count": 2,
+            "test_id_accuracy_median": 0.056640625,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          }
+        },
+        "min_serial_depth": {
+          "1": {
+            "candidate_count": 6,
+            "train_probe_ge95_count": 6,
+            "validation_ge95_count": 6,
+            "test_id_ge95_count": 6,
+            "test_id_accuracy_median": 1.0,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          },
+          "2": {
+            "candidate_count": 13,
+            "train_probe_ge95_count": 0,
+            "validation_ge95_count": 0,
+            "test_id_ge95_count": 0,
+            "test_id_accuracy_median": 0.056640625,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          },
+          "3": {
+            "candidate_count": 6,
+            "train_probe_ge95_count": 0,
+            "validation_ge95_count": 0,
+            "test_id_ge95_count": 0,
+            "test_id_accuracy_median": 0.060791015625,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          },
+          "4": {
+            "candidate_count": 3,
+            "train_probe_ge95_count": 0,
+            "validation_ge95_count": 0,
+            "test_id_ge95_count": 0,
+            "test_id_accuracy_median": 0.060791015625,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          }
+        }
+      }
+    },
+    "addition": {
+      "candidate_count": 28,
+      "test_id_ge95_count": 28,
+      "classifications": {
+        "has_path_revisit": {
+          "False": {
+            "candidate_count": 5,
+            "train_probe_ge95_count": 5,
+            "validation_ge95_count": 5,
+            "test_id_ge95_count": 5,
+            "test_id_accuracy_median": 1.0,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          },
+          "True": {
+            "candidate_count": 23,
+            "train_probe_ge95_count": 23,
+            "validation_ge95_count": 23,
+            "test_id_ge95_count": 23,
+            "test_id_accuracy_median": 1.0,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          }
+        },
+        "duplicate_branch": {
+          "False": {
+            "candidate_count": 19,
+            "train_probe_ge95_count": 19,
+            "validation_ge95_count": 19,
+            "test_id_ge95_count": 19,
+            "test_id_accuracy_median": 1.0,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          },
+          "True": {
+            "candidate_count": 9,
+            "train_probe_ge95_count": 9,
+            "validation_ge95_count": 9,
+            "test_id_ge95_count": 9,
+            "test_id_accuracy_median": 1.0,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          }
+        },
+        "min_serial_depth": {
+          "1": {
+            "candidate_count": 6,
+            "train_probe_ge95_count": 6,
+            "validation_ge95_count": 6,
+            "test_id_ge95_count": 6,
+            "test_id_accuracy_median": 0.999755859375,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          },
+          "2": {
+            "candidate_count": 13,
+            "train_probe_ge95_count": 13,
+            "validation_ge95_count": 13,
+            "test_id_ge95_count": 13,
+            "test_id_accuracy_median": 1.0,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          },
+          "3": {
+            "candidate_count": 6,
+            "train_probe_ge95_count": 6,
+            "validation_ge95_count": 6,
+            "test_id_ge95_count": 6,
+            "test_id_accuracy_median": 0.99951171875,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          },
+          "4": {
+            "candidate_count": 3,
+            "train_probe_ge95_count": 3,
+            "validation_ge95_count": 3,
+            "test_id_ge95_count": 3,
+            "test_id_accuracy_median": 0.966064453125,
+            "role": "descriptive overlapping subgroup; no multiplicity-adjusted inference"
+          }
+        }
+      }
+    }
+  },
+  "runtime": {
+    "runs": 58,
+    "training_seconds_median": 55.719360667004366,
+    "training_seconds_range": [
+      44.54517145900172,
+      139.62214065100125
+    ],
+    "cpu_models": [
+      "INTEL(R) XEON(R) PLATINUM 8573C"
+    ],
+    "reported_clock_mhz_range": [
+      2300.0,
+      2300.0
+    ],
+    "batch_sizes": [
+      32
+    ],
+    "parameter_counts": [
+      102336
+    ],
+    "runtime_versions_python_torch_numpy": [
+      [
+        "3.12.16",
+        "2.15.0+cpu",
+        "2.3.5"
+      ]
+    ],
+    "torch_threads_per_worker": 1,
+    "device": "cpu",
+    "dtype": "float32",
+    "time_scope": "Per-run recorded training segments, including periodic logging/evaluation; not total queue wall time or a GPU-speed benchmark.",
+    "parallel_speedup_measured": false
+  },
+  "progress_snapshot": {
+    "all_enumerated_topologies": 19714,
+    "all_discovery_jobs": 39428,
+    "all_control_jobs": 6,
+    "by_blocks": {
+      "2": {
+        "discovery": {
+          "planned": 56,
+          "completed": 56,
+          "numerical_failure": 0,
+          "pending": 0,
+          "completed_updates": 168000,
+          "train_seconds_median": 56.154816508504155,
+          "train_seconds_range": [
+            44.54517145900172,
+            139.62214065100125
+          ]
+        },
+        "control": {
+          "planned": 2,
+          "completed": 2,
+          "numerical_failure": 0,
+          "pending": 0,
+          "completed_updates": 6000,
+          "train_seconds_median": 52.868454064991965,
+          "train_seconds_range": [
+            52.81503105399315,
+            52.92187707599078
+          ]
+        }
+      },
+      "3": {
+        "discovery": {
+          "planned": 1234,
+          "completed": 0,
+          "numerical_failure": 0,
+          "pending": 1234,
+          "completed_updates": 0,
+          "train_seconds_median": null,
+          "train_seconds_range": null
+        },
+        "control": {
+          "planned": 2,
+          "completed": 0,
+          "numerical_failure": 0,
+          "pending": 2,
+          "completed_updates": 0,
+          "train_seconds_median": null,
+          "train_seconds_range": null
+        }
+      },
+      "4": {
+        "discovery": {
+          "planned": 38138,
+          "completed": 0,
+          "numerical_failure": 0,
+          "pending": 38138,
+          "completed_updates": 0,
+          "train_seconds_median": null,
+          "train_seconds_range": null
+        },
+        "control": {
+          "planned": 2,
+          "completed": 0,
+          "numerical_failure": 0,
+          "pending": 2,
+          "completed_updates": 0,
+          "train_seconds_median": null,
+          "train_seconds_range": null
+        }
+      }
+    },
+    "scope_note": "Only status=completed with 3000 updates counts as completed. Unstarted and interrupted jobs remain pending.",
+    "completed_discovery_jobs": 56,
+    "completed_control_jobs": 2,
+    "pending_discovery_jobs": 39372
+  },
+  "diagnostic_digest": {
+    "available": true,
+    "diagnostic_seed": 2026120507,
+    "examples_per_task": 64,
+    "example_microbatch_size": 16,
+    "numerical_equivalence_caveat": "The objective and full-route BPTT are identical in real arithmetic because this model has no BatchNorm, dropout or cross-example operation. FP32 kernel choices and accumulation order can cause small numerical differences from a single batch of 64; bitwise equivalence is not claimed.",
+    "rows": [
+      {
+        "job_id": "M2-bd6d617e29d8dd02d8c4_memory_s6100",
+        "task": "memory",
+        "stages": [
+          [
+            "A",
+            "AB",
+            "B"
+          ]
+        ],
+        "roles": [
+          {
+            "task": "memory",
+            "role": "primary_validation_winner"
+          }
+        ],
+        "initial_query_CE_gradient_l2": 0.07487157676740722,
+        "trained_query_CE_gradient_l2": 7.64091289833492e-06,
+        "initial_all_encoded_CE_gradient_l2": 0.2121317146262137,
+        "trained_all_encoded_CE_gradient_l2": 2.532962045447211e-05,
+        "trained_diagnostic_accuracy": 1.0,
+        "query_swap_prediction_changed_fraction": 1.0,
+        "drop_branch_accuracy_change_pp_range": [
+          -92.1875,
+          0.0
+        ],
+        "trained_final_stage_effective_rank_median": 14.410998070702108
+      },
+      {
+        "job_id": "M2-0dea90f3247f41837467_memory_s6100",
+        "task": "memory",
+        "stages": [
+          [
+            "ABAB"
+          ]
+        ],
+        "roles": [
+          {
+            "task": "memory",
+            "role": "fixed_serial_baseline"
+          }
+        ],
+        "initial_query_CE_gradient_l2": 4.8837727882932225e-05,
+        "trained_query_CE_gradient_l2": 1.2454274443715815e-08,
+        "initial_all_encoded_CE_gradient_l2": 0.46653212128493443,
+        "trained_all_encoded_CE_gradient_l2": 0.00015896416379598396,
+        "trained_diagnostic_accuracy": 0.046875,
+        "query_swap_prediction_changed_fraction": 0.0,
+        "drop_branch_accuracy_change_pp_range": null,
+        "trained_final_stage_effective_rank_median": 12.241755969958321
+      },
+      {
+        "job_id": "CTRL-residual-M2_memory_s6100",
+        "task": "memory",
+        "stages": [
+          [
+            "ABAB"
+          ]
+        ],
+        "roles": [
+          {
+            "task": "memory",
+            "role": "residual_positive_control"
+          }
+        ],
+        "initial_query_CE_gradient_l2": 0.17865267889356273,
+        "trained_query_CE_gradient_l2": 2.428558440734835e-05,
+        "initial_all_encoded_CE_gradient_l2": 0.27454125726707407,
+        "trained_all_encoded_CE_gradient_l2": 6.083895936432767e-05,
+        "trained_diagnostic_accuracy": 1.0,
+        "query_swap_prediction_changed_fraction": 1.0,
+        "drop_branch_accuracy_change_pp_range": null,
+        "trained_final_stage_effective_rank_median": 14.542835970885871
+      },
+      {
+        "job_id": "M2-af22b47802516506ec11_addition_s6100",
+        "task": "addition",
+        "stages": [
+          [
+            "A"
+          ],
+          [
+            "A",
+            "BB"
+          ]
+        ],
+        "roles": [
+          {
+            "task": "addition",
+            "role": "primary_validation_winner"
+          },
+          {
+            "task": "addition",
+            "role": "exploratory_revisit_without_duplicate_branch"
+          }
+        ],
+        "initial_query_CE_gradient_l2": 0.003662221326796558,
+        "trained_query_CE_gradient_l2": 1.2200924351317793e-05,
+        "initial_all_encoded_CE_gradient_l2": 0.1745638147643105,
+        "trained_all_encoded_CE_gradient_l2": 2.6275332586632942e-05,
+        "trained_diagnostic_accuracy": 1.0,
+        "query_swap_prediction_changed_fraction": null,
+        "drop_branch_accuracy_change_pp_range": [
+          -40.625,
+          -1.5625
+        ],
+        "trained_final_stage_effective_rank_median": 2.604033618069785
+      },
+      {
+        "job_id": "M2-0dea90f3247f41837467_addition_s6100",
+        "task": "addition",
+        "stages": [
+          [
+            "ABAB"
+          ]
+        ],
+        "roles": [
+          {
+            "task": "addition",
+            "role": "fixed_serial_baseline"
+          }
+        ],
+        "initial_query_CE_gradient_l2": 2.599156605784969e-05,
+        "trained_query_CE_gradient_l2": 9.33759605899176e-05,
+        "initial_all_encoded_CE_gradient_l2": 0.22468842304035383,
+        "trained_all_encoded_CE_gradient_l2": 0.6836127187508803,
+        "trained_diagnostic_accuracy": 0.96875,
+        "query_swap_prediction_changed_fraction": null,
+        "drop_branch_accuracy_change_pp_range": null,
+        "trained_final_stage_effective_rank_median": 13.307848561233698
+      },
+      {
+        "job_id": "CTRL-residual-M2_addition_s6100",
+        "task": "addition",
+        "stages": [
+          [
+            "ABAB"
+          ]
+        ],
+        "roles": [
+          {
+            "task": "addition",
+            "role": "residual_positive_control"
+          }
+        ],
+        "initial_query_CE_gradient_l2": 0.1253559079554465,
+        "trained_query_CE_gradient_l2": 0.0002995673434806645,
+        "initial_all_encoded_CE_gradient_l2": 0.18854864856145565,
+        "trained_all_encoded_CE_gradient_l2": 0.0006286658274248675,
+        "trained_diagnostic_accuracy": 1.0,
+        "query_swap_prediction_changed_fraction": null,
+        "drop_branch_accuracy_change_pp_range": null,
+        "trained_final_stage_effective_rank_median": 6.475153065718974
+      },
+      {
+        "job_id": "M2-b52f03374e1dae52df92_memory_s6100",
+        "task": "memory",
+        "stages": [
+          [
+            "A",
+            "BAB"
+          ]
+        ],
+        "roles": [
+          {
+            "task": "memory",
+            "role": "exploratory_revisit_without_duplicate_branch"
+          }
+        ],
+        "initial_query_CE_gradient_l2": 0.08448352265884412,
+        "trained_query_CE_gradient_l2": 0.0001694317124714257,
+        "initial_all_encoded_CE_gradient_l2": 0.24997921928297565,
+        "trained_all_encoded_CE_gradient_l2": 0.000508805552619509,
+        "trained_diagnostic_accuracy": 1.0,
+        "query_swap_prediction_changed_fraction": 1.0,
+        "drop_branch_accuracy_change_pp_range": [
+          -92.1875,
+          0.0
+        ],
+        "trained_final_stage_effective_rank_median": 12.679201944658244
+      }
+    ],
+    "interpretation": "Actual batch-mean CE gradients, not unit-seed VJPs. Magnitude depends on loss/confidence. Branch interventions also change mixture weights and computation."
+  },
+  "heatmap": {
+    "path": "/workspace/scratch/d5845d3c7572/residual_free_route_search/routes_n2_accuracy.png",
+    "row_order_route_ids": [
+      "M2-7208e6ae7dcab20d2f0a",
+      "M2-438ad9cc2e9e3ccc9ee3",
+      "M2-bd6d617e29d8dd02d8c4",
+      "M2-1709c081b383f68e0148",
+      "M2-50160144c4d4a625a671",
+      "M2-9e3e10cc45bc0982d455",
+      "M2-a3bc84b6b8719ff12e4c",
+      "M2-b3c750b038ce4ac6aa68",
+      "M2-da00b212439db085ac32",
+      "M2-f81f413e6e62b26ea0cf",
+      "M2-6bf831fad443540be167",
+      "M2-b52f03374e1dae52df92",
+      "M2-c5b1439d0a0c85998fd7",
+      "M2-2aabe6e30d536c1ffd13",
+      "M2-49fc2a59609e28a4dd32",
+      "M2-4cd7f75f2660bce00410",
+      "M2-61abc56d07edc6419f07",
+      "M2-af22b47802516506ec11",
+      "M2-b7940d33a62711a02524",
+      "M2-2d9fe1fd36df6a8040eb",
+      "M2-312f280eee7c02b573f5",
+      "M2-4290e75065aa6cd0da84",
+      "M2-5fbfcc4397ac2bb992c5",
+      "M2-ac9478ba1529be32d5f3",
+      "M2-b23b47b7b05e64f3d40f",
+      "CTRL-residual-M2",
+      "M2-0dea90f3247f41837467",
+      "M2-544169b3312a1a9b31e8",
+      "M2-644100286d094ef2fc95"
+    ],
+    "ordering": [
+      "max_serial_depth",
+      "min_serial_depth",
+      "route_id"
+    ],
+    "rows": 29,
+    "columns": [
+      "memory_train_probe",
+      "memory_validation",
+      "memory_test_id",
+      "addition_train_probe",
+      "addition_validation",
+      "addition_test_id"
+    ]
+  },
+  "curves": {
+    "generated": true,
+    "path": "/workspace/scratch/d5845d3c7572/residual_free_route_search/routes_n2_learning_curves.png",
+    "job_ids": [
+      "M2-bd6d617e29d8dd02d8c4_memory_s6100",
+      "M2-b52f03374e1dae52df92_memory_s6100",
+      "M2-0dea90f3247f41837467_memory_s6100",
+      "CTRL-residual-M2_memory_s6100",
+      "M2-af22b47802516506ec11_addition_s6100",
+      "M2-0dea90f3247f41837467_addition_s6100",
+      "CTRL-residual-M2_addition_s6100"
+    ],
+    "selection": "roles from the Validation lock only",
+    "warning": "Online loss is one fresh pre-update batch; accuracy curves use fixed evaluation subsets, not the full Train/Validation table."
+  },
+  "input_sha256": {
+    "/workspace/scratch/d5845d3c7572/residual_free_route_search/selection_lock_n2.json": "1abd9ed3a40c2bfc6257883d4ef34e325252deae668d48a7dd5cf1b726503b4d",
+    "/workspace/scratch/d5845d3c7572/residual_free_route_search/summary_n2.csv": "93678188048db1f66c0ddb7e5490f8628adea435c9b03bb374b111e5567885dc",
+    "/tmp/residual_free_route_runs_d5845d3c7572/CTRL-residual-M2_addition_s6100/test_result.json": "d3a8ede2e69b0f99875305cb4d20eebef3f5708988f9f6f31e3fb9d29dd0981c",
+    "/tmp/residual_free_route_runs_d5845d3c7572/CTRL-residual-M2_memory_s6100/test_result.json": "080647907e89e5f2cf6d91199cf7cdf21cb8b748fecc8a462d4dc6b8933e7d67",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-0dea90f3247f41837467_addition_s6100/test_result.json": "ff79615ca5f396a4104f3495a257abc1d5d07ac9da417cc6f31bfa131e20d320",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-0dea90f3247f41837467_memory_s6100/test_result.json": "6227efbe5104976ffe2498707162328022c33f09719c5352a0566b80eac7929c",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-1709c081b383f68e0148_addition_s6100/test_result.json": "f80f75480a4f983ea6fab100fdad98aca5e34f2cb216903b02a33e6c70af14f6",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-1709c081b383f68e0148_memory_s6100/test_result.json": "8441f229b867b4454ed1d85d25177fa34ac836f37e0dab235f6c1877f195df85",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-2aabe6e30d536c1ffd13_addition_s6100/test_result.json": "798d59bbec685f84de2e0f23ff624de74a250d5d80227c2869dd3c5e40a65cb2",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-2aabe6e30d536c1ffd13_memory_s6100/test_result.json": "de0e75acf8d478c35ada842afad9e3e12438952166359af7b10f93bf98d72f62",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-2d9fe1fd36df6a8040eb_addition_s6100/test_result.json": "ebf147077fc43953c5deee68cb9ef02d483ae04eb79a0c172e83a0c7d01b44fe",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-2d9fe1fd36df6a8040eb_memory_s6100/test_result.json": "b4ab0cf6aeaddefc5c9a61855092be946c4a5f5c3717a0ba0caec47846e24ed4",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-312f280eee7c02b573f5_addition_s6100/test_result.json": "8c74eac066b0c7ef6555b0e75eece82205a8f73b91e2687de60356d67fba9ab8",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-312f280eee7c02b573f5_memory_s6100/test_result.json": "91af23a238d200b679805bf69f407d96866f640359f1374a75f8588ab2d7eaec",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-4290e75065aa6cd0da84_addition_s6100/test_result.json": "d0a14c35916b43680ceed64125832bd61fe8b42211009c55074f52efd814eec7",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-4290e75065aa6cd0da84_memory_s6100/test_result.json": "bea849bcc93fd7327fe2f4e80d5207ec4d63e7e3e6db3062279770472c96dd74",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-438ad9cc2e9e3ccc9ee3_addition_s6100/test_result.json": "8fb31eb53bee3f0604d65a4363121dcfd03b509ca2123ada392b4929b2f75d87",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-438ad9cc2e9e3ccc9ee3_memory_s6100/test_result.json": "225b51b0c382dec2a1738c51bba11565e07bdb942390b6a121eb309652556ca7",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-49fc2a59609e28a4dd32_addition_s6100/test_result.json": "c8baf8aaf594b7b28028eb941c3e9b5dcb29b234812da877d8e0bf5aafee6f93",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-49fc2a59609e28a4dd32_memory_s6100/test_result.json": "1ddf794d797f9e447ce74f1d995ee794fddcd3095fa6acba341ec4bc5f41be41",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-4cd7f75f2660bce00410_addition_s6100/test_result.json": "32ced25845d1385703c0fe332e33496d40f245baf275ad6e79fa8802cd308400",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-4cd7f75f2660bce00410_memory_s6100/test_result.json": "b1e1b73b8eb14d0548421043d094efb4ccfe7f19a07adb59a048f5a96411c4c1",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-50160144c4d4a625a671_addition_s6100/test_result.json": "e2688b01d4251a4de9d9116ce2cdfedfedb554ced31a4a055b38398699197534",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-50160144c4d4a625a671_memory_s6100/test_result.json": "ba5b33e39b453f748eab7a6cde80583208f2828121476c291a4758a54b51e0bc",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-544169b3312a1a9b31e8_addition_s6100/test_result.json": "62264c4282a782c540bbb1f811c18c7be2f20d29169cd4e21c059ce7badb6204",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-544169b3312a1a9b31e8_memory_s6100/test_result.json": "cc794ecec0a2e7475154a03e18c3142059aab71018658b62861632ba55561630",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-5fbfcc4397ac2bb992c5_addition_s6100/test_result.json": "9591483de898f55900ddfb0cef9f65f4ff2597403792e401c0a72679ce7dad9a",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-5fbfcc4397ac2bb992c5_memory_s6100/test_result.json": "07519cb298404992542cce753230da6b12b43fb9e8384d41ba818071ff409348",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-61abc56d07edc6419f07_addition_s6100/test_result.json": "ed535598ffd90813b7a83eb65d6d27a1f579a72c46570f555d14207a4f000055",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-61abc56d07edc6419f07_memory_s6100/test_result.json": "ba980bf8622a3738a82c3471628df743113042b950a5b2c28cc3e28c19d250ce",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-644100286d094ef2fc95_addition_s6100/test_result.json": "2807e4415d5416b0924f60f060d846ae31f8cf335ef5100eb993d7f6151d39f7",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-644100286d094ef2fc95_memory_s6100/test_result.json": "21f45cccaea49e434ec9add3fffb90c6337e4f8d0b98c8a7d26faf697e23d7ca",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-6bf831fad443540be167_addition_s6100/test_result.json": "17817097dfa32c0d569a8d44bd708ac81a8e502f2142a8543fa1042c35ec2d12",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-6bf831fad443540be167_memory_s6100/test_result.json": "8ef9d281d34b1a7180d6d788bc91e13edf6b83a34eefd1f1f5cf6ae8877bd78c",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-7208e6ae7dcab20d2f0a_addition_s6100/test_result.json": "647cf9362074ded3779a341fbf65def7bc681bc149f272c764731f7ac858b399",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-7208e6ae7dcab20d2f0a_memory_s6100/test_result.json": "6f0362136e74cd380066e778d9b0d16244c91ba2e31be27630e9c93c9f7c033e",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-9e3e10cc45bc0982d455_addition_s6100/test_result.json": "1cab1339955f0f30032c68fc3f0754d31cd6c2f0dbc05b66c28d7eab3ae9cacf",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-9e3e10cc45bc0982d455_memory_s6100/test_result.json": "6ea5d62aa78ba10ad4d06b06bba5762bab9e20e8ecff8a3611cc726b7d8e33fa",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-a3bc84b6b8719ff12e4c_addition_s6100/test_result.json": "5300845df1a679a4daf38e1114fe84cf5d92a9f0f90db495fa916b93ef2aa318",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-a3bc84b6b8719ff12e4c_memory_s6100/test_result.json": "f50246b75d99192e0ee7406a33d556c94f171f98c645addebbd323280a18ab40",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-ac9478ba1529be32d5f3_addition_s6100/test_result.json": "a2e58189dacf0c8d0e43bdc6bff19c2bc74f80c4e824a9c877a64a8032896943",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-ac9478ba1529be32d5f3_memory_s6100/test_result.json": "f50c5db561e41ae2c8d505f87ba2923fe6e29549348392a17bf1a8493925b070",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-af22b47802516506ec11_addition_s6100/test_result.json": "55c68055e18cdec8c052c3d7261b0e14961c379aa90ef5aa909249005c5b1eef",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-af22b47802516506ec11_memory_s6100/test_result.json": "2a094a0dc68273896917c1fe4569781c099aaf3b94ca7646070f37c06dea2728",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-b23b47b7b05e64f3d40f_addition_s6100/test_result.json": "390a4578966da85797732628b9ec07200312231336fd6d9458b8a502e1d32d2e",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-b23b47b7b05e64f3d40f_memory_s6100/test_result.json": "b9bcf3d109cd0aabe3722386bcd2be3ef7a5bde0e55995e2f6525d3a79a4af0a",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-b3c750b038ce4ac6aa68_addition_s6100/test_result.json": "c0a4226a5c8367d8c43f8bc86366f0b2895629a471fd594755367082b0b1483e",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-b3c750b038ce4ac6aa68_memory_s6100/test_result.json": "4d219ad6de495feecb4ab3971c4cfdd2f8484bbba84fe3c5eec7c01ce25be62a",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-b52f03374e1dae52df92_addition_s6100/test_result.json": "ee04afde7cbbbffc606537c4ddf460508096a7b1bbf94da2d429bc251b9e6653",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-b52f03374e1dae52df92_memory_s6100/test_result.json": "f6050577ea4937300c1fa45d73798f09e8ece2f98ec42d624fd0721ef38ff6fd",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-b7940d33a62711a02524_addition_s6100/test_result.json": "a92ed8983ff295b8d306dd41d44b180d7204163b34a01516e36d7a2c276fc663",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-b7940d33a62711a02524_memory_s6100/test_result.json": "30c98bbd9657d2955e8a9211a500cef889f2820834412ca091dc46aa3d0a21f9",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-bd6d617e29d8dd02d8c4_addition_s6100/test_result.json": "491ee82b0d2026a387d86910ee227db6e6a71013627b7e18b2e945e03956d5fa",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-bd6d617e29d8dd02d8c4_memory_s6100/test_result.json": "3b7d0dd628e57742ddf8ffe6147d3a924311acc8821f84ba1878c7d1015e9afe",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-c5b1439d0a0c85998fd7_addition_s6100/test_result.json": "f82e849b960f8c03ba79657ecb7ffa8fd13b451c338735e835ab6ef597bdaa75",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-c5b1439d0a0c85998fd7_memory_s6100/test_result.json": "62b3b31bfe6ebab2025c06c713204cb903b0f25254e6c6723c00433b957dbd7e",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-da00b212439db085ac32_addition_s6100/test_result.json": "9c0ebb07fb6ab8545bbe98522e79ce4ef7c97f1dc6ae13afdacca102fa13c106",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-da00b212439db085ac32_memory_s6100/test_result.json": "33634e93bbadd7d33778f2290b4ff3b65c55a2ab6626f53589812f38cc1dc467",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-f81f413e6e62b26ea0cf_addition_s6100/test_result.json": "a7492c7a3e27137220426e445fd5965ac10f9e95a64b4b8a10ba95daf5ad3e3c",
+    "/tmp/residual_free_route_runs_d5845d3c7572/M2-f81f413e6e62b26ea0cf_memory_s6100/test_result.json": "c6b7af57cf2195889f88543730377c70db0a27a055eaa52855e45f1a7362c98b",
+    "/workspace/scratch/d5845d3c7572/residual_free_route_search/diagnostics_n2.json": "5accbbb5e06a50f4dc885fc9219bbf3b002e7cf3ae960a122fe3791d64caac1b",
+    "/workspace/scratch/d5845d3c7572/residual_free_route_search/progress.json": "8e96657b43daaea3fc9290daca7f2be7a0ee9dee2c904742425c3e87d9a02cef"
+  },
+  "analysis_source_sha256": "df230d238f66e3178ca0ad52ec012830c9d41e19cfda8450c193f9059b5c5231"
+}

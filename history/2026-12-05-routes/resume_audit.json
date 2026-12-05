@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "audit_only_short_training_not_search_result": true,
+  "interrupted_step": 5,
+  "total_updates": 12,
+  "exact_matches": {
+    "final_parameter_sha256": true,
+    "initial_parameter_sha256": true,
+    "training_stream_chain": true,
+    "training_probe_sha256": true,
+    "validation_sha256": true,
+    "train_probe_in_sample": true,
+    "validation": true
+  }
+}

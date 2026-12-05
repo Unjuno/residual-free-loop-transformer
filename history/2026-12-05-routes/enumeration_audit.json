@@ -1,0 +1,49 @@
+{
+  "2": {
+    "topologies": 28,
+    "path_revisit": 23,
+    "no_path_revisit": 5,
+    "duplicate_branch": 9,
+    "stage_count": {
+      "1": 12,
+      "2": 14,
+      "3": 2
+    },
+    "independent_small_n_check": true,
+    "explicit_all_path_diagnostics_checked": true,
+    "seconds": 0.003332484993734397
+  },
+  "3": {
+    "topologies": 617,
+    "path_revisit": 587,
+    "no_path_revisit": 30,
+    "duplicate_branch": 156,
+    "stage_count": {
+      "1": 99,
+      "2": 305,
+      "3": 195,
+      "4": 18
+    },
+    "independent_small_n_check": true,
+    "explicit_all_path_diagnostics_checked": true,
+    "seconds": 0.566586141998414
+  },
+  "4": {
+    "topologies": 19069,
+    "path_revisit": 18837,
+    "no_path_revisit": 232,
+    "duplicate_branch": 4377,
+    "stage_count": {
+      "1": 1125,
+      "2": 6131,
+      "3": 8195,
+      "4": 3220,
+      "5": 398
+    },
+    "independent_small_n_check": false,
+    "explicit_all_path_diagnostics_checked": true,
+    "seconds": 3.440840206007124
+  },
+  "total": 19714,
+  "manifest_sha256": "297a4744f93acde8e39f1da8afd61eb942133a8f68d201403266f46973c8d6a7"
+}

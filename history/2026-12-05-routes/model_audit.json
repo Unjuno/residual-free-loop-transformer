@@ -1,0 +1,61 @@
+{
+  "kind": "implementation_conformance_no_training",
+  "torch": "2.15.0+cpu",
+  "dtype": "float32",
+  "device": "cpu",
+  "threads": 1,
+  "seed": 921053,
+  "frozen_B_serial": {
+    "initial_parameters_exact": true,
+    "logits_exact": true,
+    "maximum_gradient_difference": 0.0,
+    "parameters": 102336
+  },
+  "frozen_A_serial_control_exact": true,
+  "paired_init_exact_across_routes": true,
+  "branch_call_counts": {
+    "0": 2,
+    "1": 2
+  },
+  "states_shapes": [
+    [
+      12,
+      17,
+      64
+    ],
+    [
+      12,
+      17,
+      64
+    ],
+    [
+      12,
+      17,
+      64
+    ]
+  ],
+  "mean_merge_reference_exact": true,
+  "shared_gradient_sum_maximum_difference": 0.0,
+  "zero_learned_maps_output_and_input_gradient_zero": true,
+  "invalid_or_bypass_specifications_rejected": 6,
+  "memory_visible_input_oracle": true,
+  "label_metadata_mutation_invariant": true,
+  "row_permutation_maximum_logit_difference": 1.4901161193847656e-06,
+  "addition_visible_input_oracle_counts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "prefix_mask_verified": true,
+  "source_sha256": {
+    "route_model.py": "642bb124efbc126af740e77e9f3465d36a20d7d3ca8e8dcbcdcad09518254b17",
+    "audit_model.py": "5ff72afe08dc635657da911f735973d5c80f0f726f7e0c4b637b91a84469af70",
+    "base/experiment.py": "e32424acb9163677698ec1b810122e12cdc349d32e314aaa786e652de7ab6340",
+    "base/addition_run.py": "3911fa297c716e76b93cc57eadfe554678e47e5b006fc432c70c546a8ed4b183"
+  },
+  "status": "PASS"
+}

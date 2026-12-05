@@ -1,0 +1,40 @@
+{
+  "kind": "analytical_storage_estimate_not_measurement",
+  "by_blocks": [
+    {
+      "physical_blocks": 2,
+      "jobs": 56,
+      "parameters_each": 102336,
+      "raw_fp32_parameters_bytes": 22923264,
+      "raw_fp32_parameters_plus_two_adam_moments_bytes": 68769792
+    },
+    {
+      "physical_blocks": 3,
+      "jobs": 1234,
+      "parameters_each": 151744,
+      "raw_fp32_parameters_bytes": 749008384,
+      "raw_fp32_parameters_plus_two_adam_moments_bytes": 2247025152
+    },
+    {
+      "physical_blocks": 4,
+      "jobs": 38138,
+      "parameters_each": 201152,
+      "raw_fp32_parameters_bytes": 30686139904,
+      "raw_fp32_parameters_plus_two_adam_moments_bytes": 92058419712
+    }
+  ],
+  "raw_parameters_and_adam_moments_total_bytes": 94374214656,
+  "raw_total_decimal_GB": 94.374214656,
+  "raw_total_GiB": 87.89283657073975,
+  "excludes": [
+    "six positive controls",
+    "serialization overhead",
+    "optimizer step scalars",
+    "curves",
+    "predictions",
+    "temporary duplicate checkpoints"
+  ],
+  "compression": "not included; compressed sizes unmeasured for untrained candidates",
+  "device_timing_for_n3_n4": "not measured",
+  "note": "Completed runs can use an explicitly designed archival policy, but the current full-checkpoint verification design requires these data to be available."
+}
