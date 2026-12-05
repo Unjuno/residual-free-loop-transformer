@@ -1,0 +1,178 @@
+[
+  {
+    "id": "short_identity_addition_s6102",
+    "route_id": "short",
+    "stages": [
+      [
+        "A"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "identity",
+    "task": "addition",
+    "seed": 6102,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/branch_retrain",
+    "min_depth": 1,
+    "max_depth": 1,
+    "revisit": false
+  },
+  {
+    "id": "short_gain2_addition_s6102",
+    "route_id": "short",
+    "stages": [
+      [
+        "A"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "gain2",
+    "task": "addition",
+    "seed": 6102,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/branch_retrain",
+    "min_depth": 1,
+    "max_depth": 1,
+    "revisit": false
+  },
+  {
+    "id": "long_identity_addition_s6102",
+    "route_id": "long",
+    "stages": [
+      [
+        "BAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "identity",
+    "task": "addition",
+    "seed": 6102,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/branch_retrain",
+    "min_depth": 3,
+    "max_depth": 3,
+    "revisit": true
+  },
+  {
+    "id": "long_gain2_addition_s6102",
+    "route_id": "long",
+    "stages": [
+      [
+        "BAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "gain2",
+    "task": "addition",
+    "seed": 6102,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/branch_retrain",
+    "min_depth": 3,
+    "max_depth": 3,
+    "revisit": true
+  },
+  {
+    "id": "short_identity_addition_s6103",
+    "route_id": "short",
+    "stages": [
+      [
+        "A"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "identity",
+    "task": "addition",
+    "seed": 6103,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/branch_retrain",
+    "min_depth": 1,
+    "max_depth": 1,
+    "revisit": false
+  },
+  {
+    "id": "short_gain2_addition_s6103",
+    "route_id": "short",
+    "stages": [
+      [
+        "A"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "gain2",
+    "task": "addition",
+    "seed": 6103,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/branch_retrain",
+    "min_depth": 1,
+    "max_depth": 1,
+    "revisit": false
+  },
+  {
+    "id": "long_identity_addition_s6103",
+    "route_id": "long",
+    "stages": [
+      [
+        "BAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "identity",
+    "task": "addition",
+    "seed": 6103,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/branch_retrain",
+    "min_depth": 3,
+    "max_depth": 3,
+    "revisit": true
+  },
+  {
+    "id": "long_gain2_addition_s6103",
+    "route_id": "long",
+    "stages": [
+      [
+        "BAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "gain2",
+    "task": "addition",
+    "seed": 6103,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/branch_retrain",
+    "min_depth": 3,
+    "max_depth": 3,
+    "revisit": true
+  }
+]

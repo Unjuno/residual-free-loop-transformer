@@ -1,0 +1,27 @@
+{
+  "id_n": 2048,
+  "jobs_sha256": "b6fdbb9ec36b1dbc50b51d7912f166f742ea183f6d4340f2c8893ac11b9f8ea3",
+  "ood_n": 1536,
+  "policy": "All fixed retraining conditions; same fresh sets as old frozen branch ablations",
+  "result_sha256": {
+    "long_gain2_addition_s6102": "90d715d40e76a39134f7b7484a6af6f29a361e93bbcbb6719c3e0ee28c2da7f8",
+    "long_gain2_addition_s6103": "3ef5b706af266cd8138aa8f1f5080a716ccd8a8d652e4d7992db554ce3056783",
+    "long_identity_addition_s6102": "67cc9b58dceb0de7eb596cd5309b2d388de530d9df5513222b93b823eac7e8ef",
+    "long_identity_addition_s6103": "ea41b9617ca2321970315cd9a69cce52e68bc3f8475054e949a35cf0faf80cda",
+    "short_gain2_addition_s6102": "dc43d98497bb695b4a2cd7d39be654a71717752c0f84787f133c8ca2052bccf6",
+    "short_gain2_addition_s6103": "85bac8cfd7f9541a85c91c63ef1fad4b3a23b1ee42ea27641b22b5f9f1f222f6",
+    "short_identity_addition_s6102": "f6eae4c5218ea2f25e73e2114083809e7f5ec0743e4170aa42febb6c1802a791",
+    "short_identity_addition_s6103": "7dc31bb10a138620e361106f876cbe24380e11ae34ef2d659296a90ebfe0b514"
+  },
+  "test_seed": 2026120712,
+  "weights_sha256": {
+    "long_gain2_addition_s6102": "8a1168a0bfe27f8f61c2388cb525e8dd8efd029664f640023e161b2e1f74723f",
+    "long_gain2_addition_s6103": "e2f09e5c96616a24ae0c546e21bf8d8e3cb94f027d914ae757bc7d1f2bb93662",
+    "long_identity_addition_s6102": "08f7efe7828ce181ed39047d760d8a7b20622dd8296407e8672e44c707fb5799",
+    "long_identity_addition_s6103": "a58654457bba567b7fc321cf94b559036ffe73f9588f9db5aff35bd3f2daeacd",
+    "short_gain2_addition_s6102": "2c6dad5a7b9be66ea0ce74fdbfa41ce423e54ac10b6ba9a5c357af11fcd76f0e",
+    "short_gain2_addition_s6103": "443271ebad3e979e30644a1cfa3e75eaf60b2df3b307d47e4ceacbded16261cb",
+    "short_identity_addition_s6102": "cc95b692368d002ed6ebc7844e89e6db8e27f69223f848a9695f4bc9b750c98a",
+    "short_identity_addition_s6103": "0578a9817761f0b11ceae71d37bf80c557f8f8719522389824ca2626bc401970"
+  }
+}

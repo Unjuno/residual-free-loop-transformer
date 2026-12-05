@@ -1,0 +1,150 @@
+{
+  "memory": {
+    "n": 617,
+    "validation_max": 0.056640625,
+    "validation_median": 0.0546875,
+    "spearman_min_depth_query_norm": -0.9655315154634956,
+    "by_depth": {
+      "1": {
+        "n": 53,
+        "query_grad_median": 0.19753898680210114,
+        "query_grad_range": [
+          0.1276591718196869,
+          0.3312426209449768
+        ],
+        "input_grad_median": 0.7343235611915588,
+        "validation_median": 0.0546875,
+        "validation_max": 0.0546875
+      },
+      "2": {
+        "n": 155,
+        "query_grad_median": 0.012161726132035255,
+        "query_grad_range": [
+          0.0050417641177773476,
+          0.030600856989622116
+        ],
+        "input_grad_median": 0.661234438419342,
+        "validation_median": 0.0546875,
+        "validation_max": 0.056640625
+      },
+      "3": {
+        "n": 210,
+        "query_grad_median": 0.0008416196797043085,
+        "query_grad_range": [
+          0.00030988536309450865,
+          0.0022448208183050156
+        ],
+        "input_grad_median": 0.7169004380702972,
+        "validation_median": 0.0546875,
+        "validation_max": 0.0546875
+      },
+      "4": {
+        "n": 139,
+        "query_grad_median": 5.6158001825679094e-05,
+        "query_grad_range": [
+          1.742935819493141e-05,
+          0.00019969111599493772
+        ],
+        "input_grad_median": 0.7146114110946655,
+        "validation_median": 0.0546875,
+        "validation_max": 0.0546875
+      },
+      "5": {
+        "n": 45,
+        "query_grad_median": 4.282435384084238e-06,
+        "query_grad_range": [
+          1.3481529776981915e-06,
+          1.0163520528294612e-05
+        ],
+        "input_grad_median": 0.7634708285331726,
+        "validation_median": 0.0546875,
+        "validation_max": 0.0546875
+      },
+      "6": {
+        "n": 15,
+        "query_grad_median": 2.3168243501459074e-07,
+        "query_grad_range": [
+          1.0101328484779515e-07,
+          5.459172029986803e-07
+        ],
+        "input_grad_median": 0.6670064926147461,
+        "validation_median": 0.0546875,
+        "validation_max": 0.0546875
+      }
+    }
+  },
+  "addition": {
+    "n": 617,
+    "validation_max": 0.35546875,
+    "validation_median": 0.216796875,
+    "spearman_min_depth_query_norm": -0.9655315277954961,
+    "by_depth": {
+      "1": {
+        "n": 53,
+        "query_grad_median": 0.10905728489160538,
+        "query_grad_range": [
+          0.0700301006436348,
+          0.17142926156520844
+        ],
+        "input_grad_median": 0.3714323937892914,
+        "validation_median": 0.279296875,
+        "validation_max": 0.35546875
+      },
+      "2": {
+        "n": 155,
+        "query_grad_median": 0.00713648134842515,
+        "query_grad_range": [
+          0.00330162001773715,
+          0.015109800733625889
+        ],
+        "input_grad_median": 0.3584999740123749,
+        "validation_median": 0.216796875,
+        "validation_max": 0.3359375
+      },
+      "3": {
+        "n": 210,
+        "query_grad_median": 0.00038039252103772014,
+        "query_grad_range": [
+          0.00017072752234525979,
+          0.0011222229804843664
+        ],
+        "input_grad_median": 0.2823392301797867,
+        "validation_median": 0.2548828125,
+        "validation_max": 0.337890625
+      },
+      "4": {
+        "n": 139,
+        "query_grad_median": 2.5106341126956977e-05,
+        "query_grad_range": [
+          8.03176317276666e-06,
+          6.688266876153648e-05
+        ],
+        "input_grad_median": 0.27306002378463745,
+        "validation_median": 0.216796875,
+        "validation_max": 0.30859375
+      },
+      "5": {
+        "n": 45,
+        "query_grad_median": 1.6734569499021745e-06,
+        "query_grad_range": [
+          5.090676040708786e-07,
+          6.1538171394204255e-06
+        ],
+        "input_grad_median": 0.26803338527679443,
+        "validation_median": 0.216796875,
+        "validation_max": 0.271484375
+      },
+      "6": {
+        "n": 15,
+        "query_grad_median": 1.0764689051256937e-07,
+        "query_grad_range": [
+          4.3899035517824814e-08,
+          3.482981298930099e-07
+        ],
+        "input_grad_median": 0.2818259000778198,
+        "validation_median": 0.216796875,
+        "validation_max": 0.259765625
+      }
+    }
+  }
+}

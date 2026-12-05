@@ -1,0 +1,47 @@
+{
+  "n3_screen": {
+    "planned": 1234,
+    "recorded": 1234,
+    "completed": 1234,
+    "updates": 61700,
+    "weights_present": 1234,
+    "test_records": 0,
+    "matched_initial_and_data_groups": 2,
+    "jobs_sha256": "195e499a90996fa8f6ca50a370346b3ffa20d7d1c48e86a1b5e9d8ac7c82faad",
+    "train_seconds_median": 0.4541147284999738,
+    "train_seconds_range": [
+      0.40560305700000754,
+      0.7067996880000464
+    ]
+  },
+  "token_long": {
+    "planned": 28,
+    "recorded": 28,
+    "completed": 28,
+    "updates": 42000,
+    "weights_present": 28,
+    "test_records": 28,
+    "matched_initial_and_data_groups": 4,
+    "jobs_sha256": "a514b10d434d48672b43a2f7581847f269d1df9919f5f67fa65e4f9b917fe291",
+    "train_seconds_median": 35.72629998600007,
+    "train_seconds_range": [
+      23.635333664000086,
+      38.36859725500017
+    ]
+  },
+  "branch_retrain": {
+    "planned": 8,
+    "recorded": 8,
+    "completed": 8,
+    "updates": 12000,
+    "weights_present": 8,
+    "test_records": 8,
+    "matched_initial_and_data_groups": 2,
+    "jobs_sha256": "b6fdbb9ec36b1dbc50b51d7912f166f742ea183f6d4340f2c8893ac11b9f8ea3",
+    "train_seconds_median": 14.937765925999997,
+    "train_seconds_range": [
+      8.522144808999883,
+      23.843266545999995
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "identity_grad_bitwise": true,
+  "bias_changes_forward": true,
+  "checks": {
+    "identity": {
+      "same_forward_within_bias": true,
+      "finite": true,
+      "zero_preserved": true,
+      "loss": 2.683900833129883,
+      "input_grad_norm": 0.48615241050720215,
+      "query_grad_norm": 0.17244572937488556,
+      "query_grad_fraction": 0.35471537709236145,
+      "parameter_grad_norm": 6.815590858459473
+    },
+    "token_restore16": {
+      "same_forward_within_bias": true,
+      "finite": true,
+      "zero_preserved": true,
+      "loss": 2.683900833129883,
+      "input_grad_norm": 0.6397297978401184,
+      "query_grad_norm": 0.6293326616287231,
+      "query_grad_fraction": 0.9837476015090942,
+      "parameter_grad_norm": 7.200347423553467
+    },
+    "contrast4": {
+      "same_forward_within_bias": true,
+      "finite": true,
+      "zero_preserved": true,
+      "loss": 2.683900833129883,
+      "input_grad_norm": 0.461773157119751,
+      "query_grad_norm": 0.2202416956424713,
+      "query_grad_fraction": 0.4769478142261505,
+      "parameter_grad_norm": 6.242183685302734
+    },
+    "query8": {
+      "same_forward_within_bias": true,
+      "finite": true,
+      "zero_preserved": true,
+      "loss": 2.683900833129883,
+      "input_grad_norm": 1.4783445596694946,
+      "query_grad_norm": 1.377023696899414,
+      "query_grad_fraction": 0.9314633011817932,
+      "parameter_grad_norm": 8.755256652832031
+    },
+    "diag3_identity": {
+      "same_forward_within_bias": true,
+      "finite": true,
+      "zero_preserved": true,
+      "loss": 2.674168109893799,
+      "input_grad_norm": 0.7343838214874268,
+      "query_grad_norm": 0.6576293110847473,
+      "query_grad_fraction": 0.895484447479248,
+      "parameter_grad_norm": 7.183018684387207
+    },
+    "diag3_token_restore16": {
+      "same_forward_within_bias": true,
+      "finite": true,
+      "zero_preserved": true,
+      "loss": 2.674168109893799,
+      "input_grad_norm": 0.9574292302131653,
+      "query_grad_norm": 0.9525530338287354,
+      "query_grad_fraction": 0.9949069619178772,
+      "parameter_grad_norm": 10.630646705627441
+    }
+  }
+}

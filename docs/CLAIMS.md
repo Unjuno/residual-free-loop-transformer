@@ -9,3 +9,7 @@
 | RFLT-006 | Gradient magnitude alone ensures trainability | Not supported; serial gain4/sqrt increased query norm but Test remained 6.01% |
 | RFLT-007 | Compression and speedup relative to residual baseline | Untested |
 | RFLT-008 | Entire 19,714-route 3,000-step search complete | False: 28 complete, 19,686 structures pending |
+| RFLT-009 | Query gradient decreases with shortest route depth while whole-input gradient remains comparable | Observed descriptively in all 617 three-block routes, seed6110; not causal or seed-general |
+| RFLT-010 | Token-wise gradient restoration alone solves deep serial memory | Not supported in fixed seed6111, 1,500 updates; all tested six-visit variants remained at 6.54% |
+| RFLT-011 | Long branch can perform Mod4 inference and learn independently | Observed frozen ablations and two archived-seed retrainings; no matched-work necessity claim |
+| RFLT-012 | Three-block original 3,000-step search completed | False: 617 routes completed only at 50 steps; fixed followups 1,500 steps |

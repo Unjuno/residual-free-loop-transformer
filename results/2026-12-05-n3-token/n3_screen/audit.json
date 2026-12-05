@@ -1,0 +1,65 @@
+{
+  "identity_logits_and_parameter_grad_bitwise_equal": true,
+  "checks": {
+    "identity": {
+      "same_forward": true,
+      "zero_preserved": true,
+      "param_grad_cos_to_exact": 1.000001072883606,
+      "loss": 3.4191091060638428,
+      "input_grad_norm": 0.5722776651382446,
+      "query_grad_norm": 0.15752744674682617,
+      "query_grad_fraction": 0.27526402473449707,
+      "parameter_grad_norm": 9.764387130737305
+    },
+    "gain2": {
+      "same_forward": true,
+      "zero_preserved": true,
+      "param_grad_cos_to_exact": 0.7736619114875793,
+      "loss": 3.4191091060638428,
+      "input_grad_norm": 3.1298084259033203,
+      "query_grad_norm": 0.31502535939216614,
+      "query_grad_fraction": 0.10065323859453201,
+      "parameter_grad_norm": 21.057043075561523
+    },
+    "gain4": {
+      "same_forward": true,
+      "zero_preserved": true,
+      "param_grad_cos_to_exact": 0.41896381974220276,
+      "loss": 3.4191091060638428,
+      "input_grad_norm": 24.1024169921875,
+      "query_grad_norm": 0.630321741104126,
+      "query_grad_fraction": 0.026151806116104126,
+      "parameter_grad_norm": 106.81354522705078
+    },
+    "sqrt_rms": {
+      "same_forward": true,
+      "zero_preserved": true,
+      "param_grad_cos_to_exact": 0.9826027750968933,
+      "loss": 3.4191091060638428,
+      "input_grad_norm": 0.5794361233711243,
+      "query_grad_norm": 0.1316201388835907,
+      "query_grad_fraction": 0.22715210914611816,
+      "parameter_grad_norm": 10.036724090576172
+    },
+    "log_rms": {
+      "same_forward": true,
+      "zero_preserved": true,
+      "param_grad_cos_to_exact": 0.9943110942840576,
+      "loss": 3.4191091060638428,
+      "input_grad_norm": 0.5815842151641846,
+      "query_grad_norm": 0.14111119508743286,
+      "query_grad_fraction": 0.2426324337720871,
+      "parameter_grad_norm": 9.921807289123535
+    },
+    "restore16": {
+      "same_forward": true,
+      "zero_preserved": true,
+      "param_grad_cos_to_exact": 0.7571005821228027,
+      "loss": 3.4191091060638428,
+      "input_grad_norm": 0.8430275917053223,
+      "query_grad_norm": 0.21598213911056519,
+      "query_grad_fraction": 0.2561981976032257,
+      "parameter_grad_norm": 25.69199562072754
+    }
+  }
+}

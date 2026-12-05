@@ -4,3 +4,5 @@
 3. Factorial gradient research: select finite gain grids, componentwise and tokenwise RMS transforms, true vs modified adjoints, clipping and optimizer controls, forward sensitivity and intervention. Test >10 independent seeds; no test reuse for selection.
 4. Causal ablations: short-only, long-only, long branch removed before retraining, equal total work and equal active parameters. Tasks requiring depth and independent positive controls.
 5. Compression: compare shared to untied models at matched accuracy/work, then language modeling. Report failures, time, memory and FLOPs, never infer compression from removing parameter-free residual adds.
+
+Extension (2026-12-05): all 617 three-block routes screened at 50 updates; fixed tokenwise/forward-bias comparison and branch retraining completed. Next: continue frozen 3,000-step enumeration without eliminating low early performers, run >10 independent seeds, isolate token preservation and optimizer/clip effects, compare shared BAB with untied three-visit controls and active-compute budgets. No LLM or speed claim.

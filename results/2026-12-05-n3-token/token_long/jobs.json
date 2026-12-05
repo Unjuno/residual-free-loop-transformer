@@ -1,0 +1,626 @@
+[
+  {
+    "id": "M2-0dea90f3247f41837467_identity_memory_s6111",
+    "route_id": "M2-0dea90f3247f41837467",
+    "stages": [
+      [
+        "ABAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "identity",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 4,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M2-0dea90f3247f41837467_token_restore16_memory_s6111",
+    "route_id": "M2-0dea90f3247f41837467",
+    "stages": [
+      [
+        "ABAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "token_restore16",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 4,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M2-0dea90f3247f41837467_contrast4_memory_s6111",
+    "route_id": "M2-0dea90f3247f41837467",
+    "stages": [
+      [
+        "ABAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "contrast4",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 4,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M2-0dea90f3247f41837467_query8_memory_s6111",
+    "route_id": "M2-0dea90f3247f41837467",
+    "stages": [
+      [
+        "ABAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "query8",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 4,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M2-0dea90f3247f41837467_diag3_identity_memory_s6111",
+    "route_id": "M2-0dea90f3247f41837467",
+    "stages": [
+      [
+        "ABAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "diag3_identity",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 4,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M2-0dea90f3247f41837467_diag3_token_restore16_memory_s6111",
+    "route_id": "M2-0dea90f3247f41837467",
+    "stages": [
+      [
+        "ABAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "diag3_token_restore16",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 4,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M2-0dea90f3247f41837467_identity_addition_s6111",
+    "route_id": "M2-0dea90f3247f41837467",
+    "stages": [
+      [
+        "ABAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "identity",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 4,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M2-0dea90f3247f41837467_token_restore16_addition_s6111",
+    "route_id": "M2-0dea90f3247f41837467",
+    "stages": [
+      [
+        "ABAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "token_restore16",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 4,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M2-0dea90f3247f41837467_diag3_identity_addition_s6111",
+    "route_id": "M2-0dea90f3247f41837467",
+    "stages": [
+      [
+        "ABAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "diag3_identity",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 4,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M2-0dea90f3247f41837467_diag3_token_restore16_addition_s6111",
+    "route_id": "M2-0dea90f3247f41837467",
+    "stages": [
+      [
+        "ABAB"
+      ]
+    ],
+    "physical_blocks": 2,
+    "mode": "diag3_token_restore16",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 4,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M3-2a9e4a774f96bf50fdbc_identity_memory_s6111",
+    "route_id": "M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "identity",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "M3-2a9e4a774f96bf50fdbc_token_restore16_memory_s6111",
+    "route_id": "M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "token_restore16",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "M3-2a9e4a774f96bf50fdbc_contrast4_memory_s6111",
+    "route_id": "M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "contrast4",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "M3-2a9e4a774f96bf50fdbc_query8_memory_s6111",
+    "route_id": "M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "query8",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "M3-2a9e4a774f96bf50fdbc_diag3_identity_memory_s6111",
+    "route_id": "M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "diag3_identity",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "M3-2a9e4a774f96bf50fdbc_diag3_token_restore16_memory_s6111",
+    "route_id": "M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "diag3_token_restore16",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "M3-2a9e4a774f96bf50fdbc_identity_addition_s6111",
+    "route_id": "M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "identity",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "M3-2a9e4a774f96bf50fdbc_token_restore16_addition_s6111",
+    "route_id": "M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "token_restore16",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "M3-2a9e4a774f96bf50fdbc_diag3_identity_addition_s6111",
+    "route_id": "M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "diag3_identity",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "M3-2a9e4a774f96bf50fdbc_diag3_token_restore16_addition_s6111",
+    "route_id": "M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "diag3_token_restore16",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "M3-9069f07d39862baa6c64_identity_memory_s6111",
+    "route_id": "M3-9069f07d39862baa6c64",
+    "stages": [
+      [
+        "A",
+        "BCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "identity",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 1,
+    "max_depth": 5,
+    "revisit": true
+  },
+  {
+    "id": "M3-9069f07d39862baa6c64_identity_addition_s6111",
+    "route_id": "M3-9069f07d39862baa6c64",
+    "stages": [
+      [
+        "A",
+        "BCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "identity",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 1,
+    "max_depth": 5,
+    "revisit": true
+  },
+  {
+    "id": "M3-1bc835753e72647d48db_identity_memory_s6111",
+    "route_id": "M3-1bc835753e72647d48db",
+    "stages": [
+      [
+        "AB",
+        "BCAC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "identity",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 2,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M3-1bc835753e72647d48db_identity_addition_s6111",
+    "route_id": "M3-1bc835753e72647d48db",
+    "stages": [
+      [
+        "AB",
+        "BCAC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "identity",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 2,
+    "max_depth": 4,
+    "revisit": true
+  },
+  {
+    "id": "M3-bdacca9a2a8a21978d09_identity_memory_s6111",
+    "route_id": "M3-bdacca9a2a8a21978d09",
+    "stages": [
+      [
+        "AB",
+        "BC",
+        "CA"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "identity",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 2,
+    "max_depth": 2,
+    "revisit": false
+  },
+  {
+    "id": "M3-bdacca9a2a8a21978d09_identity_addition_s6111",
+    "route_id": "M3-bdacca9a2a8a21978d09",
+    "stages": [
+      [
+        "AB",
+        "BC",
+        "CA"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "identity",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": false,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 2,
+    "max_depth": 2,
+    "revisit": false
+  },
+  {
+    "id": "CTRL-residual-M3-2a9e4a774f96bf50fdbc_identity_memory_s6111",
+    "route_id": "CTRL-residual-M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "identity",
+    "task": "memory",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": true,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  },
+  {
+    "id": "CTRL-residual-M3-2a9e4a774f96bf50fdbc_identity_addition_s6111",
+    "route_id": "CTRL-residual-M3-2a9e4a774f96bf50fdbc",
+    "stages": [
+      [
+        "ABCABC"
+      ]
+    ],
+    "physical_blocks": 3,
+    "mode": "identity",
+    "task": "addition",
+    "seed": 6111,
+    "dim": 64,
+    "batch": 32,
+    "steps": 1500,
+    "warmup": 100,
+    "residual": true,
+    "output": "/mnt/data/rflt_next/token_long",
+    "min_depth": 6,
+    "max_depth": 6,
+    "revisit": true
+  }
+]
