@@ -1,0 +1,50 @@
+{
+  "planned": 100,
+  "completed": 100,
+  "updates": 150000,
+  "test_models": 100,
+  "ood_test_models": 40,
+  "nonfinite_failures": 0,
+  "verified_weight_hashes": 100,
+  "paired_initial_stream_params": true,
+  "recomputed_stream_hashes": 20,
+  "independent_split_exact_ordered_input_overlap": {
+    "memory": {
+      "eval_pair_overlap": {
+        "val:test": 0
+      },
+      "train_overlap": {
+        "val": 0,
+        "test": 0
+      }
+    },
+    "addition": {
+      "eval_pair_overlap": {
+        "val:test": 0,
+        "val:ood_val": 0,
+        "val:ood_test": 0,
+        "test:ood_val": 0,
+        "test:ood_test": 0,
+        "ood_val:ood_test": 0
+      },
+      "train_overlap": {
+        "val": 0,
+        "test": 0,
+        "ood_val": 0,
+        "ood_test": 0
+      }
+    }
+  },
+  "recomputed_test_counts": true,
+  "preflight_count": 20,
+  "deployment_bitwise_count": 20,
+  "actual_update_diagnostics": 400,
+  "wall_seconds": 29.059779944000184,
+  "hashes": {
+    "counts.tsv": "101a9160f69d7444953bc2a798d85e191edfa69d3fc408343adfd791b5ac20d9",
+    "all_runs.jsonl": "72a9c26ca797215d2cfa35daa324a578b39e5751104babd1d1a9a44c6ef80db3",
+    "test_predictions.npz": "114f2fbda2f05cf2de9b844e981a38c08181acf2a5df7a8c5545840f9f3180c8",
+    "evaluation_lock.json": "54a5a85f97f7ed333cb5378363937b3d219174333d18f6ae800680bddaaa6fc6",
+    "summary.json": "6d4738682c2343e9f7d1b8dc43e170fc978849601aff5a9e056e9644e0584f07"
+  }
+}

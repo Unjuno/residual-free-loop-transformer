@@ -33,3 +33,9 @@
 - Observed: 6->8 local-off highest exploratory Mod4 OOD mean79.43%; same-edge local-on67.12%; not established statistical superiority. Scheduled edge activation depends on task and seed.
 - VERIFIED: residual-aware exact closure + 9 iterations reproduces parameter gradient on 96 states (max relative error2.04e-7); truncated alignment structure dependent. No approximate training speed claim.
 - Report: [single-edge extension](../results/residual_single_edge_20261207/REPORT.md).
+
+## 2026-12-07 — independent confirmation
+- Memory G backward-only: rescue observed independently (one additional seed, +8.39 pp average; CI [-17.13,33.92]); FAIL prespecified superiority, not equivalence. Restricted steps unchanged. G deployment in A exact elementwise logits on all 10 Test sets.
+- Mod4 6->8 local-off OOD 65.02%, same-edge local-on 57.84%, prior strongest local-on 59.67%; FAIL both-contrast superiority criterion, ID favors local-on.
+- Actual truncated k2/k4 training: CPU equal-update time increased, mean OOD Validation decreased in both B/D; no actual parallel GPU evidence. k9 initial-state gradient equivalence verified in six additional cases.
+- Evidence: [report](../results/residual_confirmation_20261207/REPORT.md). No general speed/compression or LLM advantage established.
