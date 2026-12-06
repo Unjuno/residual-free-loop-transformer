@@ -1,0 +1,82 @@
+[
+  {
+    "task": "memory",
+    "route": "serial",
+    "residual": false,
+    "forward_equal": true,
+    "identity_grad_bitwise_equal": true,
+    "identity_grad_relative_error": 0.0,
+    "params": "017da9f549442a0653051208dbda8e7802b53d53931ad07cd581090377bbbff4",
+    "query_gain": 64.0
+  },
+  {
+    "task": "memory",
+    "route": "serial",
+    "residual": true,
+    "forward_equal": true,
+    "identity_grad_bitwise_equal": true,
+    "identity_grad_relative_error": 0.0,
+    "params": "017da9f549442a0653051208dbda8e7802b53d53931ad07cd581090377bbbff4",
+    "query_gain": 64.0
+  },
+  {
+    "task": "memory",
+    "route": "parallel",
+    "residual": false,
+    "forward_equal": true,
+    "identity_grad_bitwise_equal": true,
+    "identity_grad_relative_error": 0.0,
+    "params": "017da9f549442a0653051208dbda8e7802b53d53931ad07cd581090377bbbff4",
+    "query_gain": 1.999979671223095
+  },
+  {
+    "task": "memory",
+    "route": "parallel",
+    "residual": true,
+    "forward_equal": true,
+    "identity_grad_bitwise_equal": false,
+    "identity_grad_relative_error": 4.333140957157866e-09,
+    "params": "017da9f549442a0653051208dbda8e7802b53d53931ad07cd581090377bbbff4",
+    "query_gain": 23.419783343645793
+  },
+  {
+    "task": "addition",
+    "route": "serial",
+    "residual": false,
+    "forward_equal": true,
+    "identity_grad_bitwise_equal": true,
+    "identity_grad_relative_error": 0.0,
+    "params": "017da9f549442a0653051208dbda8e7802b53d53931ad07cd581090377bbbff4",
+    "query_gain": 64.0
+  },
+  {
+    "task": "addition",
+    "route": "serial",
+    "residual": true,
+    "forward_equal": true,
+    "identity_grad_bitwise_equal": true,
+    "identity_grad_relative_error": 0.0,
+    "params": "017da9f549442a0653051208dbda8e7802b53d53931ad07cd581090377bbbff4",
+    "query_gain": 64.0
+  },
+  {
+    "task": "addition",
+    "route": "parallel",
+    "residual": false,
+    "forward_equal": true,
+    "identity_grad_bitwise_equal": true,
+    "identity_grad_relative_error": 0.0,
+    "params": "017da9f549442a0653051208dbda8e7802b53d53931ad07cd581090377bbbff4",
+    "query_gain": 4.0
+  },
+  {
+    "task": "addition",
+    "route": "parallel",
+    "residual": true,
+    "forward_equal": true,
+    "identity_grad_bitwise_equal": false,
+    "identity_grad_relative_error": 1.4456039920673902e-08,
+    "params": "017da9f549442a0653051208dbda8e7802b53d53931ad07cd581090377bbbff4",
+    "query_gain": 4.0
+  }
+]

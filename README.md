@@ -2,7 +2,14 @@
 
 Public research: residual-free forward computation routes and backward-only gradient transformations. 日本語の研究報告と再現コードを公開する。
 
-## Latest extension (2026-12-05 JST)
+## Matched residual controls (2026-12-06 JST)
+- 72 new trainings, 108,000 updates, three new paired seeds; residual on/off × identical routes × identity/Gain2. All 72 independent Test evaluations completed.
+- Memory: A / BCABC reached 100% with and without residuals. Mod4 AB / BC / CA standard backward OOD: residual-free 64.56%, residual 77.06%; residual-free lost in all three seeds. No established accuracy superiority from residual removal.
+- BAB alone, residual-free Gain2 OOD 71.79% vs identity 65.39%; improvement in all three seeds. Same Gain2 residual comparator 66.34%, but one seed reverses the advantage. Not stable superiority.
+- CPU reference forward latency is lower without residuals under measured conditions; same parameter count, no demonstrated compression or GPU/LLM speedup.
+- [Matched report](results/2026-12-06-matched/REPORT_JA.md), [all 72 runs](results/2026-12-06-matched/all_72_runs.csv), [audit](results/2026-12-06-matched/audit_all.json).
+
+## Earlier extension (2026-12-05 JST)
 - **1,270 new trainings / 115,700 updates**: all 617 three-block routes × two tasks at 50 updates, 28 fixed 1,500-step comparisons, and eight branch retrainings. 36 independent Test models; 12 archived model ablations.
 - At initialization, median memory query-adjoint norm decreases by ~852,628x from shortest depth one to six, while whole-input norm remains similar. A per-token restore amplified the initial six-visit query adjoint by ~2.07M without rescuing memory accuracy (6.54%).
 - Three-block A / BCABC reached memory Test 100%; AB / BC / CA reached Mod4 Test 100% and OOD 80.79% at one seed. The latter has no branch-local recurrence.

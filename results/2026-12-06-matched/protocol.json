@@ -1,0 +1,1100 @@
+{
+  "jobs": [
+    {
+      "id": "memory_serial_r0_identity_s6120",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_serial_r0_gain2_s6120",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_serial_r1_identity_s6120",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_serial_r1_gain2_s6120",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r0_identity_s6120",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r0_gain2_s6120",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r1_identity_s6120",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r1_gain2_s6120",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r0_identity_s6120",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r0_gain2_s6120",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r1_identity_s6120",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r1_gain2_s6120",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_r0_identity_s6120",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "addition_parallel_r0_gain2_s6120",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "addition_parallel_r1_identity_s6120",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "addition_parallel_r1_gain2_s6120",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "memory_serial_r0_identity_s6121",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_serial_r0_gain2_s6121",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_serial_r1_identity_s6121",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_serial_r1_gain2_s6121",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r0_identity_s6121",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r0_gain2_s6121",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r1_identity_s6121",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r1_gain2_s6121",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r0_identity_s6121",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r0_gain2_s6121",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r1_identity_s6121",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r1_gain2_s6121",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_r0_identity_s6121",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "addition_parallel_r0_gain2_s6121",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "addition_parallel_r1_identity_s6121",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "addition_parallel_r1_gain2_s6121",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "memory_serial_r0_identity_s6122",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_serial_r0_gain2_s6122",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_serial_r1_identity_s6122",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_serial_r1_gain2_s6122",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r0_identity_s6122",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r0_gain2_s6122",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r1_identity_s6122",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "memory",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "memory_parallel_r1_gain2_s6122",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "A",
+          "BCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "memory",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 1,
+      "max_depth": 5,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r0_identity_s6122",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r0_gain2_s6122",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r1_identity_s6122",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_serial_r1_gain2_s6122",
+      "route_id": "serial",
+      "stages": [
+        [
+          "ABCABC"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 6,
+      "max_depth": 6,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_r0_identity_s6122",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "addition_parallel_r0_gain2_s6122",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "addition_parallel_r1_identity_s6122",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    },
+    {
+      "id": "addition_parallel_r1_gain2_s6122",
+      "route_id": "parallel",
+      "stages": [
+        [
+          "AB",
+          "BC",
+          "CA"
+        ]
+      ],
+      "physical_blocks": 3,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/runs",
+      "min_depth": 2,
+      "max_depth": 2,
+      "revisit": false
+    }
+  ],
+  "test_seed": 2026120617,
+  "test_n": 2048,
+  "ood_n": 1536,
+  "analysis": "All completed full paired seed panels reported; no exclusion by performance. Primary matched residual/no-residual delta for each route/gain, and parallel and gain effects within each residual state. OOD is primary for addition; ID is primary for memory. Practical superiority: >2pp mean paired advantage and all 3 paired differences positive; noninferiority descriptive: >=-2pp for all 3. With n=3 descriptive, not powered. No selection on Test. Seed 6120,6121,6122 all new. If runtime constrained stop only at complete groups or explicitly disclose incomplete groups."
+}

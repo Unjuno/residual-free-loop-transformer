@@ -1,0 +1,14 @@
+{
+  "device": "CPU",
+  "threads": 1,
+  "batch_sizes": [
+    1,
+    32
+  ],
+  "warmup_forward_calls": 20,
+  "repeats": 5,
+  "calls_per_repeat": 30,
+  "models": "seed6120 identity no-residual checkpoint loaded into both residue variants per task and route; same inputs; Gain2 does not alter inference computation.",
+  "timing": "perf_counter; alternating residual flag order per repeat; torch.inference_mode(); no concurrent training; median per model",
+  "scope": "reference implementation serial branch execution; not GPU or real concurrent-branch latency"
+}

@@ -1,0 +1,548 @@
+{
+  "jobs": [
+    {
+      "id": "addition_parallel_abab_r0_identity_s6120",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r0_gain2_s6120",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r1_identity_s6120",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r1_gain2_s6120",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r0_identity_s6120",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r0_gain2_s6120",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r1_identity_s6120",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r1_gain2_s6120",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6120,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r0_identity_s6121",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r0_gain2_s6121",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r1_identity_s6121",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r1_gain2_s6121",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r0_identity_s6121",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r0_gain2_s6121",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r1_identity_s6121",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r1_gain2_s6121",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6121,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r0_identity_s6122",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r0_gain2_s6122",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r1_identity_s6122",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_parallel_abab_r1_gain2_s6122",
+      "route_id": "parallel_abab",
+      "stages": [
+        [
+          "A",
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 1,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r0_identity_s6122",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r0_gain2_s6122",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": false,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r1_identity_s6122",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "identity",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    },
+    {
+      "id": "addition_long_bab_r1_gain2_s6122",
+      "route_id": "long_bab",
+      "stages": [
+        [
+          "BAB"
+        ]
+      ],
+      "physical_blocks": 2,
+      "mode": "gain2",
+      "task": "addition",
+      "seed": 6122,
+      "dim": 64,
+      "batch": 32,
+      "steps": 1500,
+      "warmup": 100,
+      "residual": true,
+      "output": "/mnt/data/rflt_matched_2026-12-06/secondary_runs",
+      "min_depth": 3,
+      "max_depth": 3,
+      "revisit": true
+    }
+  ],
+  "test_seed": 2026120617,
+  "test_n": 2048,
+  "ood_n": 1536,
+  "analysis": "Secondary direct check of prior two-block A/BAB and BAB findings. All paired differences; three new seeds. Compare residual removal and gain within each route, not different total calls. No test selection."
+}

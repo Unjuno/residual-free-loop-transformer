@@ -13,3 +13,9 @@
 | RFLT-010 | Token-wise gradient restoration alone solves deep serial memory | Not supported in fixed seed6111, 1,500 updates; all tested six-visit variants remained at 6.54% |
 | RFLT-011 | Long branch can perform Mod4 inference and learn independently | Observed frozen ablations and two archived-seed retrainings; no matched-work necessity claim |
 | RFLT-012 | Three-block original 3,000-step search completed | False: 617 routes completed only at 50 steps; fixed followups 1,500 steps |
+
+## Matched comparator correction (2026-12-06)
+- RFLT-003: residual-free parallel learning remains supported on memory, but matched residual parallel models also reached 100%. Parallelization benefits are not residual-removal benefits.
+- RFLT-005: BAB alone with no residual and Gain2 improved OOD in all three new seeds; still not established for all routes or as superiority over matched residual models.
+- RFLT-007: reference single-thread CPU latency improved modestly on tested equal-work shapes; compression, GPU speed and accuracy-matched deployment superiority remain unestablished.
+- RFLT-009: matched residual-free accuracy superiority: not supported by the 48-run primary panel. Standard parallel Mod4 lost OOD in all three seeds (mean -12.50 pp). See additional 24-run comparison and limitations in [report](../results/2026-12-06-matched/REPORT_JA.md).

@@ -1,0 +1,20 @@
+{
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "device": "cpu",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "reported_clock_mhz_range": [
+    2596.142,
+    2596.142
+  ],
+  "logical_cpus": 5,
+  "torch_threads": 1,
+  "torch_interop_threads": 1,
+  "batch": 32,
+  "dtype": "float32",
+  "deterministic_algorithms": true,
+  "backend": "PyTorch CPU SDPA; no autocast; no quantization",
+  "workers": 4,
+  "steps": 1500
+}

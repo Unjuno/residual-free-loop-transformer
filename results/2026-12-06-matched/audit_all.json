@@ -1,0 +1,51 @@
+{
+  "planned": 48,
+  "completed": 48,
+  "complete_panels": [
+    [
+      "addition",
+      6120
+    ],
+    [
+      "addition",
+      6121
+    ],
+    [
+      "addition",
+      6122
+    ],
+    [
+      "memory",
+      6120
+    ],
+    [
+      "memory",
+      6121
+    ],
+    [
+      "memory",
+      6122
+    ]
+  ],
+  "paired_initial_hash": true,
+  "paired_training_stream": true,
+  "paired_parameter_count": true,
+  "recomputed_test_correct": true,
+  "recomputed_weight_hash": true,
+  "source_hashes": {
+    "matched_factorial.py": "e6b66df70cb4965abdd85e16b036e8d9d76abf76ea9747eb5700f818cad12656",
+    "gaf_pilot.py": "ab4351969913f2bae76dd0e5fd53d100b6c841615cfee96c869d18de11c14c02",
+    "route_model.py": "642bb124efbc126af740e77e9f3465d36a20d7d3ca8e8dcbcdcad09518254b17",
+    "train_routes.py": "3868f5d5358c0e128f249b6a6dd5d4f12faea1181579a340dc7f80589be60e97",
+    "base/experiment.py": "e32424acb9163677698ec1b810122e12cdc349d32e314aaa786e652de7ab6340",
+    "base/addition_run.py": "3911fa297c716e76b93cc57eadfe554678e47e5b006fc432c70c546a8ed4b183"
+  },
+  "secondary_completed": 24,
+  "secondary_paired_initial_hash": true,
+  "secondary_paired_training_stream": true,
+  "secondary_recomputed_test_correct": true,
+  "secondary_recomputed_weight_hash": true,
+  "total_completed": 72,
+  "total_updates": 108000,
+  "benchmark_complete": true
+}
