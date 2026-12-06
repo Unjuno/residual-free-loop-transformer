@@ -1,0 +1,17 @@
+# Literature map (2026-12-07 JST)
+First-pass primary abstract / official publication review; full appendices, all implementations, exact equivalence and reproductions remain pending. No novelty claim.
+- Identity Mappings in Deep Residual Networks (ECCV 2016), https://arxiv.org/abs/1603.05027 : identity gradient and forward paths.
+- Shattered Gradients (ICML 2017), https://arxiv.org/abs/1702.08591 ; dynamical isometry, https://arxiv.org/abs/1711.04735 : gradient correlations and singular-value conditioning.
+- Signal Propagation in Transformers (NeurIPS 2022); ReZero https://arxiv.org/abs/2003.04887 ; DeepNorm https://arxiv.org/abs/2203.00555 ; Cutting the Skip (ViT preprint) https://arxiv.org/abs/2510.00345 : initialization, residual scale, stability and rank collapse. Do not transfer ViT claims to language models.
+- DenseNet (CVPR 2017), https://doi.org/10.1109/CVPR.2017.243 ; SparseNet (ECCV 2018); FractalNet: dense/sparse paths, concatenation and multi-path architecture precedents; fixed additive one-to-many skips not novel.
+- DenseFormer https://arxiv.org/abs/2402.02622 : depth-weighted averaging. Fixed state mixing is related, not presumed identical because state definition/normalization differ.
+- ResFormer / Value Residual Learning (ACL 2025), https://doi.org/10.18653/v1/2025.acl-long.1375 : value-space paths, different location from current full hidden-state additions.
+- DeepCrossAttention (ICML 2025); MUDDFormer (ICML 2025): learned cross-depth connectivity/mixing; compare forward-only and joint variants.
+- LAuReL https://arxiv.org/abs/2411.07501 ; Hyper-Connections https://arxiv.org/abs/2409.19606 ; mHC (ICML 2026): learned residual transformations/streams, mixing constraints.
+- Attention Residuals https://arxiv.org/abs/2603.15031 (official code/pseudocode available); Delta Attention Residuals https://arxiv.org/abs/2605.18855 ; Deep Delta Learning https://arxiv.org/abs/2601.00417 ; Grouped Hyper-Connections https://arxiv.org/abs/2611.31350 ; Depth-Attention https://arxiv.org/abs/2606.05014 : relevant recent preprints; adaptive mixing, memory/compute and redundancy. No superiority inferred.
+- Edge Pruning (NeurIPS 2024): circuit interpretability/pruning, not automatically training acceleration.
+- Deep Equilibrium Models https://arxiv.org/abs/1909.01377 ; Phantom Gradient https://arxiv.org/abs/2111.05177 : implicit gradients/approximation, different from exact finite DAG recurrence.
+- Highway-BP (ICLR 2025): backward acceleration using residual graph paths; critical comparison, detailed equivalence and cost audit needed. GrAPE (Gradient-Aligned Projected Error, ICLR 2026): projected gradient alignment; critical comparison, distinguish from unrelated quantum-control acronym.
+- PCGrad https://arxiv.org/abs/2001.06782 ; Synthetic Gradients https://arxiv.org/abs/1608.05343 ; Difference Target Propagation https://arxiv.org/abs/1412.7525 ; LocoProp (AISTATS 2022): alternative updates, conflict projections, local losses. Multi-task gradient conflicts differ from one loss's branch adjoints.
+- Universal Transformer https://arxiv.org/abs/1807.03819 ; Hyperloop Transformer https://arxiv.org/abs/2604.21254 : shared depth/loop designs; separate from fixed residual-edge placement.
+Pending: recurrent backpropagation original derivations, Loopback Transformer identification, natural gradient, Gauss–Newton, Krylov/preconditioning, implementation licenses, full-text/appendix review, reproductions of strong matched baselines. The pilot was deliberately small; no large-scale training launched. 

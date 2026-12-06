@@ -6,3 +6,7 @@
 5. Compression: compare shared to untied models at matched accuracy/work, then language modeling. Report failures, time, memory and FLOPs, never infer compression from removing parameter-free residual adds.
 
 Extension (2026-12-05): all 617 three-block routes screened at 50 updates; fixed tokenwise/forward-bias comparison and branch retraining completed. Next: continue frozen 3,000-step enumeration without eliminating low early performers, run >10 independent seeds, isolate token preservation and optimizer/clip effects, compare shared BAB with untied three-visit controls and active-compute budgets. No LLM or speed claim.
+
+
+## 2026-12-07: residual-edge and adjoint branch (separate from original route enumeration)
+Completed: 168 trainings, 138600 updates, 48 frozen-model diagnostics, 240 linear numerical cases. Next: all single long edges, distance/parity controls, adaptive edge adjoints, matched compute and independent confirmation. Full protocol: [RESEARCH_PLAN.md](RESEARCH_PLAN.md). No paid GPU authorized/launched; no running jobs. Original enumeration progress unchanged.

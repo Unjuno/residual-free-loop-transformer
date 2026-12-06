@@ -1,0 +1,54 @@
+{
+  "completed": 168,
+  "updates": 138600,
+  "unique_task_seed_configs": 84,
+  "paired_panels": 12,
+  "parameters": 51424,
+  "failed": 0,
+  "test_evaluated": 0,
+  "matched_initial_stream_params": true,
+  "verified_weight_hashes": 168,
+  "initial_exact_max_relative_error": 5.9535278040812045e-8,
+  "final_exact_max_relative_error": 2.1061475763417548e-7,
+  "virtual_sgd_decrease_checks": 336,
+  "stages": {
+    "pilot150": {
+      "completed": 84,
+      "wall_seconds": 28.87482345799998
+    },
+    "baseline1500": {
+      "completed": 12,
+      "wall_seconds": 37.93735962300002
+    },
+    "topology1500": {
+      "completed": 36,
+      "wall_seconds": 109.24476756299998
+    },
+    "joint1500": {
+      "completed": 36,
+      "wall_seconds": 115.38695275600003
+    }
+  },
+  "hardware": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu_model": "AMD EPYC 9V74",
+    "cpu_quota": "400000 100000",
+    "memory_limit_bytes": 4294967296,
+    "workers": 4,
+    "threads_per_worker": 1,
+    "width": 32,
+    "batch": 16,
+    "alpha": 0.5,
+    "clock": "not controlled/measured"
+  },
+  "source_sha256": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+  "panel_counts_sha256": "d04b9c3ca79447933265d62c46b579ed291ef0f04af117cac7a9ea6b33305c20",
+  "archive": {
+    "bytes": 33008229,
+    "sha256": "42817f7081af6f77dc8195df7dbf736a3c29379d5f7b58c2116265d6c8022abc",
+    "github_uploaded": false
+  }
+}

@@ -19,3 +19,10 @@
 - RFLT-005: BAB alone with no residual and Gain2 improved OOD in all three new seeds; still not established for all routes or as superiority over matched residual models.
 - RFLT-007: reference single-thread CPU latency improved modestly on tested equal-work shapes; compression, GPU speed and accuracy-matched deployment superiority remain unestablished.
 - RFLT-009: matched residual-free accuracy superiority: not supported by the 48-run primary panel. Standard parallel Mod4 lost OOD in all three seeds (mean -12.50 pp). See additional 24-run comparison and limitations in [report](../results/2026-12-06-matched/REPORT_JA.md).
+
+
+## 2026-12-07: separate residual-edge pilot
+- VERIFIED within this experiment: long edge 1->8 with local residual off solves memory in 2/3 seeds vs 0/3 for no residual; same 2/3 for C/D. B/C/D are not residual-free.
+- VERIFIED: 8-node finite DAG exact iteration equals standard BP by proof and FP64 audit. Mean/gain2 are modified adjoints; no consistent neural advantage across seeds. Equal receiver edge adjoints for D follow directly from equal additive weights.
+- Exploratory: memory rank rescue and frozen dependence on 1->8; D0-C0 Mod4 OOD +10.68 pp; no independent test or causal attribution.
+- UNESTABLISHED: general superiority, acceleration, SOTA competitiveness, novelty, necessity of early edges. [Report](../results/residual_branch_20261207/REPORT.md).

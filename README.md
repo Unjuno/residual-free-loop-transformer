@@ -30,3 +30,7 @@ Public research: residual-free forward computation routes and backward-only grad
 - [Research roadmap](docs/ROADMAP.md), [claim ledger](docs/CLAIMS.md), [reproduction](docs/REPRODUCIBILITY.md).
 
 Forward candidates use no residual or input reinjection; all parallel branches are transformed before arithmetic-mean merge. The finite stagewise enumeration is not an enumeration of arbitrary graphs. Gradient transforms are custom adjoints, not necessarily exact gradients. CPU branches are executed sequentially. The large binary checkpoint archives are retained separately, not committed to Git. Historic 11/24 raw checkpoints were not recovered in this revision. Original route JSONL can be regenerated from the exact enumerator and verified against the locked SHA256. Historical references have not been reverified in this revision.
+
+
+### 2026-12-07 — separate residual topology / branch-adjoint study
+168 completed exploratory trainings (84 cells at each of 150 and 1500 steps), 138600 updates, 48 frozen-model interventions, 240 linear-DAG numerical cases. [Report](results/residual_branch_20261207/REPORT.md) · [Code](experiments/residual_topology/) · [Next protocol](docs/RESEARCH_PLAN.md). Validation only; no efficiency or general superiority claim. The historical route enumeration is unchanged.
