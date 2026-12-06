@@ -26,3 +26,10 @@
 - VERIFIED: 8-node finite DAG exact iteration equals standard BP by proof and FP64 audit. Mean/gain2 are modified adjoints; no consistent neural advantage across seeds. Equal receiver edge adjoints for D follow directly from equal additive weights.
 - Exploratory: memory rank rescue and frozen dependence on 1->8; D0-C0 Mod4 OOD +10.68 pp; no independent test or causal attribution.
 - UNESTABLISHED: general superiority, acceleration, SOTA competitiveness, novelty, necessity of early edges. [Report](../results/residual_branch_20261207/REPORT.md).
+
+## 2026-12-07 — single-edge extension
+- Observed: local-off memory 7/12 successes for shortcut paths containing one attention; 0/51 for >=2 attention; no local-off edge succeeds all 3 seeds. Finite-grid association, not theorem of universal trainability.
+- Observed: local-on backward-only 1->8 rescues one seed (100/100/100 vs 100/100/38.48); local-off backward-only does not rescue despite initial query norm ratio of medians ~1265. No independent confirmation.
+- Observed: 6->8 local-off highest exploratory Mod4 OOD mean79.43%; same-edge local-on67.12%; not established statistical superiority. Scheduled edge activation depends on task and seed.
+- VERIFIED: residual-aware exact closure + 9 iterations reproduces parameter gradient on 96 states (max relative error2.04e-7); truncated alignment structure dependent. No approximate training speed claim.
+- Report: [single-edge extension](../results/residual_single_edge_20261207/REPORT.md).

@@ -1,0 +1,17 @@
+task	resid	factor	seeds	val_correct	ood_correct
+addition	0	backwardonly	6130,6131,6132	437,455,339	182,252,148
+addition	0	forwardonly	6130,6131,6132	502,440,421	462,336,196
+addition	0	joint	6130,6131,6132	418,377,352	181,220,132
+addition	0	neither	6130,6131,6132	498,503,336	431,460,199
+addition	1	backwardonly	6130,6131,6132	507,512,503	350,376,345
+addition	1	forwardonly	6130,6131,6132	504,509,499	357,387,311
+addition	1	joint	6130,6131,6132	507,505,508	334,378,388
+addition	1	neither	6130,6131,6132	504,508,506	344,350,377
+memory	0	backwardonly	6130,6131,6132	31,32,31	-,-,-
+memory	0	forwardonly	6130,6131,6132	36,32,31	-,-,-
+memory	0	joint	6130,6131,6132	512,35,512	-,-,-
+memory	0	neither	6130,6131,6132	31,32,31	-,-,-
+memory	1	backwardonly	6130,6131,6132	512,512,512	-,-,-
+memory	1	forwardonly	6130,6131,6132	512,512,123	-,-,-
+memory	1	joint	6130,6131,6132	512,512,512	-,-,-
+memory	1	neither	6130,6131,6132	512,512,197	-,-,-

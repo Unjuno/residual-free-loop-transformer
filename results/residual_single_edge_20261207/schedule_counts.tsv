@@ -1,0 +1,5 @@
+task	schedule	seeds	val_correct	ood_correct
+addition	early	6130,6131,6132	475,277,391	235,172,144
+addition	late	6130,6131,6132	500,508,359	435,459,124
+memory	early	6130,6131,6132	31,32,31	-,-,-
+memory	late	6130,6131,6132	512,424,64	-,-,-

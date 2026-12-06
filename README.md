@@ -34,3 +34,6 @@ Forward candidates use no residual or input reinjection; all parallel branches a
 
 ### 2026-12-07 — separate residual topology / branch-adjoint study
 168 completed exploratory trainings (84 cells at each of 150 and 1500 steps), 138600 updates, 48 frozen-model interventions, 240 linear-DAG numerical cases. [Report](results/residual_branch_20261207/REPORT.md) · [Code](experiments/residual_topology/) · [Next protocol](docs/RESEARCH_PLAN.md). Validation only; no efficiency or general superiority claim. The historical route enumeration is unchanged.
+
+### 2026-12-07 — exhaustive single-edge and function-separation extension
+276 new trainings / 414,000 updates; all 21 single long edges across 3 paired seeds, plus 1->8 forward-only/backward-only and 750-step switching. 264 frozen-model probes and 576 nonlinear residual-aware adjoint cases. [Report](results/residual_single_edge_20261207/REPORT.md) · [Code](experiments/residual_topology/single_edge/) · [Exact single-edge counts](results/residual_single_edge_20261207/single_counts.tsv). Validation-only; no independent Test or efficiency claim. Historical route enumeration unchanged.

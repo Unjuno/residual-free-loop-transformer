@@ -10,3 +10,6 @@ Extension (2026-12-05): all 617 three-block routes screened at 50 updates; fixed
 
 ## 2026-12-07: residual-edge and adjoint branch (separate from original route enumeration)
 Completed: 168 trainings, 138600 updates, 48 frozen-model diagnostics, 240 linear numerical cases. Next: all single long edges, distance/parity controls, adaptive edge adjoints, matched compute and independent confirmation. Full protocol: [RESEARCH_PLAN.md](RESEARCH_PLAN.md). No paid GPU authorized/launched; no running jobs. Original enumeration progress unchanged.
+
+## 2026-12-07 — single-edge extension
+All 21 single long edges completed at 1500 updates across 3 paired seeds (240 new+12 reused single-edge runs); 24 extra factor and 12 schedule runs; 264 frozen probes and 576 nonlinear adjoint cases. Next: predeclare independent seeds >=10 for memory backward-only 1->8 local-on and 1->7/2->8 local-off; Mod4 6->8 local-off vs same-edge local-on, A and strongest local-on 2->8. Include learning-rate/clipping controls, remove zero-only inference edge and verify logits; compare residual-aware truncated neural training (k1,2,3,4,8,9; k9 exact audit) vs ordinary BP at matched update, VJP, FLOP, time budgets. Then select multiple-edge grid with parity/placement controls and learned DWA/DCA baselines. Original 19,714-route enumeration untouched. No ongoing jobs.

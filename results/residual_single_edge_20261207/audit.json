@@ -1,0 +1,34 @@
+{
+  "new_training_completed": 276,
+  "new_updates": 414000,
+  "single_new": 240,
+  "single_planned": 240,
+  "single_reused": 24,
+  "single_total": 264,
+  "factor_new": 24,
+  "schedule_new": 12,
+  "test_evaluated": 0,
+  "nonfinite_failures": 0,
+  "matched_initial_stream_parameters": true,
+  "verified_weight_hashes": 300,
+  "diagnosed_checkpoints": 264,
+  "highway_cases": 576,
+  "highway_k9_max_parameter_relative_error": 2.0411939555404682e-7,
+  "factor_preflight": 48,
+  "factor_preflight_max_relative_error": 0,
+  "schedule_first_600_step_curve_checkpoints_bitwise": true,
+  "sha256": {
+    "schedule_counts.tsv": "cd150b3265b2fb5ef70f230651c09cafc8e8ff7b87225e0c3eb2e2313b1a30d9",
+    "single_counts.tsv": "300de6e4dc2bdd945b78d5d4639b385fe56db36ea39cd249be60aedec1f4013a",
+    "factor_counts.tsv": "b8f8ce0b794a75da246734b93a3fce8fa501eff2379049075ff78e",
+    "raw_runs.jsonl": "efe69a261832b66957d92a788d09a8a6735cc069f01e1277b332ecf0e2ae7340",
+    "all_runs.csv": "7035f111d41f538242fc973711c42d5be7af7069e1538eeeb91373fea9247337",
+    "summary.json": "314db944d482c58fdc26d9851a75096ddae7ef8e1c758194c114d6fc608c5670"
+  },
+  "archive": {
+    "bytes": 64282376,
+    "sha256": "7c5a7f96f8e0328f779e931ef1aabd67ac8a10aa1a378e4e1c7b3ca055bde8ef",
+    "files": 943,
+    "github_uploaded": false
+  }
+}
