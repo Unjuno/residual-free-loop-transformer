@@ -1,0 +1,56 @@
+{
+  "primary": {
+    "completed": 56,
+    "total_update_calls": 100800,
+    "retained_updates": 97650,
+    "discarded_updates": 3150,
+    "search_events": 50,
+    "verified_weight_hashes": 56,
+    "recomputed_retained_streams": 56,
+    "recomputed_validation_metrics": 84,
+    "paired_initial_params": true,
+    "matched_no_search_weight_equal": 3,
+    "preflight_cases": 2,
+    "deploy_equal": 56,
+    "nonfinite_failures": 0,
+    "test_evaluated": 0
+  },
+  "cheap": {
+    "completed": 24,
+    "total_update_calls": 43200,
+    "retained_updates": 43200,
+    "discarded_updates": 0,
+    "verified_weight_hashes": 24,
+    "recomputed_retained_streams": 24,
+    "recomputed_validation_metrics": 36,
+    "matched_no_event_weight_equal": 3,
+    "deploy_equal": 24,
+    "nonfinite_failures": 0,
+    "test_evaluated": 0,
+    "independent_confirmation": false
+  },
+  "combined": {
+    "completed": 80,
+    "actual_updates": 144000,
+    "retained_updates": 140850,
+    "discarded_updates": 3150,
+    "preflight_updates": 26
+  },
+  "archive": {
+    "file": "stagnation_halving_20261207_full.zip",
+    "bytes": 15762771,
+    "files": 183,
+    "sha256": "0db626fadc6c0ac9b6462e6904b2c99e2593cfe0714f50ad3524e2785e91f10b",
+    "github_uploaded": false
+  },
+  "sha256": {
+    "protocol.json": "db7189c7db8ca285404eb4e418813f572df10a80c94f1e3169e54ca345320dfe",
+    "preflight.json": "5d5807b45104072aeaaa295ae41955f6bd767982bc965e8228f529568d289446",
+    "summary.json": "a1a07226a7168cce92675a1fdd86a4ad6662f99cdc71fc40cf6dc33668ac5563",
+    "replay_analysis.json": "58c47555e9283b510bc0d385a231a69e69ec00f668e311ec86d37222846ab851",
+    "counts.tsv": "8afe0927cd360ada9de13b2310e1501490254b20cf98bf2296da8aaca5567ab0",
+    "cheap_protocol.json": "887e19c4b29fdc71f3d81642656c6f8762527bf8cd899e05648e330a0677dd37",
+    "cheap_summary.json": "7de59eea7b1568ca2f2ed33cf3d72df96ebe41a33d4b64318019b70c47b3ec6e",
+    "cheap_counts.tsv": "7aecc9010fc937b71d13e4b482426d95bd8e7ba7d519383d86f06659f9738677"
+  }
+}

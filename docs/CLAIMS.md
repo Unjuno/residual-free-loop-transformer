@@ -48,3 +48,8 @@
 - VERIFIED: exact cloned AdamW virtual commit (weights/moments) agrees in480 scored real commits; cheap/matched random exact final weights in8 pairs. Inference graph unchanged for40 model comparisons.
 - Observed: selected one-step holdout improvements70/120 and66/120 vs matched random50/120 and41/120; not independent events. No advantage in end accuracy/time, descriptive FAIL for tested periodic policy.
 - Observed: joint50 branch selection Mod4 OOD +4.83 pp across8 repeated states, ID -0.29 pp, no compute-matched or independent confirmation. Data RNG change does not rescue failed memory seed in tested branches. No novelty or general speed claim. [Report](../results/adaptive_virtual_residual_20261207/REPORT.md).
+
+## 2026-12-07 — stagnation-triggered search and cheap interventions
+- Exploratory: fixed 1800 update calls incl. discarded branches; periodic Mod4 OOD63.18%, trigger data61.87%, random trigger62.79%, base54.39%; trigger selection did not beat matched random. No independent superiority.
+- Exploratory followup same seeds: no extra speculative updates, cheap data66.36%, AdamW full state reset73.83% vs base54.39%; all 3 triggered Mod4 seeds improve, no-event seed exactly same weights. Unadjusted paired t95 [-10.04,48.91] pp. Both moment buffers and step count reset; mechanism unisolated; prior optimizer-reset research exists. All memory methods still solve3/4. No Test, no speed or LLM claim.
+- Audit 80 checkpoints, streams, 120 final metrics; 144000 actual update calls. [Report](../results/stagnation_halving_20261207/REPORT.md).

@@ -22,3 +22,6 @@ New fixed-weight exploratory diagnostics: 840 edge and 2760 artificial signal ca
 
 ## Adaptive virtual seed search followup
 Completed40 full training runs,128 short branches,12000 exact replay updates,2880 shadow steps. Next test low-cost multi-horizon successive halving and stagnation trigger on fresh seeds, include random and ordinary continued training with same compute budget. Reinitialization, generated data reseeding, modified adjoint seeds are different interventions. No Test or ongoing job; original route search unchanged. [Report](../results/adaptive_virtual_residual_20261207/REPORT.md).
+
+## Stagnation-triggered interventions followup
+80 new runs complete. Next freeze independent confirmation of cheap optimizer reset and data reseed, first/second moment and step-counter ablation, LR pulse and residual-on matched controls; fresh Test, corrected paired confidence intervals, matched resource costs. Complex branch search deprioritized until it beats cheap controls. Original enumeration unchanged; no ongoing jobs. [Report](../results/stagnation_halving_20261207/REPORT.md).

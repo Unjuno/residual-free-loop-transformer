@@ -46,3 +46,6 @@ Forward candidates use no residual or input reinjection; all parallel branches a
 
 ### 2026-12-07 — adaptive virtual seed search and branching
 40 new full trainings (64,800 committed updates), 128 short branches (12,800 updates), 12,000 replay updates and 2,880 shadow AdamW steps. One-step periodic selection fails to improve mean accuracy or time vs ordinary; longer-horizon joint pool selected branch improves Mod4 OOD by 4.83 pp descriptively, before branch cost. No Test. [Report](results/adaptive_virtual_residual_20261207/REPORT.md) · [Code](experiments/residual_topology/adaptive_virtual/) · [Counts](results/adaptive_virtual_residual_20261207/counts.tsv) · [Branch outcomes](results/adaptive_virtual_residual_20261207/horizon_counts.tsv).
+
+### 2026-12-07 — stagnation-triggered search and cheap interventions
+80 new trainings, 144,000 actual update calls including 3,150 discarded branch updates. Equal-update search did not beat cheap controls consistently. Mod4 moment reset OOD73.83% vs base54.39% (+19.43 pp, CI includes zero); posthoc same 4 discovery seeds, no Test. [Report](results/stagnation_halving_20261207/REPORT.md) · [Code](experiments/residual_topology/stagnation_halving/) · [Counts](results/stagnation_halving_20261207/counts.tsv) · [Cheap counts](results/stagnation_halving_20261207/cheap_counts.tsv). Full archive separately retained.
