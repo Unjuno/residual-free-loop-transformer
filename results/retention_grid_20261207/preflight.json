@@ -1,0 +1,420 @@
+{
+  "policy_cases": [
+    {
+      "policy_id": "m000_v000_c0",
+      "retain_m": 0.0,
+      "retain_v": 0.0,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m000_v000_c1",
+      "retain_m": 0.0,
+      "retain_v": 0.0,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m000_v025_c0",
+      "retain_m": 0.0,
+      "retain_v": 0.25,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m000_v025_c1",
+      "retain_m": 0.0,
+      "retain_v": 0.25,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m000_v050_c0",
+      "retain_m": 0.0,
+      "retain_v": 0.5,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m000_v050_c1",
+      "retain_m": 0.0,
+      "retain_v": 0.5,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m000_v075_c0",
+      "retain_m": 0.0,
+      "retain_v": 0.75,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m000_v075_c1",
+      "retain_m": 0.0,
+      "retain_v": 0.75,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m000_v100_c0",
+      "retain_m": 0.0,
+      "retain_v": 1.0,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m000_v100_c1",
+      "retain_m": 0.0,
+      "retain_v": 1.0,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m025_v000_c0",
+      "retain_m": 0.25,
+      "retain_v": 0.0,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m025_v000_c1",
+      "retain_m": 0.25,
+      "retain_v": 0.0,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m025_v025_c0",
+      "retain_m": 0.25,
+      "retain_v": 0.25,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m025_v025_c1",
+      "retain_m": 0.25,
+      "retain_v": 0.25,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m025_v050_c0",
+      "retain_m": 0.25,
+      "retain_v": 0.5,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m025_v050_c1",
+      "retain_m": 0.25,
+      "retain_v": 0.5,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m025_v075_c0",
+      "retain_m": 0.25,
+      "retain_v": 0.75,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m025_v075_c1",
+      "retain_m": 0.25,
+      "retain_v": 0.75,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m025_v100_c0",
+      "retain_m": 0.25,
+      "retain_v": 1.0,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m025_v100_c1",
+      "retain_m": 0.25,
+      "retain_v": 1.0,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m050_v000_c0",
+      "retain_m": 0.5,
+      "retain_v": 0.0,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m050_v000_c1",
+      "retain_m": 0.5,
+      "retain_v": 0.0,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m050_v025_c0",
+      "retain_m": 0.5,
+      "retain_v": 0.25,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m050_v025_c1",
+      "retain_m": 0.5,
+      "retain_v": 0.25,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m050_v050_c0",
+      "retain_m": 0.5,
+      "retain_v": 0.5,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m050_v050_c1",
+      "retain_m": 0.5,
+      "retain_v": 0.5,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m050_v075_c0",
+      "retain_m": 0.5,
+      "retain_v": 0.75,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m050_v075_c1",
+      "retain_m": 0.5,
+      "retain_v": 0.75,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m050_v100_c0",
+      "retain_m": 0.5,
+      "retain_v": 1.0,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m050_v100_c1",
+      "retain_m": 0.5,
+      "retain_v": 1.0,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m075_v000_c0",
+      "retain_m": 0.75,
+      "retain_v": 0.0,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m075_v000_c1",
+      "retain_m": 0.75,
+      "retain_v": 0.0,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m075_v025_c0",
+      "retain_m": 0.75,
+      "retain_v": 0.25,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m075_v025_c1",
+      "retain_m": 0.75,
+      "retain_v": 0.25,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m075_v050_c0",
+      "retain_m": 0.75,
+      "retain_v": 0.5,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m075_v050_c1",
+      "retain_m": 0.75,
+      "retain_v": 0.5,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m075_v075_c0",
+      "retain_m": 0.75,
+      "retain_v": 0.75,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m075_v075_c1",
+      "retain_m": 0.75,
+      "retain_v": 0.75,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m075_v100_c0",
+      "retain_m": 0.75,
+      "retain_v": 1.0,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m075_v100_c1",
+      "retain_m": 0.75,
+      "retain_v": 1.0,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m100_v000_c0",
+      "retain_m": 1.0,
+      "retain_v": 0.0,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m100_v000_c1",
+      "retain_m": 1.0,
+      "retain_v": 0.0,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m100_v025_c0",
+      "retain_m": 1.0,
+      "retain_v": 0.25,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m100_v025_c1",
+      "retain_m": 1.0,
+      "retain_v": 0.25,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m100_v050_c0",
+      "retain_m": 1.0,
+      "retain_v": 0.5,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m100_v050_c1",
+      "retain_m": 1.0,
+      "retain_v": 0.5,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m100_v075_c0",
+      "retain_m": 1.0,
+      "retain_v": 0.75,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m100_v075_c1",
+      "retain_m": 1.0,
+      "retain_v": 0.75,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m100_v100_c0",
+      "retain_m": 1.0,
+      "retain_v": 1.0,
+      "reset_counter": false,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    },
+    {
+      "policy_id": "m100_v100_c1",
+      "retain_m": 1.0,
+      "retain_v": 1.0,
+      "reset_counter": true,
+      "state_tensors_checked": 117,
+      "weights_unchanged": true
+    }
+  ],
+  "full_reset_fresh_step_equal": true,
+  "branch_cases": [
+    {
+      "policy_id": "m100_v100_c0",
+      "bitwise_identical": true
+    },
+    {
+      "policy_id": "m000_v000_c1",
+      "bitwise_identical": true
+    },
+    {
+      "policy_id": "m025_v075_c1",
+      "bitwise_identical": true
+    }
+  ],
+  "physical_updates": 86
+}

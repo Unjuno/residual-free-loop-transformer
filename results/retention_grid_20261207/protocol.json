@@ -1,0 +1,451 @@
+{
+  "base_commit": "3a37542c6cfdce17b275c434792ef4ad3a9132d2",
+  "grid_seeds": [
+    2026121000,
+    2026121001,
+    2026121002
+  ],
+  "confirm_seeds": [
+    2026121100,
+    2026121101,
+    2026121102,
+    2026121103,
+    2026121104,
+    2026121105,
+    2026121106,
+    2026121107,
+    2026121108,
+    2026121109
+  ],
+  "policies": [
+    {
+      "policy_id": "m000_v000_c0",
+      "retain_m": 0.0,
+      "retain_v": 0.0,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m000_v000_c1",
+      "retain_m": 0.0,
+      "retain_v": 0.0,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m000_v025_c0",
+      "retain_m": 0.0,
+      "retain_v": 0.25,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m000_v025_c1",
+      "retain_m": 0.0,
+      "retain_v": 0.25,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m000_v050_c0",
+      "retain_m": 0.0,
+      "retain_v": 0.5,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m000_v050_c1",
+      "retain_m": 0.0,
+      "retain_v": 0.5,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m000_v075_c0",
+      "retain_m": 0.0,
+      "retain_v": 0.75,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m000_v075_c1",
+      "retain_m": 0.0,
+      "retain_v": 0.75,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m000_v100_c0",
+      "retain_m": 0.0,
+      "retain_v": 1.0,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m000_v100_c1",
+      "retain_m": 0.0,
+      "retain_v": 1.0,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m025_v000_c0",
+      "retain_m": 0.25,
+      "retain_v": 0.0,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m025_v000_c1",
+      "retain_m": 0.25,
+      "retain_v": 0.0,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m025_v025_c0",
+      "retain_m": 0.25,
+      "retain_v": 0.25,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m025_v025_c1",
+      "retain_m": 0.25,
+      "retain_v": 0.25,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m025_v050_c0",
+      "retain_m": 0.25,
+      "retain_v": 0.5,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m025_v050_c1",
+      "retain_m": 0.25,
+      "retain_v": 0.5,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m025_v075_c0",
+      "retain_m": 0.25,
+      "retain_v": 0.75,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m025_v075_c1",
+      "retain_m": 0.25,
+      "retain_v": 0.75,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m025_v100_c0",
+      "retain_m": 0.25,
+      "retain_v": 1.0,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m025_v100_c1",
+      "retain_m": 0.25,
+      "retain_v": 1.0,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m050_v000_c0",
+      "retain_m": 0.5,
+      "retain_v": 0.0,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m050_v000_c1",
+      "retain_m": 0.5,
+      "retain_v": 0.0,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m050_v025_c0",
+      "retain_m": 0.5,
+      "retain_v": 0.25,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m050_v025_c1",
+      "retain_m": 0.5,
+      "retain_v": 0.25,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m050_v050_c0",
+      "retain_m": 0.5,
+      "retain_v": 0.5,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m050_v050_c1",
+      "retain_m": 0.5,
+      "retain_v": 0.5,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m050_v075_c0",
+      "retain_m": 0.5,
+      "retain_v": 0.75,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m050_v075_c1",
+      "retain_m": 0.5,
+      "retain_v": 0.75,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m050_v100_c0",
+      "retain_m": 0.5,
+      "retain_v": 1.0,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m050_v100_c1",
+      "retain_m": 0.5,
+      "retain_v": 1.0,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m075_v000_c0",
+      "retain_m": 0.75,
+      "retain_v": 0.0,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m075_v000_c1",
+      "retain_m": 0.75,
+      "retain_v": 0.0,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m075_v025_c0",
+      "retain_m": 0.75,
+      "retain_v": 0.25,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m075_v025_c1",
+      "retain_m": 0.75,
+      "retain_v": 0.25,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m075_v050_c0",
+      "retain_m": 0.75,
+      "retain_v": 0.5,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m075_v050_c1",
+      "retain_m": 0.75,
+      "retain_v": 0.5,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m075_v075_c0",
+      "retain_m": 0.75,
+      "retain_v": 0.75,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m075_v075_c1",
+      "retain_m": 0.75,
+      "retain_v": 0.75,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m075_v100_c0",
+      "retain_m": 0.75,
+      "retain_v": 1.0,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m075_v100_c1",
+      "retain_m": 0.75,
+      "retain_v": 1.0,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m100_v000_c0",
+      "retain_m": 1.0,
+      "retain_v": 0.0,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m100_v000_c1",
+      "retain_m": 1.0,
+      "retain_v": 0.0,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m100_v025_c0",
+      "retain_m": 1.0,
+      "retain_v": 0.25,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m100_v025_c1",
+      "retain_m": 1.0,
+      "retain_v": 0.25,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m100_v050_c0",
+      "retain_m": 1.0,
+      "retain_v": 0.5,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m100_v050_c1",
+      "retain_m": 1.0,
+      "retain_v": 0.5,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m100_v075_c0",
+      "retain_m": 1.0,
+      "retain_v": 0.75,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m100_v075_c1",
+      "retain_m": 1.0,
+      "retain_v": 0.75,
+      "reset_counter": true
+    },
+    {
+      "policy_id": "m100_v100_c0",
+      "retain_m": 1.0,
+      "retain_v": 1.0,
+      "reset_counter": false
+    },
+    {
+      "policy_id": "m100_v100_c1",
+      "retain_m": 1.0,
+      "retain_v": 1.0,
+      "reset_counter": true
+    }
+  ],
+  "baseline": "m100_v100_c0",
+  "full_reset": "m000_v000_c1",
+  "steps": 1800,
+  "splits": {
+    "discovery": {
+      "monitor": 2026121011,
+      "val": 2026121012,
+      "ood_val": 2026121013
+    },
+    "confirmation": {
+      "monitor": 2026121111,
+      "val": 2026121112,
+      "ood_val": 2026121113,
+      "test": 2026121114,
+      "ood_test": 2026121115
+    }
+  },
+  "monitor_n": 128,
+  "validation_n": 512,
+  "test_n": 2048,
+  "tasks": [
+    "memory",
+    "addition"
+  ],
+  "local_flags": [
+    0,
+    1
+  ],
+  "logical_discovery_cells": 600,
+  "train_rng": "700000+seed",
+  "gate": "monitor at 300,600,900,1200,1500; at600..1500 relative CE improvement<.05 and accuracy<.95",
+  "model": "pilot.Model(A, local, native);8 alternating attention/MLP operations; no long edges",
+  "params": 51424,
+  "width": 32,
+  "heads": 4,
+  "sequence": 17,
+  "batch": 16,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0,
+    "warmup": 30,
+    "foreach": false,
+    "fused": false
+  },
+  "retention": "At each qualifying gate multiply exp_avg by retain_m, exp_avg_sq by retain_v, optionally zero step. Weights, train RNG and global LR unchanged.",
+  "selection": {
+    "task": "addition",
+    "local": 0,
+    "phase": "discovery",
+    "eligible": "exclude baseline; all3 cells complete and finite; mean ID accuracy >= baseline-2 percentage points; mean OOD accuracy strictly >baseline",
+    "ranking": [
+      "mean OOD correct descending",
+      "mean ID correct descending",
+      "policy_id lexicographic ascending"
+    ],
+    "no_candidate": "skip confirmation and report no eligible improvement",
+    "lock": "all600 discovery records audited; selection JSON frozen before confirmation training"
+  },
+  "confirmation": {
+    "arms": "unique selected,baseline,full_reset",
+    "seeds": [
+      2026121100,
+      2026121101,
+      2026121102,
+      2026121103,
+      2026121104,
+      2026121105,
+      2026121106,
+      2026121107,
+      2026121108,
+      2026121109
+    ],
+    "test_use": "only after every confirmation arm/seed completes; no test candidate selection",
+    "endpoints": [
+      "ID",
+      "OOD"
+    ],
+    "contrasts": [
+      "selected-baseline",
+      "selected-full_reset unless identical"
+    ],
+    "intervals": "two-sided paired t, Bonferroni familywise .05 across4 contrasts/endpoints, or2 if selected equals full reset",
+    "pass_condition": "OOD paired mean>2pp and adjusted lower>0; ID adjusted lower>-2pp; require both for each comparison",
+    "replication": "paired training seed; common fixed test examples across seeds",
+    "sequential_stopping": "none; fixed10 seeds; failures retained, prevent PASS"
+  },
+  "sharing": "exact common deterministic prefix to first gate; no-trigger identical paths reused; logical and physical counts separate; content-addressed final weights",
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu_model": "model name\t: AMD EPYC 9V74 80-Core Processor",
+    "visible_cpus": 9,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cpu_quota": "not exposed",
+    "memory_limit": "not exposed",
+    "clock": "not measured or fixed",
+    "workers": 4,
+    "threads_per_worker": 1,
+    "cuda_available": false,
+    "precision": "CPU FP32",
+    "deterministic_algorithms": true,
+    "attention": "PyTorch CPU SDPA",
+    "foreach": false,
+    "fused": false
+  },
+  "source_hashes": {
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "factorial.py": "56cd65f2bb70de76ac1505a05a19eeb16c48e7bebb16f5695c011ecfc7e3b5ac",
+    "retention.py": "c1cbf39165d8c96537a59e444cb535639d6c7f11d1290fd6cdb85b4f19cb4b24"
+  }
+}
