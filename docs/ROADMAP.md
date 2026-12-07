@@ -16,3 +16,6 @@ All 21 single long edges completed at 1500 updates across 3 paired seeds (240 ne
 
 ## 2026-12-07 — independent confirmation and truncated training
 100 confirmation +18 exploratory trainings, 177,000 updates; completed. Primary superiority criteria not met. Do not scale unchanged truncated adjoints; next compare adaptive train-only bypass, true descent guard and its cost, matched optimizer controls on new validation seeds. Lock independent confirmation after selection; Test reuse prohibited. Local-off memory edge 1->7/2->8 independent confirmation, k1/k3/k8 training, multiple-edge grid, GPU matched FLOPs/memory/time and strong literature baselines remain pending. [Report](../results/residual_confirmation_20261207/REPORT.md). No running jobs.
+
+## Virtual residual direction
+New fixed-weight exploratory diagnostics: 840 edge and 2760 artificial signal cases, no updates. Next implement periodic virtual screening and short unrolled optimizer simulations, compare fixed and random same-budget baselines, record actual learning cost; validate on fresh independent seeds and only then Test. No running jobs. [Report](../results/virtual_residual_20261207/REPORT.md).

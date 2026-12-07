@@ -39,3 +39,7 @@
 - Mod4 6->8 local-off OOD 65.02%, same-edge local-on 57.84%, prior strongest local-on 59.67%; FAIL both-contrast superiority criterion, ID favors local-on.
 - Actual truncated k2/k4 training: CPU equal-update time increased, mean OOD Validation decreased in both B/D; no actual parallel GPU evidence. k9 initial-state gradient equivalence verified in six additional cases.
 - Evidence: [report](../results/residual_confirmation_20261207/REPORT.md). No general speed/compression or LLM advantage established.
+
+## Virtual residual diagnostics (2026-12-07)
+- VERIFIED within fixed single-edge graphs: analytical backward-only surrogate matches explicit implementation in 840 cases (max relative error 6.79e-7). Small scalar gate ranking agreement high on same calibration batch; does not establish long-horizon benefit.
+- Observed: synthetic constant and SVD rank1 signals improve separate diagnostic batch loss at all ten initial states per task, but not all trained states. No new training, Test, inference efficiency or novelty claim. [Report](../results/virtual_residual_20261207/REPORT.md).
