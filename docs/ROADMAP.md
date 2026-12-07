@@ -33,3 +33,10 @@ Completed finite binary reset grid and 10-seed primary confirmation, 110 logical
 ## 2026-12-07 — retention grid completed
 Completed all50 finite retention policies in600 discovery cells and20 independent confirmation cells. Full reset selected but fresh10-seed confirmation remains UNCERTAIN; no default adoption. Sources/protocol frozen before discovery and analysis frozen before selection; complete checkpoint archive separate from Git. No running experiment jobs. Original19,714-route enumeration unchanged.
 Next priority: isolate gate quality and optimizer update scaling with fixed-time interventions and matched learning-rate/bias-correction controls. Residual-on m=.5,v=0,counter-reset is an exploratory candidate only; freeze any new independent evaluation before using Test. If testing seed restarts, count all rejected starts and compare under a fixed total resource budget. [Report](../results/retention_grid_20261207/REPORT_JA.md).
+
+
+## 2026-12-07 — two additional mechanism searches completed
+All108 new trainings complete;7candidate mechanisms fail fixed discovery eligibility, no Test generated and no candidate adopted. Local gradient orthogonalization does not rescue this setup. Query reconstruction can succeed almost perfectly while predictions ignore changing memory content; query retention alone is not sufficient for lookup.
+Next falsifiable direction: supervise the actual main-path query-to-memory attention and test relevant-value versus irrelevant-value counterfactual interventions. Compare matched correspondence-shuffled supervision and equal total compute; prevent auxiliary heads alone from solving the added objective. This next direction is proposed, not implemented or running, and its novelty must be checked against attention supervision/counterfactual learning.
+Preserve the no-forward-identity candidate constraint unless the research objective is explicitly revised. Conventional residuals remain controls; superiority over plain is not superiority over residual. Original19714-route search unchanged. [Integrated report](../experiments/residual_improvement_20261207/residual_improvement_report_20261207.md).
+

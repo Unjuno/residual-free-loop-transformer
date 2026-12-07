@@ -1,0 +1,11 @@
+{
+  "kind": "metadata clarification; original locked preflight preserved",
+  "timestamp_utc": "2026-12-07T06:47:37.996081+00:00",
+  "preflight_sha256": "96005377c3795fa71bece5b7cade466ed753170b8af0fd1261c1e15c6bc1763b",
+  "reported_environment_workers": 4,
+  "reported_field_meaning": "inherited configured training workers from info.environment()",
+  "actual_preflight_workers": 1,
+  "actual_torch_threads": 1,
+  "optimizer_step_calls": 2,
+  "model_or_protocol_changes": false
+}

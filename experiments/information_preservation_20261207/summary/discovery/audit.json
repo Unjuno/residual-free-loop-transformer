@@ -1,0 +1,48 @@
+{
+  "phase": "discovery",
+  "planned": 48,
+  "observed": 48,
+  "all_complete": true,
+  "optimizer_step_calls": 86400,
+  "pairing": [
+    {
+      "task": "memory",
+      "seed": 2026121500,
+      "matched": true
+    },
+    {
+      "task": "memory",
+      "seed": 2026121501,
+      "matched": true
+    },
+    {
+      "task": "memory",
+      "seed": 2026121502,
+      "matched": true
+    },
+    {
+      "task": "addition",
+      "seed": 2026121500,
+      "matched": true
+    },
+    {
+      "task": "addition",
+      "seed": 2026121501,
+      "matched": true
+    },
+    {
+      "task": "addition",
+      "seed": 2026121502,
+      "matched": true
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "source_hashes": {
+    "info.py": "43de1d9d1c99b7b65f46922cbdb70c9ab32551edac63dfcb8a31e964150c5838",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+  },
+  "protocol_sha256": "07ed2e582b5660c331056e5edeb5fba0ba9d59b6c4281c9dd57fed55ce908518",
+  "analysis_sha256": "153a2a261090ac198ad0fd9ebecc78470d3212ee928b5f2217b0ea29d4cd8954",
+  "timestamp_utc": "2026-12-07T06:45:33.834346+00:00"
+}

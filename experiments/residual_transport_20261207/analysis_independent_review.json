@@ -1,0 +1,42 @@
+{
+  "status": "PASS for reviewed finite synthetic boundary cases",
+  "independent_review": true,
+  "analysis_sha256": "8c5ec04c61ec61f0b1f867d46c2379d74afc60c670ed7876756f489a91b5237e",
+  "probe_source_sha256": "457a46660bd186f7c75be786186d45a35e49d8d8606fe6a359f5383dfab887e5",
+  "timestamp_utc": "2026-12-07T06:33:02.486169+00:00",
+  "reviewed_functions": [
+    "paired_statistics",
+    "verdict",
+    "discovery eligibility and tie-breaking"
+  ],
+  "synthetic_checks": [
+    "zero differences retain zero CI and p=1",
+    "constant differences expose degenerate CI",
+    "paired variance and SE match closed form",
+    "Bonferroni confidence and t9 endpoints",
+    "sign counts retain pair ordering",
+    "full adoption conjunction PASS",
+    "mean exactly 2pp is not PASS",
+    "OOD lower exactly zero is not PASS",
+    "OOD upper exactly zero FAIL",
+    "ID lower exactly minus2 is not PASS",
+    "ID upper exactly minus2 remains UNCERTAIN",
+    "ID upper below minus2 FAIL",
+    "eligibility includes exact minus2 and excludes below",
+    "tie break higher ID then fixed candidate order",
+    "higher OOD has priority over ID tie breaker",
+    "empty eligibility falls back to native"
+  ],
+  "synthetic_check_count": 16,
+  "training_results_read": false,
+  "checkpoint_loaded": false,
+  "test_data_generated": false,
+  "probe_executed": false,
+  "probe_syntax_compile_only": true,
+  "optimizer_step_calls": 0,
+  "limitations": [
+    "Review validates code against locked rules, not the normality or generality of seed effects.",
+    "Zero sample variance yields degenerate intervals; this does not establish universal absence of variation.",
+    "Pairing and completion are enforced by analyzer audit; isolated paired_statistics only checks lengths and n>=2."
+  ]
+}

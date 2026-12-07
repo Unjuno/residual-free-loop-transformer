@@ -1,0 +1,23 @@
+{
+  "complete": true,
+  "timestamp_utc": "2026-12-07T06:49:22.145651+00:00",
+  "model_evaluations": 15,
+  "optimizer_step_calls": 0,
+  "backward_calls": 0,
+  "copied_forward_calls": 240,
+  "reference_forward_calls": 240,
+  "unique_query_examples": 256,
+  "per_model_query_examples": 256,
+  "diagnostic_forward_example_passes": 7680,
+  "auxiliary_head_forward_calls": 1920,
+  "auxiliary_head_example_passes": 30720,
+  "all_reference_logits_bitwise_equal": true,
+  "manifest_sha256": "52c92fffd3c86e93ae935aec4444e12e3ee83778e948cf6d71592aff486d6e4c",
+  "input_lock_sha256": "1d84f9b428470c2acdc0365f140952f4c69e20d64cbb6fe67b7dcaef8bc21f71",
+  "summary_sha256": "ead9e5aa03065a6c7bce97d72ef31ce8b0169e4c7915a61da307216d035689b5",
+  "source_hashes": {
+    "info.py": "43de1d9d1c99b7b65f46922cbdb70c9ab32551edac63dfcb8a31e964150c5838",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "info_query_probe.py": "62fcc1a34c10cda66e158be95c219e8b78e67ae1790d7669af2858bbb0746097"
+  }
+}

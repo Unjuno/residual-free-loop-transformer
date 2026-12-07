@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "meaning": "Integrity and locked-protocol compliance; not a scientific success verdict",
+  "timestamp_utc": "2026-12-07T06:48:06.955566+00:00",
+  "studies": [
+    {
+      "study": "residual_transport_20261207",
+      "discovery_runs": 60,
+      "failed_runs": 0,
+      "training_optimizer_step_calls": 108000,
+      "preflight_optimizer_step_calls": 2,
+      "confirmation_runs": 0,
+      "test_evaluations": 0,
+      "innovation_selected": false,
+      "protocol_sha256": "aeb5b797e24bef225675d9326ecb261e984f13bff2ccc752ffbe5e45157d920b",
+      "selection_sha256": "b2a2183ff67cd5aa7adde2b1798aafa79775ec8a176012d29b53153203153dd7",
+      "independent_audit_path": "independent_audit.json",
+      "independent_audit_sha256": "7cb241818fa57275b03ab6fbcd3e838b30408e6c7b12edb83b7023df4db7f3f2",
+      "source_hashes": {
+        "transport.py": "3a0ca79862ce65488a7c4dc493536d091b6dc7aeea5bf9d2693c451d8f28e62b",
+        "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+      },
+      "evidence_scope": "Discovery validation only; no independent confirmation or Test"
+    },
+    {
+      "study": "information_preservation_20261207",
+      "discovery_runs": 48,
+      "failed_runs": 0,
+      "training_optimizer_step_calls": 86400,
+      "preflight_optimizer_step_calls": 2,
+      "confirmation_runs": 0,
+      "test_evaluations": 0,
+      "innovation_selected": false,
+      "protocol_sha256": "07ed2e582b5660c331056e5edeb5fba0ba9d59b6c4281c9dd57fed55ce908518",
+      "selection_sha256": "9c2d493a0715cd81f31b2b091d98b1647aef9c8273df201391464bad4a01943e",
+      "independent_audit_path": "independent_audit_final.json",
+      "independent_audit_sha256": "e32f6f6696c74401976cb4522d8aca6c5b368269c23fdbd8dd56ef00ac88da2f",
+      "source_hashes": {
+        "info.py": "43de1d9d1c99b7b65f46922cbdb70c9ab32551edac63dfcb8a31e964150c5838",
+        "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+      },
+      "evidence_scope": "Discovery validation only; no independent confirmation or Test"
+    }
+  ],
+  "total_completed_training_runs": 108,
+  "total_failed_training_runs": 0,
+  "total_training_optimizer_step_calls": 194400,
+  "total_preflight_optimizer_step_calls": 4,
+  "total_optimizer_step_calls": 194404,
+  "total_confirmation_runs": 0,
+  "total_test_evaluations": 0,
+  "audit_model_forward_passes": 0,
+  "audit_optimizer_step_calls": 0,
+  "auxiliary_mechanism_prototype_forward_backward_passes": 3,
+  "auxiliary_mechanism_prototype_optimizer_step_calls": 0,
+  "scientific_conclusion": "Both candidate families failed their prespecified discovery eligibility gates; no demonstrated new residual-connection improvement."
+}

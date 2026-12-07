@@ -1,0 +1,10 @@
+{
+  "commit": "a5614974341af683983e3106a57bd185bf6709bf",
+  "parent": "c40b0a2e5954a2b875ea464ff22742375d8690db",
+  "protocol_sha256": "07ed2e582b5660c331056e5edeb5fba0ba9d59b6c4281c9dd57fed55ce908518",
+  "source_hashes": {
+    "info.py": "43de1d9d1c99b7b65f46922cbdb70c9ab32551edac63dfcb8a31e964150c5838",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+  },
+  "phase": "before second-stage discovery"
+}

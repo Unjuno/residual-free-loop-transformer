@@ -1,0 +1,33 @@
+{
+  "path": "query_probe/inputs.npz",
+  "sha256": "299673eede51ba7f645ce6a4eb8278ed4b13f705b4f455063f9fc124b9b18541",
+  "batch_digest": "03698cf61f4abc558eba16f24a02b43f887a1c9484063293bd37bc353e4a956c",
+  "rng_seed": 2026121410,
+  "shapes": [
+    [
+      256,
+      16
+    ],
+    [
+      256,
+      16
+    ],
+    [
+      256
+    ],
+    [
+      256,
+      3
+    ],
+    [
+      256
+    ]
+  ],
+  "dtypes": [
+    "torch.int64",
+    "torch.int64",
+    "torch.int64",
+    "torch.float32",
+    "torch.int64"
+  ]
+}

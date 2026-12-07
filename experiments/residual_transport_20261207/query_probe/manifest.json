@@ -1,0 +1,164 @@
+{
+  "study": "posthoc_memory_query_retention",
+  "timestamp_utc": "2026-12-07T06:33:13.868825+00:00",
+  "purpose": "Descriptive variation across all starts within fixed memory worlds",
+  "preregistered_confirmatory": false,
+  "candidate_selection_use": false,
+  "confirmation_decision_use": false,
+  "generates_or_reads_confirmatory_test": false,
+  "optimizer_step_calls": 0,
+  "backward_calls": 0,
+  "rng_seed": 2026121410,
+  "worlds": 16,
+  "starts_per_world": 16,
+  "unique_query_examples": 256,
+  "memory_worlds_shared_across_all_checkpoints": true,
+  "probe_split": "fresh synthetic diagnostic, not validation or Test",
+  "methods": [
+    "native",
+    "residual"
+  ],
+  "discovery_seeds": [
+    2026121200,
+    2026121201,
+    2026121202
+  ],
+  "checkpoint_phase": "discovery",
+  "checkpoint_lock": [
+    {
+      "seed": 2026121200,
+      "method": "native",
+      "row_path": "runs/discovery/memory_2026121200_native.json",
+      "row_sha256": "97e04a78fb7b71e479163c3dc311524fff63c672d1d1d954b44d2b95851118f4",
+      "checkpoint_path": "weights/discovery/memory_2026121200_native.pt",
+      "checkpoint_sha256": "21ceeb2ff877c37615f27a36d9b1fedb9c58507e26dbb2e8b91bf0b36f72e6cb",
+      "param_digest": "c3c5b5a0a03ee77d5b2e5f4db8de2884a71c6690b23c6c04cbd9ce9c0dfc50da",
+      "training_steps": 1800
+    },
+    {
+      "seed": 2026121200,
+      "method": "residual",
+      "row_path": "runs/discovery/memory_2026121200_residual.json",
+      "row_sha256": "8531f5c6d8772492d8ff9dccaca3ba45f252cec584aa8af26611e3f8057f149a",
+      "checkpoint_path": "weights/discovery/memory_2026121200_residual.pt",
+      "checkpoint_sha256": "f7587e3e89915510faa0e71ccd3fae40e0005a4f6c2d81c6bff3e70292cb8441",
+      "param_digest": "849bd3c75585fa7f69fdaeb03177ed3e8722d03e4732be9fa80741fc0bca1054",
+      "training_steps": 1800
+    },
+    {
+      "seed": 2026121201,
+      "method": "native",
+      "row_path": "runs/discovery/memory_2026121201_native.json",
+      "row_sha256": "85c47ea483864c2888890d769e916185d868a25cac71a0746ab0391dbb239651",
+      "checkpoint_path": "weights/discovery/memory_2026121201_native.pt",
+      "checkpoint_sha256": "764c0eda8be7a430b00b81631a6b22dcbd4ac3d61e9888ac13f228ef78b8e269",
+      "param_digest": "88541ae9eae425ed58268f0ad52e67a9355e0462b0c8a812b50152b5362292ed",
+      "training_steps": 1800
+    },
+    {
+      "seed": 2026121201,
+      "method": "residual",
+      "row_path": "runs/discovery/memory_2026121201_residual.json",
+      "row_sha256": "fee14b3247f64f43e742b35fc28225d201b8d125323ddc5d1cf2c48830203951",
+      "checkpoint_path": "weights/discovery/memory_2026121201_residual.pt",
+      "checkpoint_sha256": "1395933e3b65b55f621ee13ec25d5dacee64193a01fc6ed6c5b1e7c800778eab",
+      "param_digest": "9f78512ab4df089ba32dfab38acc30c51fa599d7f6648ff9778ace109ee45485",
+      "training_steps": 1800
+    },
+    {
+      "seed": 2026121202,
+      "method": "native",
+      "row_path": "runs/discovery/memory_2026121202_native.json",
+      "row_sha256": "d256e7b049b440a9210b027e85cea95e15362c8ecf3a8eed45f8e23b5a256fec",
+      "checkpoint_path": "weights/discovery/memory_2026121202_native.pt",
+      "checkpoint_sha256": "6549d5a4c1f0ca29396592b6ea139c695fba517a2ee40eb567f2afc09a930e5a",
+      "param_digest": "09cdb49f5eba5b407d032bac5c5d63bf110725c7674cd394d1fb31d537843da4",
+      "training_steps": 1800
+    },
+    {
+      "seed": 2026121202,
+      "method": "residual",
+      "row_path": "runs/discovery/memory_2026121202_residual.json",
+      "row_sha256": "ab71a0991e8a904c9bcb3cd52cca49f57957fdd1cdf8b9c7ca3bd700a1af67b6",
+      "checkpoint_path": "weights/discovery/memory_2026121202_residual.pt",
+      "checkpoint_sha256": "ac71f5c5bad18c552f088e97c59e2643beb8ff0c990b5b7660ee92702840a061",
+      "param_digest": "f7b99623da2d30948da38c9e04e2a22d8887dd7943654d1669138cbf98cf1316",
+      "training_steps": 1800
+    }
+  ],
+  "source_hashes": {
+    "transport.py": "3a0ca79862ce65488a7c4dc493536d091b6dc7aeea5bf9d2693c451d8f28e62b",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "probe_queries.py": "457a46660bd186f7c75be786186d45a35e49d8d8606fe6a359f5383dfab887e5"
+  },
+  "protocol_sha256": "aeb5b797e24bef225675d9326ecb261e984f13bff2ccc752ffbe5e45157d920b",
+  "selection_sha256": "b2a2183ff67cd5aa7adde2b1798aafa79775ec8a176012d29b53153203153dd7",
+  "training_completions": {
+    "discovery": {
+      "path": "discovery_completion.json",
+      "sha256": "0fd8044a769d5006a6d9b196622242afe49c7b426211e06d0b06fdf5cfc0e39f",
+      "content": {
+        "planned": 60,
+        "completed": 60,
+        "failed": 0,
+        "wall_seconds": 250.27261227100098,
+        "source_hashes": {
+          "transport.py": "3a0ca79862ce65488a7c4dc493536d091b6dc7aeea5bf9d2693c451d8f28e62b",
+          "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+        },
+        "protocol_sha256": "aeb5b797e24bef225675d9326ecb261e984f13bff2ccc752ffbe5e45157d920b"
+      }
+    }
+  },
+  "selected_method": "native",
+  "selected_eligible": false,
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "cpu_model": "model name\t: AMD EPYC 9V74 80-Core Processor",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "visible_cpus": 9,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cpu_quota": "not exposed",
+    "memory_limit": "not exposed",
+    "clock": "not fixed or measured",
+    "workers": 1,
+    "threads_per_worker": 1,
+    "cuda_available": false,
+    "dtype": "FP32",
+    "backend": "PyTorch CPU SDPA",
+    "deterministic_algorithms": true,
+    "foreach": false,
+    "fused": false,
+    "higher_order_derivatives": "not supported for surrogate rules",
+    "probe_batch_size": 16
+  },
+  "metric_definition": {
+    "variance": "For each world and depth, population variance across16 starts for each feature, then mean over32 features.",
+    "energy": "For each world and depth, mean squared activation over16 starts and32 features.",
+    "ratio": "variance / energy; equals centered vector energy divided by total vector energy.",
+    "zero_energy": "Ratio assigned0 by convention, separately flagged; no epsilon added to denominator.",
+    "logits": "Same variation and energy calculation across16 output classes, plus max across-class start span.",
+    "aggregation": "Per-world arrays retained; descriptive mean,median,min,max across16 worlds. No inferential CI.",
+    "units": "All activations, logits and their ratios dimensionless; variance/energy use squared activation units."
+  },
+  "limitations": [
+    "Posthoc descriptive probe; never enters candidate selection or confirmatory PASS.",
+    "Between-start variance is not mutual information, rank, causal mediation or evidence of irreversibility.",
+    "Small variations may carry useful information; large variations may be task-irrelevant.",
+    "Same fixed16 worlds across checkpoints; no independent uncertainty estimate across worlds or tasks.",
+    "Loaded-weight forward behavior does not establish what other weights or longer training could learn.",
+    "Copied forward is validated at these exact batches, shapes, FP32 CPU backend and checkpoints."
+  ]
+}

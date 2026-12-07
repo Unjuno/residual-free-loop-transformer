@@ -1,0 +1,39 @@
+{
+  "fork_attach_prototype": {
+    "dtype": "FP64",
+    "model": "two-by-three input, three-by-three weight, tanh nonlinearity; forward probe-weighted sum",
+    "forward_backward_passes": 3,
+    "optimizer_steps": 0,
+    "native": {
+      "forward_equal": true,
+      "weight_gradient_equal": true,
+      "input_gradient_max_absolute_error": 0.0
+    },
+    "raw": {
+      "forward_equal": true,
+      "weight_gradient_equal": true,
+      "input_gradient_max_absolute_error": 0.0
+    },
+    "scope": "Mechanism prototype, not full training-run verification"
+  },
+  "analyzer_boundary_checks": {
+    "count": 6,
+    "syntax": "PASS",
+    "result": "PASS",
+    "model_forward_backward_passes": 0,
+    "optimizer_steps": 0,
+    "individual_confidence": 0.9916666666666667,
+    "t_critical_df9": 3.364203432439991,
+    "source_sha256": "8c5ec04c61ec61f0b1f867d46c2379d74afc60c670ed7876756f489a91b5237e"
+  },
+  "audit_code_sanity": {
+    "syntax": "PASS",
+    "isolated_constant_count_case": "PASS",
+    "model_forward_backward_passes": 0,
+    "optimizer_steps": 0,
+    "source_sha256": "2d83ddf372089d39be77fd104b99b9c9b1fe5a72078997605e319333445a00f2"
+  },
+  "total_auxiliary_model_forward_backward_passes": 3,
+  "total_auxiliary_optimizer_steps": 0,
+  "test_data_generated": false
+}

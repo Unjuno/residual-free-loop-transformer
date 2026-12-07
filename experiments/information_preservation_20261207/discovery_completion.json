@@ -1,0 +1,11 @@
+{
+  "planned": 48,
+  "completed": 48,
+  "failed": 0,
+  "wall_seconds": 205.4342747089977,
+  "source_hashes": {
+    "info.py": "43de1d9d1c99b7b65f46922cbdb70c9ab32551edac63dfcb8a31e964150c5838",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+  },
+  "protocol_sha256": "07ed2e582b5660c331056e5edeb5fba0ba9d59b6c4281c9dd57fed55ce908518"
+}
