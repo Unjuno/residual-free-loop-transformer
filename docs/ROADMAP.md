@@ -28,3 +28,8 @@ Completed40 full training runs,128 short branches,12000 exact replay updates,288
 
 ## Optimizer state-reset factorial followup
 Completed finite binary reset grid and 10-seed primary confirmation, 110 logical conditions. Next explore finite retention fractions (5 x 5 x 2 =50 masks), matched LR pulses and bias correction controls, then residual topology/data reseed with independent seeds. No test-driven candidate selection, no background jobs. Original enumeration unchanged. [Report](../results/optimizer_reset_factorial_20261207/REPORT.md).
+
+
+## 2026-12-07 — retention grid completed
+Completed all50 finite retention policies in600 discovery cells and20 independent confirmation cells. Full reset selected but fresh10-seed confirmation remains UNCERTAIN; no default adoption. Sources/protocol frozen before discovery and analysis frozen before selection; complete checkpoint archive separate from Git. No running experiment jobs. Original19,714-route enumeration unchanged.
+Next priority: isolate gate quality and optimizer update scaling with fixed-time interventions and matched learning-rate/bias-correction controls. Residual-on m=.5,v=0,counter-reset is an exploratory candidate only; freeze any new independent evaluation before using Test. If testing seed restarts, count all rejected starts and compare under a fixed total resource budget. [Report](../results/retention_grid_20261207/REPORT_JA.md).

@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "report_sha256": "caefc5e89dedc84b8a7045e6ae410795a0466abfc706d140daaa971e36b9814c",
+  "table_policy_rows_checked": 50,
+  "rounded_grid_cells_checked": 300,
+  "selection_eligible_candidates": 26,
+  "selected_policy_id": "m000_v000_c1",
+  "confirmation_arm_summary_strings_checked": 4,
+  "paired_mean_ci_strings_checked": 2,
+  "decision": "UNCERTAIN; criteria not met",
+  "discovery_parameter_digests_checked": 404,
+  "discovery_reset_events_checked": 1011,
+  "physical_updates": 517800,
+  "logical_updates": 1116000,
+  "notes": "Final report snapshot checked. Original50-row table/confirmation audit preserved; this update checks only added section1.3 and paired-OOD median/range interpretation. No model inference or source edits.",
+  "previous_report_snapshots": [
+    {
+      "report_sha256": "403486a339d27040d3d9315485e9c5c25af3e53539516a0fe33b2355c391a806",
+      "status": "PASS",
+      "notes": "Report figures match integer counts and stored audits. Parent plans interpretation additions after this snapshot; subsequent report SHA may differ."
+    }
+  ],
+  "final_additions_checked_at": "2026-12-07T02:52:56.575808+00:00",
+  "additional_interpretation_checks": {
+    "mod4_local_on_winner": "m050_v000_c1",
+    "mod4_local_on_winner_ood_mean": 69.921875,
+    "mod4_local_on_winner_ood_range": [
+      55.2734375,
+      82.03125
+    ],
+    "mod4_local_on_baseline_ood_mean": 61.263020833333336,
+    "mod4_local_on_full_reset_ood_mean": 61.71875,
+    "mod4_local_off_winner_and_runner_up": [
+      "m000_v000_c1",
+      "m000_v025_c1"
+    ],
+    "memory_local_off_policy_mean_range": [
+      5.729166666666667,
+      7.356770833333333
+    ],
+    "memory_local_on_selected_damage_policy": "m100_v000_c1",
+    "memory_local_on_damaged_mean": 68.75,
+    "paired_ood_median_pp": -0.146484375,
+    "paired_ood_range_pp": [
+      -7.6171875,
+      33.349609375
+    ],
+    "mod4_triggered_seeds_per_local_flag": 1
+  }
+}

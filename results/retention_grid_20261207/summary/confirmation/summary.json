@@ -1,0 +1,387 @@
+{
+  "audit": {
+    "phase": "confirmation",
+    "audited_at": "2026-12-07T02:49:30.179785+00:00",
+    "panels": 10,
+    "logical_cells": 20,
+    "logical_updates": 36000,
+    "physical_updates": 25800,
+    "attempted_update_calls": 25800,
+    "failures": 0,
+    "planned_updates": 36000,
+    "completed_cells": 20,
+    "unique_parameter_digests": 18,
+    "checkpoint_hash_comparisons": 20,
+    "distinct_checkpoint_files": 18,
+    "regenerated_training_streams": 10,
+    "logical_stream_comparisons": 20,
+    "recomputed_validation_metric_comparisons": 40,
+    "distinct_validation_metric_inferences": 36,
+    "no_trigger_panels": 2,
+    "prefix_failure_panels": 0,
+    "no_trigger_identical_cells": 4,
+    "reset_events_checked": 18,
+    "preflight_policy_cases": 50,
+    "preflight_prefix_equivalence_cases": 3,
+    "preflight_full_reset_fresh_optimizer": true,
+    "preflight_physical_updates": 86,
+    "prefix_hashes": {
+      "prefixes/confirmation/addition_0_2026121100.pt": "f9e8e1656dc2c0c55aad7a1ef93a2304de55bd089314c6d8e6c86811fab34071",
+      "prefixes/confirmation/addition_0_2026121101.pt": "7a9a45fe9d95cee5ed56de9d6253f81942db3105dc792a2e882c15ef34614857",
+      "prefixes/confirmation/addition_0_2026121102.pt": "2396af7061e21f18e4d15ef18056c53887e67629b38ca2cfb24932e80c0489dd",
+      "prefixes/confirmation/addition_0_2026121103.pt": "49fc6560aeb496fb8bf621807759ed3b658e0090ffbdbfe0798734edc4548090",
+      "prefixes/confirmation/addition_0_2026121104.pt": "8dd796db5a3f947a5ee338da203e1cdcdc37f9a4fbdec32d3205f468ec024084",
+      "prefixes/confirmation/addition_0_2026121105.pt": "60d80cee780ea93546ea8ae809cabeeb659415b5c5f00f11d0c9e45f7cee48a7",
+      "prefixes/confirmation/addition_0_2026121106.pt": "3056595ccb090e6de2dd553a29006f89ef34f75e41f27c4c566d59ba64487bc7",
+      "prefixes/confirmation/addition_0_2026121107.pt": "03f223f892cc41f52b303a9aab9896187d98ffe085fddb2900cb8c2b04242887",
+      "prefixes/confirmation/addition_0_2026121108.pt": "adfe2262d289da56f6ad0dd250f1291a906beca3c4408638181ff70f5640dcee",
+      "prefixes/confirmation/addition_0_2026121109.pt": "ded878e23244b13d280c7b0e12a9e991c4835f10181fe4af71307dc342371726"
+    },
+    "source_hashes": {
+      "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+      "factorial.py": "56cd65f2bb70de76ac1505a05a19eeb16c48e7bebb16f5695c011ecfc7e3b5ac",
+      "retention.py": "c1cbf39165d8c96537a59e444cb535639d6c7f11d1290fd6cdb85b4f19cb4b24"
+    },
+    "timing": "prefix+own branch processing, excludes routine validation/cloning/IO; no speedup claim",
+    "invocation_wall_seconds": 60.4391036800007,
+    "test_logical_models": 20,
+    "distinct_test_models": 18,
+    "test_count_comparisons": 40,
+    "distinct_test_metric_inferences": 36,
+    "test_prediction_sha256": "08b38e14d536344d45ef0320364a68c157a65517ae149ec3e7125f76d0321b8b",
+    "test_hashes": {
+      "test": "320db2dbc7574dcce8757ea55695151a7b9aabab356b6f7a1e21e123edcc7dbb",
+      "ood_test": "70353e22207dc5dd575383971dcf0d5efcad5e0953a277854b9e9d5640ed8525"
+    },
+    "overlap": {
+      "evaluation_pair_exact_overlap": {
+        "discovery_monitor:discovery_val": 0,
+        "discovery_monitor:discovery_ood_val": 0,
+        "discovery_monitor:confirmation_monitor": 0,
+        "discovery_monitor:confirmation_val": 0,
+        "discovery_monitor:confirmation_ood_val": 0,
+        "discovery_monitor:test": 0,
+        "discovery_monitor:ood_test": 0,
+        "discovery_val:discovery_ood_val": 0,
+        "discovery_val:confirmation_monitor": 0,
+        "discovery_val:confirmation_val": 0,
+        "discovery_val:confirmation_ood_val": 0,
+        "discovery_val:test": 0,
+        "discovery_val:ood_test": 0,
+        "discovery_ood_val:confirmation_monitor": 0,
+        "discovery_ood_val:confirmation_val": 0,
+        "discovery_ood_val:confirmation_ood_val": 0,
+        "discovery_ood_val:test": 0,
+        "discovery_ood_val:ood_test": 0,
+        "confirmation_monitor:confirmation_val": 0,
+        "confirmation_monitor:confirmation_ood_val": 0,
+        "confirmation_monitor:test": 0,
+        "confirmation_monitor:ood_test": 0,
+        "confirmation_val:confirmation_ood_val": 0,
+        "confirmation_val:test": 0,
+        "confirmation_val:ood_test": 0,
+        "confirmation_ood_val:test": 0,
+        "confirmation_ood_val:ood_test": 0,
+        "test:ood_test": 0
+      },
+      "evaluation_within_split_duplicates": {
+        "discovery_monitor": 0,
+        "discovery_val": 0,
+        "discovery_ood_val": 0,
+        "confirmation_monitor": 0,
+        "confirmation_val": 0,
+        "confirmation_ood_val": 0,
+        "test": 0,
+        "ood_test": 0
+      },
+      "training_batch_overlap_counts": {
+        "discovery": {
+          "discovery_monitor": 0,
+          "discovery_val": 0,
+          "discovery_ood_val": 0,
+          "confirmation_monitor": 0,
+          "confirmation_val": 0,
+          "confirmation_ood_val": 0,
+          "test": 0,
+          "ood_test": 0
+        },
+        "confirmation": {
+          "discovery_monitor": 0,
+          "discovery_val": 0,
+          "discovery_ood_val": 0,
+          "confirmation_monitor": 0,
+          "confirmation_val": 0,
+          "confirmation_ood_val": 0,
+          "test": 0,
+          "ood_test": 0
+        }
+      },
+      "limitations": "ordered visible inputs only; does not exclude permutation-equivalent or semantically equivalent examples"
+    },
+    "analysis_source_sha256": "a94c5d7b00a33d7981d323529fee5ab9dedfd2f74b23b99a0145e7293efafdeb"
+  },
+  "selected_policy_id": "m000_v000_c1",
+  "family_size": 2,
+  "primary": [
+    {
+      "policy_id": "m100_v100_c0",
+      "policy": {
+        "policy_id": "m100_v100_c0",
+        "retain_m": 1.0,
+        "retain_v": 1.0,
+        "reset_counter": false
+      },
+      "seeds": [
+        2026121100,
+        2026121101,
+        2026121102,
+        2026121103,
+        2026121104,
+        2026121105,
+        2026121106,
+        2026121107,
+        2026121108,
+        2026121109
+      ],
+      "id_correct": [
+        1469,
+        776,
+        703,
+        1733,
+        549,
+        2020,
+        747,
+        2036,
+        1937,
+        1738
+      ],
+      "ood_correct": [
+        518,
+        535,
+        515,
+        1023,
+        514,
+        1296,
+        560,
+        1561,
+        956,
+        870
+      ],
+      "id_accuracy": {
+        "n": 10,
+        "mean": 66.93359375,
+        "median": 78.173828125,
+        "minimum": 26.806640625,
+        "maximum": 99.4140625,
+        "sample_sd": 29.6761277931909,
+        "standard_error": 9.384415596070953
+      },
+      "ood_accuracy": {
+        "n": 10,
+        "mean": 40.76171875,
+        "median": 34.912109375,
+        "minimum": 25.09765625,
+        "maximum": 76.220703125,
+        "sample_sd": 18.286924867066908,
+        "standard_error": 5.782833398030329
+      },
+      "reset_events": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "trigger_count": 8,
+      "timing_seconds": {
+        "n": 10,
+        "mean": 13.340160207863665,
+        "median": 13.30272743605019,
+        "minimum": 12.45962288404553,
+        "maximum": 13.950775878962304,
+        "sample_sd": 0.45330535674191536,
+        "standard_error": 0.14334774028596164
+      }
+    },
+    {
+      "policy_id": "m000_v000_c1",
+      "policy": {
+        "policy_id": "m000_v000_c1",
+        "retain_m": 0.0,
+        "retain_v": 0.0,
+        "reset_counter": true
+      },
+      "seeds": [
+        2026121100,
+        2026121101,
+        2026121102,
+        2026121103,
+        2026121104,
+        2026121105,
+        2026121106,
+        2026121107,
+        2026121108,
+        2026121109
+      ],
+      "id_correct": [
+        611,
+        791,
+        868,
+        1733,
+        1887,
+        1960,
+        844,
+        2032,
+        1937,
+        1853
+      ],
+      "ood_correct": [
+        486,
+        499,
+        532,
+        1023,
+        1197,
+        1140,
+        554,
+        1533,
+        956,
+        972
+      ],
+      "id_accuracy": {
+        "n": 10,
+        "mean": 70.87890625,
+        "median": 87.548828125,
+        "minimum": 29.833984375,
+        "maximum": 99.21875,
+        "sample_sd": 28.71970344909842,
+        "standard_error": 9.081967662374469
+      },
+      "ood_accuracy": {
+        "n": 10,
+        "mean": 43.41796875,
+        "median": 47.0703125,
+        "minimum": 23.73046875,
+        "maximum": 74.853515625,
+        "sample_sd": 17.500473500461148,
+        "standard_error": 5.5341356392877
+      },
+      "reset_events": [
+        4,
+        4,
+        2,
+        0,
+        1,
+        1,
+        3,
+        2,
+        0,
+        1
+      ],
+      "trigger_count": 8,
+      "timing_seconds": {
+        "n": 10,
+        "mean": 13.145927273394772,
+        "median": 13.34082305699485,
+        "minimum": 12.005775653924502,
+        "maximum": 13.950775878962304,
+        "sample_sd": 0.6616363027361308,
+        "standard_error": 0.20922776992988693
+      }
+    }
+  ],
+  "contrasts": {
+    "selected_vs_baseline": {
+      "test": {
+        "n": 10,
+        "unit": "percentage points",
+        "mean": 3.9453125,
+        "ci": [
+          -17.970038380177076,
+          25.860663380177076
+        ],
+        "confidence": 0.975,
+        "family_size": 2,
+        "familywise_alpha": 0.05,
+        "standard_error": 8.162108881668578,
+        "critical_t": 2.6850108468164575,
+        "degrees_of_freedom": 9,
+        "per_seed": [
+          -41.89453125,
+          0.732421875,
+          8.056640625,
+          0.0,
+          65.33203125,
+          -2.9296875,
+          4.736328125,
+          -0.1953125,
+          0.0,
+          5.615234375
+        ],
+        "wins": 5,
+        "ties": 2,
+        "losses": 3,
+        "sign_flip_p": 0.546875,
+        "sign_flip_p_bonferroni": 1.0,
+        "sign_flip_assumption": "paired effects sign-symmetric under null; sensitivity analysis"
+      },
+      "ood_test": {
+        "n": 10,
+        "unit": "percentage points",
+        "mean": 2.65625,
+        "ci": [
+          -6.86888371072828,
+          12.18138371072828
+        ],
+        "confidence": 0.975,
+        "family_size": 2,
+        "familywise_alpha": 0.05,
+        "standard_error": 3.5475215014576067,
+        "critical_t": 2.6850108468164575,
+        "degrees_of_freedom": 9,
+        "per_seed": [
+          -1.5625,
+          -1.7578125,
+          0.830078125,
+          0.0,
+          33.349609375,
+          -7.6171875,
+          -0.29296875,
+          -1.3671875,
+          0.0,
+          4.98046875
+        ],
+        "wins": 3,
+        "ties": 2,
+        "losses": 5,
+        "sign_flip_p": 0.7421875,
+        "sign_flip_p_bonferroni": 1.0,
+        "sign_flip_assumption": "paired effects sign-symmetric under null; sensitivity analysis"
+      }
+    }
+  },
+  "decisions": {
+    "selected_vs_baseline": {
+      "status": "UNCERTAIN",
+      "criteria_met": false,
+      "ood_gain_condition": false,
+      "id_noninferiority_condition": false,
+      "clear_harm": false,
+      "rule": "OOD mean>2pp and adjusted lower>0; ID adjusted lower>-2pp",
+      "interpretation": "Failure to meet criteria is not proof of equivalence."
+    }
+  },
+  "adoption_criteria_met": false,
+  "limitations": [
+    "Fixed finite synthetic tasks and model.",
+    "Ten training seeds with fixed common Test examples.",
+    "The t intervals assume suitable sampling behavior; sign-flip requires sign symmetry.",
+    "Validation selection is exploratory; only fresh confirmation supports confirmation claims.",
+    "Adaptive gates may diverge after the first action.",
+    "Exact-input overlap audit does not establish semantic novelty."
+  ]
+}

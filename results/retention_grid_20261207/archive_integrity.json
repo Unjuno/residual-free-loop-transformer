@@ -1,0 +1,13 @@
+{
+  "archive": "retention_grid_20261207_full.zip",
+  "sha256": "15f4f9a36fcaa9f2448e98caaaee0beb512855664bf0f8b20240bfa28f021ee5",
+  "bytes": 97991682,
+  "members": 1152,
+  "manifest_files_verified": 1151,
+  "all_zip_CRCs_verified": true,
+  "logical_cells": 620,
+  "distinct_final_weight_files": 422,
+  "prefix_checkpoints": 22,
+  "test_prediction_arrays": 42,
+  "complete": true
+}

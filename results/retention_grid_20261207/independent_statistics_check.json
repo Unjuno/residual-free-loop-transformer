@@ -1,0 +1,170 @@
+{
+  "checked_at": "2026-12-07T02:50:30.087398+00:00",
+  "status": "PASS",
+  "method": "Standalone integer-TSV calculation with statistics.stdev and scipy t quantile; existing NPZ predictions recounted. No experiment module imports, model inference, or generated Test data.",
+  "seeds": [
+    2026121100,
+    2026121101,
+    2026121102,
+    2026121103,
+    2026121104,
+    2026121105,
+    2026121106,
+    2026121107,
+    2026121108,
+    2026121109
+  ],
+  "test_n": 2048,
+  "family_size": 2,
+  "results": {
+    "ID": {
+      "baseline_counts": [
+        1469,
+        776,
+        703,
+        1733,
+        549,
+        2020,
+        747,
+        2036,
+        1937,
+        1738
+      ],
+      "selected_counts": [
+        611,
+        791,
+        868,
+        1733,
+        1887,
+        1960,
+        844,
+        2032,
+        1937,
+        1853
+      ],
+      "baseline_mean_percent": 66.93359375,
+      "selected_mean_percent": 70.87890625,
+      "paired_mean_pp": 3.9453125,
+      "paired_median_pp": 0.3662109375,
+      "paired_range_pp": [
+        -41.89453125,
+        65.33203125
+      ],
+      "standard_error_pp": 8.162108881668578,
+      "critical_t": 2.6850108468164575,
+      "confidence": 0.975,
+      "ci_pp": [
+        -17.970038380177076,
+        25.860663380177076
+      ],
+      "wins": 5,
+      "ties": 2,
+      "losses": 3,
+      "sign_flip_exceedances": 560,
+      "sign_flip_total": 1024,
+      "sign_flip_p": 0.546875,
+      "sign_flip_p_bonferroni": 1.0,
+      "per_seed_pp": [
+        -41.89453125,
+        0.732421875,
+        8.056640625,
+        0.0,
+        65.33203125,
+        -2.9296875,
+        4.736328125,
+        -0.1953125,
+        0.0,
+        5.615234375
+      ]
+    },
+    "OOD": {
+      "baseline_counts": [
+        518,
+        535,
+        515,
+        1023,
+        514,
+        1296,
+        560,
+        1561,
+        956,
+        870
+      ],
+      "selected_counts": [
+        486,
+        499,
+        532,
+        1023,
+        1197,
+        1140,
+        554,
+        1533,
+        956,
+        972
+      ],
+      "baseline_mean_percent": 40.76171875,
+      "selected_mean_percent": 43.41796875,
+      "paired_mean_pp": 2.65625,
+      "paired_median_pp": -0.146484375,
+      "paired_range_pp": [
+        -7.6171875,
+        33.349609375
+      ],
+      "standard_error_pp": 3.5475215014576067,
+      "critical_t": 2.6850108468164575,
+      "confidence": 0.975,
+      "ci_pp": [
+        -6.86888371072828,
+        12.18138371072828
+      ],
+      "wins": 3,
+      "ties": 2,
+      "losses": 5,
+      "sign_flip_exceedances": 760,
+      "sign_flip_total": 1024,
+      "sign_flip_p": 0.7421875,
+      "sign_flip_p_bonferroni": 1.0,
+      "per_seed_pp": [
+        -1.5625,
+        -1.7578125,
+        0.830078125,
+        0.0,
+        33.349609375,
+        -7.6171875,
+        -0.29296875,
+        -1.3671875,
+        0.0,
+        4.98046875
+      ]
+    }
+  },
+  "decision": {
+    "ood_gain_condition": false,
+    "id_noninferiority_condition": false,
+    "clear_harm": false,
+    "criteria_met": false,
+    "status": "UNCERTAIN"
+  },
+  "serialized_prediction_counts_rechecked": 40,
+  "discovery_row_hashes_rechecked": 600,
+  "confirmation_row_hashes_rechecked": 20,
+  "checkpoint_file_hashes_rechecked": 18,
+  "source_hashes": {
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "factorial.py": "56cd65f2bb70de76ac1505a05a19eeb16c48e7bebb16f5695c011ecfc7e3b5ac",
+    "retention.py": "c1cbf39165d8c96537a59e444cb535639d6c7f11d1290fd6cdb85b4f19cb4b24"
+  },
+  "evidence_hashes": {
+    "protocol.json": "7b848f7c51067b8caa7462d78b582a0db2243570a07f4e8daa5f093ff0010532",
+    "selection.json": "830c804442d36f8c50b056cb6529c182e74031f3949d9bad7fa18d946455b2e7",
+    "confirmation_lock.json": "f8bdec5192efe94f984051c4ca8e98b6d56b7e2364539bb5a52b702b0c661d03",
+    "analyze_retention.py": "a94c5d7b00a33d7981d323529fee5ab9dedfd2f74b23b99a0145e7293efafdeb",
+    "summary/confirmation/evaluation_lock.json": "c21ba439404ca68ad352b57f840c5ee7ef8ffe4ae0e5da3a6f408a9daf04a010",
+    "summary/confirmation/primary.tsv": "e7758aa6a09ccad41bbb496f90ea2e2bba473886745bda079fdaaccfe892059d",
+    "summary/confirmation/test_predictions.npz": "08b38e14d536344d45ef0320364a68c157a65517ae149ec3e7125f76d0321b8b",
+    "summary/confirmation/summary.json": "e5f8262be69bc24b1508a2abd7c894a13d0f62b2a2fe8c42a274ff51c14cd980",
+    "independent_statistics_check.py": "f449274b33c6622420ebf07c3c27206859f52e143c693bd5a5cceb39d6d747d6"
+  },
+  "report_checked": false,
+  "report_note": "No report existed when this count/lock audit was performed."
+}
