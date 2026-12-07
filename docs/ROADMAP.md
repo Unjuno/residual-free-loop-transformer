@@ -25,3 +25,6 @@ Completed40 full training runs,128 short branches,12000 exact replay updates,288
 
 ## Stagnation-triggered interventions followup
 80 new runs complete. Next freeze independent confirmation of cheap optimizer reset and data reseed, first/second moment and step-counter ablation, LR pulse and residual-on matched controls; fresh Test, corrected paired confidence intervals, matched resource costs. Complex branch search deprioritized until it beats cheap controls. Original enumeration unchanged; no ongoing jobs. [Report](../results/stagnation_halving_20261207/REPORT.md).
+
+## Optimizer state-reset factorial followup
+Completed finite binary reset grid and 10-seed primary confirmation, 110 logical conditions. Next explore finite retention fractions (5 x 5 x 2 =50 masks), matched LR pulses and bias correction controls, then residual topology/data reseed with independent seeds. No test-driven candidate selection, no background jobs. Original enumeration unchanged. [Report](../results/optimizer_reset_factorial_20261207/REPORT.md).

@@ -1,0 +1,37 @@
+{
+  "completed": 110,
+  "logical_updates": 198000,
+  "physical_updates": 111600,
+  "shared_updates": 86400,
+  "checkpoint_hashes_verified": 110,
+  "distinct_final_parameter_digests": 86,
+  "validation_metric_recomputations": 172,
+  "test_count_recomputations": 40,
+  "preflight_cases": 8,
+  "nonfinite_failures": 0,
+  "reset_events": 171,
+  "primary_test_models": 20,
+  "primary_pass": false,
+  "wall_seconds": 225.63304242100003,
+  "source_sha256": {
+    "pilot": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "factorial": "56cd65f2bb70de76ac1505a05a19eeb16c48e7bebb16f5695c011ecfc7e3b5ac",
+    "analyze": "53adbfaf87ff10d65b46d1bc62bf86f2c562c68252a4b257a54245ce29cd7f86"
+  },
+  "data_sha256": {
+    "protocol.json": "0a9e62556ece4b916f2ea7bd51ccafe3898f759ec03c3da71303b36ec9221a3f",
+    "counts.tsv": "f0f15a437435d87d86a39a8811b09fc6ec1d967283c37b6e6351b52a9241c1ad",
+    "primary.tsv": "3b6ee4975ecc471436f4a4bc5b7982531ae6fab4735493dced4709e5f3146477",
+    "summary.json": "50974b9cae0bb02aa1fccfb5dc72152cd58fb14f0e633547c8999e2df6c2048e",
+    "raw_runs.jsonl": "094a52912d7ac622d44f2598037375907c5536f6bfa40ed67825bde90276a1fb",
+    "evaluation_lock.json": "b599444f9b8c6a4a639ae1d7b04cc20e7b97e1275d42fdf8d3dbdf9ca31165c9",
+    "test_predictions.npz": "fffe5917afe808dee7bd030c2d802bd669655cf987734c1fb9fcf94e1304f604"
+  },
+  "archive": {
+    "file": "optimizer_reset_factorial_20261207_full.zip",
+    "bytes": 21682399,
+    "files": 256,
+    "sha256": "1bfff38f30cdd2b88ca24f45f687fa3bd07b35569a7287dad5ff4bb65b2f782b",
+    "github_uploaded": false
+  }
+}

@@ -53,3 +53,7 @@
 - Exploratory: fixed 1800 update calls incl. discarded branches; periodic Mod4 OOD63.18%, trigger data61.87%, random trigger62.79%, base54.39%; trigger selection did not beat matched random. No independent superiority.
 - Exploratory followup same seeds: no extra speculative updates, cheap data66.36%, AdamW full state reset73.83% vs base54.39%; all 3 triggered Mod4 seeds improve, no-event seed exactly same weights. Unadjusted paired t95 [-10.04,48.91] pp. Both moment buffers and step count reset; mechanism unisolated; prior optimizer-reset research exists. All memory methods still solve3/4. No Test, no speed or LLM claim.
 - Audit 80 checkpoints, streams, 120 final metrics; 144000 actual update calls. [Report](../results/stagnation_halving_20261207/REPORT.md).
+
+## 2026-12-07 — optimizer state-reset factorial
+- All eight masks of first moment, second moment, counter reset tested across both tasks/local flags and three new seeds (96 cells). Only full reset improves mean OOD for local-off Mod4; no local-off memory rescue; second-moment-only reset damages local-on memory. Local-on Mod4 exploratory 110 leader, only one seed triggered. No individual mechanism isolated.
+- Prespecified 10 new seeds, 20 Test models: full reset vs base ID +16.20 pp, simultaneous CI [-2.98,35.37]; OOD +10.23 pp, CI [-10.06,30.52]. Neither preregistered local protocol criterion met; UNCERTAIN, no established superiority. All 110 records and 40 Test counts audited. [Report](../results/optimizer_reset_factorial_20261207/REPORT.md).
