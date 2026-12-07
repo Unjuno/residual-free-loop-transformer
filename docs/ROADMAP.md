@@ -19,3 +19,6 @@ All 21 single long edges completed at 1500 updates across 3 paired seeds (240 ne
 
 ## Virtual residual direction
 New fixed-weight exploratory diagnostics: 840 edge and 2760 artificial signal cases, no updates. Next implement periodic virtual screening and short unrolled optimizer simulations, compare fixed and random same-budget baselines, record actual learning cost; validate on fresh independent seeds and only then Test. No running jobs. [Report](../results/virtual_residual_20261207/REPORT.md).
+
+## Adaptive virtual seed search followup
+Completed40 full training runs,128 short branches,12000 exact replay updates,2880 shadow steps. Next test low-cost multi-horizon successive halving and stagnation trigger on fresh seeds, include random and ordinary continued training with same compute budget. Reinitialization, generated data reseeding, modified adjoint seeds are different interventions. No Test or ongoing job; original route search unchanged. [Report](../results/adaptive_virtual_residual_20261207/REPORT.md).

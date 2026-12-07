@@ -43,3 +43,6 @@ Forward candidates use no residual or input reinjection; all parallel branches a
 
 ### 2026-12-07 — virtual residual and artificial signal diagnostics
 40 fixed states, 840 virtual edge cases and 2,760 synthetic-signal cases; no new training or Test. Small-gate local forward rankings nearly exact on calibration; synthetic signals reduce initial loss but not reliably after training. [Report](results/virtual_residual_20261207/REPORT.md) · [Code](experiments/residual_topology/virtual_residual/) · [Summary](results/virtual_residual_20261207/summary.tsv). No efficiency or novelty claim.
+
+### 2026-12-07 — adaptive virtual seed search and branching
+40 new full trainings (64,800 committed updates), 128 short branches (12,800 updates), 12,000 replay updates and 2,880 shadow AdamW steps. One-step periodic selection fails to improve mean accuracy or time vs ordinary; longer-horizon joint pool selected branch improves Mod4 OOD by 4.83 pp descriptively, before branch cost. No Test. [Report](results/adaptive_virtual_residual_20261207/REPORT.md) · [Code](experiments/residual_topology/adaptive_virtual/) · [Counts](results/adaptive_virtual_residual_20261207/counts.tsv) · [Branch outcomes](results/adaptive_virtual_residual_20261207/horizon_counts.tsv).

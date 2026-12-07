@@ -43,3 +43,8 @@
 ## Virtual residual diagnostics (2026-12-07)
 - VERIFIED within fixed single-edge graphs: analytical backward-only surrogate matches explicit implementation in 840 cases (max relative error 6.79e-7). Small scalar gate ranking agreement high on same calibration batch; does not establish long-horizon benefit.
 - Observed: synthetic constant and SVD rank1 signals improve separate diagnostic batch loss at all ten initial states per task, but not all trained states. No new training, Test, inference efficiency or novelty claim. [Report](../results/virtual_residual_20261207/REPORT.md).
+
+## 2026-12-07 — adaptive virtual seed search
+- VERIFIED: exact cloned AdamW virtual commit (weights/moments) agrees in480 scored real commits; cheap/matched random exact final weights in8 pairs. Inference graph unchanged for40 model comparisons.
+- Observed: selected one-step holdout improvements70/120 and66/120 vs matched random50/120 and41/120; not independent events. No advantage in end accuracy/time, descriptive FAIL for tested periodic policy.
+- Observed: joint50 branch selection Mod4 OOD +4.83 pp across8 repeated states, ID -0.29 pp, no compute-matched or independent confirmation. Data RNG change does not rescue failed memory seed in tested branches. No novelty or general speed claim. [Report](../results/adaptive_virtual_residual_20261207/REPORT.md).

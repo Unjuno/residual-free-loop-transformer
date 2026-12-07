@@ -1,0 +1,45 @@
+{
+  "first_panel": {
+    "completed": 40,
+    "updates": 64800,
+    "verified_checkpoint_hashes": 48,
+    "paired_init_stream_params": true,
+    "preflight": 8,
+    "simulated_commit_equal": 480,
+    "virtual_optimizer_steps": 2880,
+    "actual_bp_calls": 67200,
+    "scoring_forward_calls": 3840,
+    "deploy_equal": 40,
+    "random_matched_weight_equal": 8,
+    "test_evaluated": 0,
+    "nonfinite_failures": 0
+  },
+  "horizon_panel": {
+    "contexts": 16,
+    "branches": 128,
+    "replay_updates": 12000,
+    "branch_updates": 12800,
+    "base_replays_exact": 8,
+    "test_evaluated": 0,
+    "wall_seconds": 53.56965716500008
+  },
+  "total_committed_or_speculative_real_updates": 89600,
+  "shadow_steps_excluding_preflight": 2880,
+  "source_sha256": {
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "adaptive.py": "de8924b471b559ca40865cbf44633682b6e0f250531dd2087ba3248308d9e4a2",
+    "analyze.py": "550e0bb4330e43350dae46ec5a2ef66aa5f8a7f97d81e75d225db54509601d33",
+    "horizon.py": "446d83d6c34738fee1368a7601357301b83d455e8bab8b5d4b10f895b6ca2608"
+  },
+  "data_sha256": {
+    "protocol.json": "95336fbf7f6714b13ccfd332aeee606069dce251d0c3e1b3a1fbf52c26049d0c",
+    "preflight.json": "2688aa12db533eb4330f9bffecf5a8f7f690455332f3546eb3098c0dd2a52ddd",
+    "summary.json": "aa1e9ddcc289a03acf1b2c7e559c6c45dc8307f04961ca03f26f1552a8b698e0",
+    "counts.tsv": "bfc3043306a838215bb78be672c653a377c83bdfac5650493962216a903a4ba8",
+    "horizon_protocol.json": "6577edbd42e4f796455760fb45e617e9c8faae16989006f39937a1264ae908d7",
+    "horizon_summary.json": "26ce444c5272a6a725f9ebc444bb6267960d861844ee9f4b725384902e0103f4",
+    "horizon_counts.tsv": "937977a1df1f9c84ca56c1274808e39990c69610d44ea960f704d9d6c65c3da0"
+  },
+  "test_evaluated": 0,
+  "new_paid_gpu": false
+}
