@@ -64,3 +64,6 @@ Two finite, preregistered studies completed:60 local-adjoint-transport runs and4
 
 ### 2026-12-07 — selective residual improvement (separate from residual-free study)
 66 completed trainings /118,800 updates, same parameter count and exact autograd. Fixed half skip and orthogonal update with/without cap solve Memory in all three new seeds vs standard two of three; orthcap Mod4 OOD +2.99pp mean, wide intervals, no independent Test. [Report](results/selective_residual_20261207/REPORT.md) · [Code](experiments/residual_topology/selective_residual/) · [Counts](results/selective_residual_20261207/counts.tsv). No confirmed superiority or speed claim.
+
+### 2026-12-07 — global feedback allocation diagnostic
+12 states, 48 feedback contexts, 384 JVPs and 96 radius cases. Local VJP candidates plus forward-mode global directional scoring; small-step holdout improved 35/48 vs strength-only24/48, not superior to BP. No training or Test. [Report](results/global_feedback_20261207/REPORT.md) · [Code](experiments/residual_topology/global_feedback/).

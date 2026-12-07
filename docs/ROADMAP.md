@@ -43,3 +43,6 @@ Preserve the no-forward-identity candidate constraint unless the research object
 
 ## Selective residual improvement (separate scope)
 User approved forward residual candidates in separate improvement study; historical no-identity route constraint remains for original residual-free experiments. 66 new runs complete, 118800 updates. Next independent fixed >=10 seeds for standard/half_fixed/orthcap/orth_only, then fixed mask orientation/rank, norm cap and layer/depth interactions, corrected CI and matched compute. No Test used or ongoing jobs. [Report](../results/selective_residual_20261207/REPORT.md).
+
+## Global feedback allocation
+Frozen diagnostic completed; next compare per-layer/per-edge basis generation, rank and feedback seed, full vs diagonal Gram and first-order, optimize filters in common output space, test actual training against BP and DFA with equal resource budget. Local VJPs remain in current candidate, no full reverse-mode-free claim. No ongoing jobs. [Report](../results/global_feedback_20261207/REPORT.md).

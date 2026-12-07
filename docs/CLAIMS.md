@@ -76,3 +76,6 @@
 
 ## 2026-12-07 — separate selective residual improvement
 - Exploratory: fixed half-channel residual vs alternating complementary halves, Memory100% vs7.49%; pure skip product preserved vs zero; nonlinear paths still present. Orthcap and orth-only Memory100% vs standard81.58% (one rescued seed, +18.42pp, unadjusted CI [-60.85,97.70]). Mod4 orthcap OOD68.55% vs standard65.56%, wide CI; fixed half and orth-only lower OOD. 33 counterfactual models, three successful arms correctly respond to the two specified interventions. No Test, no confirmed superiority, no speed claim. Orthogonal Residual Update is prior art (NeurIPS2025). [Report](../results/selective_residual_20261207/REPORT.md).
+
+## Global feedback allocation diagnostic
+- VERIFIED: local-feedback directions scored by forward-mode JVP agree with projected BP derivatives (max absolute error2.31e-7). Joint allocation in 8-direction parameter subspace, not all residual edges. At radius .01 initial-state holdout improvement23/24 vs norm-only11/24; trained-state12/24. Joint not clearly better than first-order; no training or efficiency advantage. No Test or novelty claim. [Report](../results/global_feedback_20261207/REPORT.md).

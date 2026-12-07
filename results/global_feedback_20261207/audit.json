@@ -1,0 +1,17 @@
+{
+  "states": 12,
+  "feedback_contexts": 48,
+  "radius_cases": 96,
+  "jvp_calls": 384,
+  "max_jvp_reverse_error": 2.3052330230810547e-7,
+  "actual_training_updates": 0,
+  "test_evaluated": 0,
+  "seconds": 14.004839143000027,
+  "sha256": {
+    "feedback.py": "6d201720e83e76bcf80efc79f3d3f1e6c529a1b608d08e9a725b9ecabdfab80b",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "raw.json": "250a1e4684aa3c326e607146a7bf0e1fb442e44afbcf773ba8910b5026329ef2",
+    "summary.json": "cc62d94573476f7129a10d3dfc6cbd1824d36b0c72ed4cc9dba4255b06c60a3f",
+    "protocol.json": "4481f0eabbf42865e8bdc81336656fa2398e28a730df9dc3110697b57ec5415a"
+  }
+}
