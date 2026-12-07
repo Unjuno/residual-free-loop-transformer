@@ -1,0 +1,968 @@
+{
+  "status": "PASS",
+  "timestamp_utc": "2026-12-07T06:40:03.051924+00:00",
+  "source_hashes": {
+    "info.py": "43de1d9d1c99b7b65f46922cbdb70c9ab32551edac63dfcb8a31e964150c5838",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+  },
+  "preflight_source_sha256": "72b57334fc938d24af4b7c12ff214fe88721a196a81677bb173a60c0e1e2aecd",
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "cpu_model": "model name\t: AMD EPYC 9V74 80-Core Processor",
+    "visible_cpus": 9,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "workers": 4,
+    "threads_per_worker": 1,
+    "clock": "not fixed or measured",
+    "dtype": "FP32",
+    "backend": "PyTorch CPU SDPA",
+    "cuda_available": false,
+    "deterministic_algorithms": true,
+    "foreach": false,
+    "fused": false
+  },
+  "counts": {
+    "optimizer_step_calls": 2,
+    "backward_calls": 4,
+    "autograd_grad_calls": 36,
+    "full_training_runs": 0,
+    "test_examples_generated": 0
+  },
+  "checks": [
+    {
+      "name": "native: auxiliary initialization preserves main parameters",
+      "passed": true
+    },
+    {
+      "name": "native: auxiliary initialization preserves external Torch RNG",
+      "passed": true
+    },
+    {
+      "name": "native: same main/all parameter counts",
+      "passed": true
+    },
+    {
+      "name": "native/memory: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "native/addition: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "native: lambda-zero objective equals task and aux is zero",
+      "passed": true
+    },
+    {
+      "name": "native: lambda-zero leaves every auxiliary gradient None",
+      "passed": true
+    },
+    {
+      "name": "residual: auxiliary initialization preserves main parameters",
+      "passed": true
+    },
+    {
+      "name": "residual: auxiliary initialization preserves external Torch RNG",
+      "passed": true
+    },
+    {
+      "name": "residual: same main/all parameter counts",
+      "passed": true
+    },
+    {
+      "name": "residual/memory: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "residual/addition: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "residual: lambda-zero objective equals task and aux is zero",
+      "passed": true
+    },
+    {
+      "name": "residual: lambda-zero leaves every auxiliary gradient None",
+      "passed": true
+    },
+    {
+      "name": "aux003: auxiliary initialization preserves main parameters",
+      "passed": true
+    },
+    {
+      "name": "aux003: auxiliary initialization preserves external Torch RNG",
+      "passed": true
+    },
+    {
+      "name": "aux003: same main/all parameter counts",
+      "passed": true
+    },
+    {
+      "name": "aux003/memory: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "aux003/addition: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "aux010: auxiliary initialization preserves main parameters",
+      "passed": true
+    },
+    {
+      "name": "aux010: auxiliary initialization preserves external Torch RNG",
+      "passed": true
+    },
+    {
+      "name": "aux010: same main/all parameter counts",
+      "passed": true
+    },
+    {
+      "name": "aux010/memory: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "aux010/addition: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "aux100: auxiliary initialization preserves main parameters",
+      "passed": true
+    },
+    {
+      "name": "aux100: auxiliary initialization preserves external Torch RNG",
+      "passed": true
+    },
+    {
+      "name": "aux100: same main/all parameter counts",
+      "passed": true
+    },
+    {
+      "name": "aux100/memory: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "aux100/addition: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "shuffle003: auxiliary initialization preserves main parameters",
+      "passed": true
+    },
+    {
+      "name": "shuffle003: auxiliary initialization preserves external Torch RNG",
+      "passed": true
+    },
+    {
+      "name": "shuffle003: same main/all parameter counts",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/memory: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/addition: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "shuffle010: auxiliary initialization preserves main parameters",
+      "passed": true
+    },
+    {
+      "name": "shuffle010: auxiliary initialization preserves external Torch RNG",
+      "passed": true
+    },
+    {
+      "name": "shuffle010: same main/all parameter counts",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/memory: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/addition: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "shuffle100: auxiliary initialization preserves main parameters",
+      "passed": true
+    },
+    {
+      "name": "shuffle100: auxiliary initialization preserves external Torch RNG",
+      "passed": true
+    },
+    {
+      "name": "shuffle100: same main/all parameter counts",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/memory: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/addition: main inference matches original bitwise",
+      "passed": true
+    },
+    {
+      "name": "all eight arms have identical initial main/all/aux tensors",
+      "passed": true
+    },
+    {
+      "name": "native main parameter gradients exactly equal original autograd",
+      "passed": true
+    },
+    {
+      "name": "native clipping norm and clipped main gradients match",
+      "passed": true
+    },
+    {
+      "name": "one matched native AdamW step gives identical main weights",
+      "passed": true
+    },
+    {
+      "name": "lambda-zero auxiliary weights and optimizer state stay unchanged",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "paired native AdamW parameter state matches",
+      "passed": true
+    },
+    {
+      "name": "aux003/memory: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "aux003/memory: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "aux003/memory: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "aux003/addition: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "aux003/addition: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "aux003/addition: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "aux010/memory: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "aux010/memory: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "aux010/memory: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "aux010/addition: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "aux010/addition: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "aux010/addition: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "aux100/memory: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "aux100/memory: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "aux100/memory: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "aux100/addition: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "aux100/addition: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "aux100/addition: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/memory: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/memory: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/memory: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/addition: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/addition: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/addition: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/memory: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/memory: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/memory: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/addition: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/addition: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/addition: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/memory: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/memory: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/memory: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/addition: objective keeps exact FP64 main logits",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/addition: scalar objective is declared weighted sum",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/addition: FP64 total gradient decomposes exactly within tolerance",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/memory: actual auxiliary targets use the shared batch permutation",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/memory: shuffled joint label multiset is unchanged",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/addition: actual auxiliary targets use the shared batch permutation",
+      "passed": true
+    },
+    {
+      "name": "shuffle003/addition: shuffled joint label multiset is unchanged",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/memory: actual auxiliary targets use the shared batch permutation",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/memory: shuffled joint label multiset is unchanged",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/addition: actual auxiliary targets use the shared batch permutation",
+      "passed": true
+    },
+    {
+      "name": "shuffle010/addition: shuffled joint label multiset is unchanged",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/memory: actual auxiliary targets use the shared batch permutation",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/memory: shuffled joint label multiset is unchanged",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/addition: actual auxiliary targets use the shared batch permutation",
+      "passed": true
+    },
+    {
+      "name": "shuffle100/addition: shuffled joint label multiset is unchanged",
+      "passed": true
+    },
+    {
+      "name": "memory/0: auxiliary permutation cannot advance training-data RNG",
+      "passed": true
+    },
+    {
+      "name": "memory/1: auxiliary permutation cannot advance training-data RNG",
+      "passed": true
+    },
+    {
+      "name": "memory/2: auxiliary permutation cannot advance training-data RNG",
+      "passed": true
+    },
+    {
+      "name": "addition/0: auxiliary permutation cannot advance training-data RNG",
+      "passed": true
+    },
+    {
+      "name": "addition/1: auxiliary permutation cannot advance training-data RNG",
+      "passed": true
+    },
+    {
+      "name": "addition/2: auxiliary permutation cannot advance training-data RNG",
+      "passed": true
+    },
+    {
+      "name": "native: default-seed auxiliary initialization differs before reload",
+      "passed": true
+    },
+    {
+      "name": "native: default-seed checkpoint reload restores all parameter tensors",
+      "passed": true
+    },
+    {
+      "name": "native: checkpoint reload restores inference logits",
+      "passed": true
+    },
+    {
+      "name": "residual: default-seed auxiliary initialization differs before reload",
+      "passed": true
+    },
+    {
+      "name": "residual: default-seed checkpoint reload restores all parameter tensors",
+      "passed": true
+    },
+    {
+      "name": "residual: checkpoint reload restores inference logits",
+      "passed": true
+    },
+    {
+      "name": "aux003: default-seed auxiliary initialization differs before reload",
+      "passed": true
+    },
+    {
+      "name": "aux003: default-seed checkpoint reload restores all parameter tensors",
+      "passed": true
+    },
+    {
+      "name": "aux003: checkpoint reload restores inference logits",
+      "passed": true
+    },
+    {
+      "name": "aux010: default-seed auxiliary initialization differs before reload",
+      "passed": true
+    },
+    {
+      "name": "aux010: default-seed checkpoint reload restores all parameter tensors",
+      "passed": true
+    },
+    {
+      "name": "aux010: checkpoint reload restores inference logits",
+      "passed": true
+    },
+    {
+      "name": "aux100: default-seed auxiliary initialization differs before reload",
+      "passed": true
+    },
+    {
+      "name": "aux100: default-seed checkpoint reload restores all parameter tensors",
+      "passed": true
+    },
+    {
+      "name": "aux100: checkpoint reload restores inference logits",
+      "passed": true
+    },
+    {
+      "name": "shuffle003: default-seed auxiliary initialization differs before reload",
+      "passed": true
+    },
+    {
+      "name": "shuffle003: default-seed checkpoint reload restores all parameter tensors",
+      "passed": true
+    },
+    {
+      "name": "shuffle003: checkpoint reload restores inference logits",
+      "passed": true
+    },
+    {
+      "name": "shuffle010: default-seed auxiliary initialization differs before reload",
+      "passed": true
+    },
+    {
+      "name": "shuffle010: default-seed checkpoint reload restores all parameter tensors",
+      "passed": true
+    },
+    {
+      "name": "shuffle010: checkpoint reload restores inference logits",
+      "passed": true
+    },
+    {
+      "name": "shuffle100: default-seed auxiliary initialization differs before reload",
+      "passed": true
+    },
+    {
+      "name": "shuffle100: default-seed checkpoint reload restores all parameter tensors",
+      "passed": true
+    },
+    {
+      "name": "shuffle100: checkpoint reload restores inference logits",
+      "passed": true
+    },
+    {
+      "name": "preflight performed exactly two optimizer steps",
+      "passed": true
+    }
+  ],
+  "detail": {
+    "initial_hashes": {
+      "main": {
+        "native": "c67f9c85889a0f8f0a8bde7bc458e5b3d27327b4b9985dfc23a4c1c1d2814817",
+        "residual": "c67f9c85889a0f8f0a8bde7bc458e5b3d27327b4b9985dfc23a4c1c1d2814817",
+        "aux003": "c67f9c85889a0f8f0a8bde7bc458e5b3d27327b4b9985dfc23a4c1c1d2814817",
+        "aux010": "c67f9c85889a0f8f0a8bde7bc458e5b3d27327b4b9985dfc23a4c1c1d2814817",
+        "aux100": "c67f9c85889a0f8f0a8bde7bc458e5b3d27327b4b9985dfc23a4c1c1d2814817",
+        "shuffle003": "c67f9c85889a0f8f0a8bde7bc458e5b3d27327b4b9985dfc23a4c1c1d2814817",
+        "shuffle010": "c67f9c85889a0f8f0a8bde7bc458e5b3d27327b4b9985dfc23a4c1c1d2814817",
+        "shuffle100": "c67f9c85889a0f8f0a8bde7bc458e5b3d27327b4b9985dfc23a4c1c1d2814817"
+      },
+      "all": {
+        "native": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939",
+        "residual": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939",
+        "aux003": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939",
+        "aux010": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939",
+        "aux100": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939",
+        "shuffle003": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939",
+        "shuffle010": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939",
+        "shuffle100": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939"
+      },
+      "auxiliary": {
+        "native": "f41a237d83951fc4b26cc5a81d4172e9950dcafc9b9c8f9f32569123daf1dc8f",
+        "residual": "f41a237d83951fc4b26cc5a81d4172e9950dcafc9b9c8f9f32569123daf1dc8f",
+        "aux003": "f41a237d83951fc4b26cc5a81d4172e9950dcafc9b9c8f9f32569123daf1dc8f",
+        "aux010": "f41a237d83951fc4b26cc5a81d4172e9950dcafc9b9c8f9f32569123daf1dc8f",
+        "aux100": "f41a237d83951fc4b26cc5a81d4172e9950dcafc9b9c8f9f32569123daf1dc8f",
+        "shuffle003": "f41a237d83951fc4b26cc5a81d4172e9950dcafc9b9c8f9f32569123daf1dc8f",
+        "shuffle010": "f41a237d83951fc4b26cc5a81d4172e9950dcafc9b9c8f9f32569123daf1dc8f",
+        "shuffle100": "f41a237d83951fc4b26cc5a81d4172e9950dcafc9b9c8f9f32569123daf1dc8f"
+      },
+      "external_torch_rng": "65fe520a177e9fdd38fd5c7eb6a019b089a9c7b3fab4f384556bf167e5ce84c2"
+    },
+    "native_gradient_and_step": {
+      "raw_gradient_digest": "b515475c1daabcf44ffb3eb4df8fa46745179eadfef628810d02b73569623034",
+      "unclipped_gradient_norm": 13.579511642456055,
+      "updated_main_digest": "203583fd656467f84d9b76754f7d5275892e088e7a15e65f4736f7dd995917e4",
+      "learning_rate": 3.3333333333333335e-05
+    },
+    "gradient_linearity": [
+      {
+        "method": "aux003",
+        "task": "memory",
+        "max_absolute_error": 8.881784197001252e-16,
+        "relative_l2_error": 8.553748537385247e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "aux003",
+        "task": "addition",
+        "max_absolute_error": 1.3322676295501878e-15,
+        "relative_l2_error": 6.866125283869745e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "aux010",
+        "task": "memory",
+        "max_absolute_error": 8.881784197001252e-16,
+        "relative_l2_error": 7.685679910094796e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "aux010",
+        "task": "addition",
+        "max_absolute_error": 1.2212453270876722e-15,
+        "relative_l2_error": 7.211589583467531e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "aux100",
+        "task": "memory",
+        "max_absolute_error": 8.049116928532385e-16,
+        "relative_l2_error": 7.947974848144686e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "aux100",
+        "task": "addition",
+        "max_absolute_error": 1.4432899320127035e-15,
+        "relative_l2_error": 8.869878691423304e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "shuffle003",
+        "task": "memory",
+        "max_absolute_error": 1.1102230246251565e-15,
+        "relative_l2_error": 8.747007919085251e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "shuffle003",
+        "task": "addition",
+        "max_absolute_error": 1.5543122344752192e-15,
+        "relative_l2_error": 7.478437838269204e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "shuffle010",
+        "task": "memory",
+        "max_absolute_error": 7.771561172376096e-16,
+        "relative_l2_error": 7.60891598445774e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "shuffle010",
+        "task": "addition",
+        "max_absolute_error": 1.5543122344752192e-15,
+        "relative_l2_error": 7.584590454976124e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "shuffle100",
+        "task": "memory",
+        "max_absolute_error": 9.992007221626409e-16,
+        "relative_l2_error": 8.325223803453204e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      },
+      {
+        "method": "shuffle100",
+        "task": "addition",
+        "max_absolute_error": 1.5543122344752192e-15,
+        "relative_l2_error": 8.13309692226854e-16,
+        "atol": 1e-10,
+        "rtol": 1e-09,
+        "dtype": "float64"
+      }
+    ],
+    "independent_rng": [
+      {
+        "task": "memory",
+        "step": 0,
+        "batch_digest": "b678623016eb898b4be9ace9392164efe06b490278f770d942a95a10a27478c9",
+        "permutation_sha256": "779bfa93e031762384ff63fe5eddea5f5108f3495ba672b691d884990d0eeec8"
+      },
+      {
+        "task": "memory",
+        "step": 1,
+        "batch_digest": "d1f7b0ec0cdc6b637865e294272124ee15ca155e16a8a3552260549ec3e27e1b",
+        "permutation_sha256": "4fe726bb1a727ff82fc087de21abc2a717b987dade70a530d3e2d5af4a27eff7"
+      },
+      {
+        "task": "memory",
+        "step": 2,
+        "batch_digest": "a4ed6967ad877d0d7c05562546acb3362d80a1e9e02aeb7def3574c18d7d6a0e",
+        "permutation_sha256": "2230f9aac478cdb69de24e41c6983b3c9d4c98d8a8c2acd1400be40ebb5d06c6"
+      },
+      {
+        "task": "addition",
+        "step": 0,
+        "batch_digest": "94ddcdd09fc2d13f2782b84d0938d686769b511bacafda08e59c7cc8904778a4",
+        "permutation_sha256": "779bfa93e031762384ff63fe5eddea5f5108f3495ba672b691d884990d0eeec8"
+      },
+      {
+        "task": "addition",
+        "step": 1,
+        "batch_digest": "fb65fbe85d38eb0934dfe999cdebef45308f574b543dd41588e2f2b26222d260",
+        "permutation_sha256": "4fe726bb1a727ff82fc087de21abc2a717b987dade70a530d3e2d5af4a27eff7"
+      },
+      {
+        "task": "addition",
+        "step": 2,
+        "batch_digest": "a361ce843224a616d22204aa3cd444fc01e8daeda7c152eaaabb75d34b24621a",
+        "permutation_sha256": "2230f9aac478cdb69de24e41c6983b3c9d4c98d8a8c2acd1400be40ebb5d06c6"
+      }
+    ],
+    "checkpoint_roundtrips": [
+      {
+        "method": "native",
+        "serialized_bytes": 240851,
+        "serialized_sha256": "db3527f8e1f7418fe58d61d012d57c642c1baddc63466728cf49abac2c4bbd4e",
+        "recovered_parameter_digest": "f3387c1f03e98b70687e782f8608715af94c28ce8029dfde38617cbf91223f60"
+      },
+      {
+        "method": "residual",
+        "serialized_bytes": 240851,
+        "serialized_sha256": "91b0325e5cdd5353c90b7cefeab484555d329cf6ba5e5278b1b6552c152d8faa",
+        "recovered_parameter_digest": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939"
+      },
+      {
+        "method": "aux003",
+        "serialized_bytes": 240851,
+        "serialized_sha256": "91b0325e5cdd5353c90b7cefeab484555d329cf6ba5e5278b1b6552c152d8faa",
+        "recovered_parameter_digest": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939"
+      },
+      {
+        "method": "aux010",
+        "serialized_bytes": 240851,
+        "serialized_sha256": "91b0325e5cdd5353c90b7cefeab484555d329cf6ba5e5278b1b6552c152d8faa",
+        "recovered_parameter_digest": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939"
+      },
+      {
+        "method": "aux100",
+        "serialized_bytes": 240851,
+        "serialized_sha256": "91b0325e5cdd5353c90b7cefeab484555d329cf6ba5e5278b1b6552c152d8faa",
+        "recovered_parameter_digest": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939"
+      },
+      {
+        "method": "shuffle003",
+        "serialized_bytes": 240851,
+        "serialized_sha256": "91b0325e5cdd5353c90b7cefeab484555d329cf6ba5e5278b1b6552c152d8faa",
+        "recovered_parameter_digest": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939"
+      },
+      {
+        "method": "shuffle010",
+        "serialized_bytes": 240851,
+        "serialized_sha256": "91b0325e5cdd5353c90b7cefeab484555d329cf6ba5e5278b1b6552c152d8faa",
+        "recovered_parameter_digest": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939"
+      },
+      {
+        "method": "shuffle100",
+        "serialized_bytes": 240851,
+        "serialized_sha256": "91b0325e5cdd5353c90b7cefeab484555d329cf6ba5e5278b1b6552c152d8faa",
+        "recovered_parameter_digest": "7a5f9e344f84419985b971a290c111d3bf268e366d2c11e3021d7d286f788939"
+      }
+    ]
+  },
+  "seeds": {
+    "model": 2026121498,
+    "data": 2026121497,
+    "permutation": 2026121496
+  },
+  "test_data_read_or_generated": false,
+  "training_results_read": false,
+  "limitations": [
+    "Finite preflight checks implementation, not learning improvement or convergence.",
+    "FP64 validates gradient decomposition; full training remains CPU FP32.",
+    "Auxiliary parameters share the global gradient clip with main parameters.",
+    "Batch-shuffled targets retain marginal counts, constant fields and permutation fixed points.",
+    "No new inference shortcut; auxiliary loss changes the trained objective and gradients exactly."
+  ],
+  "completed_utc": "2026-12-07T06:40:03.751441+00:00",
+  "check_count": 167
+}

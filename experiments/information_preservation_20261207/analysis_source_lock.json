@@ -1,0 +1,7 @@
+{
+  "created_utc": "2026-12-07T06:39:01.924903+00:00",
+  "analysis_sha256": "153a2a261090ac198ad0fd9ebecc78470d3212ee928b5f2217b0ea29d4cd8954",
+  "phase": "before all second-stage training",
+  "test_generated": false,
+  "family_comparisons": 9
+}

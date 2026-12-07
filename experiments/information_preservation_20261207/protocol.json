@@ -1,0 +1,225 @@
+{
+  "study": "information_preservation_20261207",
+  "created_utc": "2026-12-07T06:40:54.626164+00:00",
+  "repository": "Unjuno/residual-free-loop-transformer",
+  "source_hashes": {
+    "info.py": "43de1d9d1c99b7b65f46922cbdb70c9ab32551edac63dfcb8a31e964150c5838",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+  },
+  "preflight_sha256": "96005377c3795fa71bece5b7cade466ed753170b8af0fd1261c1e15c6bc1763b",
+  "preflight_source_sha256": "72b57334fc938d24af4b7c12ff214fe88721a196a81677bb173a60c0e1e2aecd",
+  "status": "preregistered before second-stage discovery training",
+  "motivation": "The first transport study rejected all4 candidates. A separate descriptive query-change probe found native checkpoint predictions insensitive to16query starts. This motivates a NEW training-objective hypothesis, with new seeds and untouched new Test.",
+  "previous_study": "../residual_transport_20261207",
+  "previous_selection_sha256": "b2a2183ff67cd5aa7adde2b1798aafa79775ec8a176012d29b53153203153dd7",
+  "analysis_lock": "Lock auxanalyze.py SHA before it reads second-stage discovery results",
+  "purpose": "Preserve question information using train-only intermediate input-label reconstruction. Candidate forward is unchanged; gradients exactly differentiate the explicit augmented objective. Deep supervision itself is prior art, not a claimed invention.",
+  "architecture": {
+    "width": 32,
+    "tokens": 17,
+    "attention_heads": 4,
+    "alternating_attention_mlp_sublayers": 8,
+    "inference_parameters": 51424,
+    "auxiliary_training_only_parameters": 4864,
+    "allocated_parameters_in_every_arm": 56288,
+    "batch": 16,
+    "auxiliaries": "8linear32to19biasfalse heads; read query states through affine-free LayerNorm eps1e-5",
+    "candidates_forward_identity_shortcuts": false
+  },
+  "tasks": {
+    "memory": "One-hop lookup on random16-cycle;16-way head.",
+    "addition": "Sum modulo4;1..4active values ID and5..7OOD;16-way head,labels0..3"
+  },
+  "methods": [
+    "native",
+    "residual",
+    "aux003",
+    "aux010",
+    "aux100",
+    "shuffle003",
+    "shuffle010",
+    "shuffle100"
+  ],
+  "candidates": [
+    "aux003",
+    "aux010",
+    "aux100"
+  ],
+  "lambda_values": {
+    "native": 0.0,
+    "residual": 0.0,
+    "aux003": 0.03,
+    "aux010": 0.1,
+    "aux100": 1.0,
+    "shuffle003": 0.03,
+    "shuffle010": 0.1,
+    "shuffle100": 1.0
+  },
+  "objective": {
+    "main": "Minibatch target crossentropy",
+    "auxiliary": "Mean over8sublayers of query-start16-class crossentropy plus hop3-bit BCEWithLogits averaged over batch andbits",
+    "total": "Main loss plus fixed lambda times auxiliary loss",
+    "labels": "Only start andbits already contained in the input; no extra target/test supervision",
+    "shuffle": "Independent uniform batch permutation shared between start andbits, preserving batch label marginals. Fixed points/duplicate labels may remain; constant labels remain informative about constants. It is not an ideal zero-information control.",
+    "gradient": "Exact autograd for total loss; main-task decrease is NOT guaranteed",
+    "inference": "Auxiliary heads not called; can remove their weights for deployment without changing logits"
+  },
+  "training": {
+    "updates": 1800,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "warmup_updates": 30,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.01,
+    "global_grad_clip": 1.0,
+    "clipping_scope": "All receiving-gradient parameters, including active auxiliary heads",
+    "shared_initial_parameters": true,
+    "main_init": "torch.manual_seed(seed) before original pilot.Model",
+    "aux_init": "fork_rng with seed200000+seed after main initialization",
+    "stream_seed_offset": 700000,
+    "aux_permutation_seed_offset": 800000,
+    "validation": "Logging and discovery selection only; never training adaptation or earlystop",
+    "early_stopping": false,
+    "failed_runs": "Preserve failures; noreplacement and noPASS with missing/failedruns"
+  },
+  "seeds": {
+    "discovery": [
+      2026121500,
+      2026121501,
+      2026121502
+    ],
+    "confirmation": [
+      2026121600,
+      2026121601,
+      2026121602,
+      2026121603,
+      2026121604,
+      2026121605,
+      2026121606,
+      2026121607,
+      2026121608,
+      2026121609
+    ]
+  },
+  "splits": {
+    "discovery": {
+      "val": 2026121512,
+      "ood_val": 2026121513
+    },
+    "confirmation": {
+      "val": 2026121612,
+      "ood_val": 2026121613,
+      "test": 2026121614,
+      "ood_test": 2026121615
+    }
+  },
+  "val_size": 512,
+  "test_size": 2048,
+  "discovery": {
+    "run_count": 48,
+    "methods": 8,
+    "tasks": 2,
+    "seeds": 3,
+    "selection_task": "memory",
+    "eligibility": "True auxiliary candidate mean MemoryID accuracy must exceed native by strictly more than10pp",
+    "selection": "Among eligible3 candidates, highest meanMemoryID; tiehigherMod4OOD, thenhigherMod4ID, thenlowerlambda/order",
+    "no_candidate": "Native fallback and noconfirmation, noinnovationclaim",
+    "validation_only": true,
+    "addition_guards": "No discovery hardfilter; fixed independent confirmation guards determine cross-task acceptance"
+  },
+  "confirmation": {
+    "run_count_if_eligible": 80,
+    "methods": "native,residual,selectedtrueaux,and matchinglambda shuffle",
+    "tasks": [
+      "memory",
+      "addition"
+    ],
+    "seeds": 10,
+    "weights_lock_before_test": true,
+    "test_evaluation_once": true,
+    "selection_frozen": true,
+    "statistical_unit": "Paired seed; common finite Test sets heldfixed",
+    "endpoints": [
+      "MemoryID Test accuracy",
+      "Mod4ID Test accuracy",
+      "Mod4OOD Test accuracy"
+    ],
+    "comparators": [
+      "native",
+      "residual",
+      "matched shuffle"
+    ],
+    "family_comparisons": 9,
+    "family_alpha": 0.05,
+    "interval": "Two-sided paired Student-t,df9,Bonferroni9;99.4444444% marginal CI",
+    "decision_native_or_shuffle": {
+      "PASS": "Memorymean gain>10pp and MemoryCI lower>0; Mod4IDCI lower>-2pp and Mod4OODCI lower>-2pp",
+      "FAIL": "MemoryCI upper<=0 OR either Mod4guardCI upper<-2pp",
+      "UNCERTAIN": "Otherwise"
+    },
+    "decision_residual": {
+      "PASS": "MemoryIDCI lower>-2pp and Mod4IDCI lower>-2pp; Mod4OODmean gain>2pp and its CI lower>0",
+      "FAIL": "Mod4OODCI upper<=0 OR either IDguardCI upper<-2pp",
+      "UNCERTAIN": "Otherwise"
+    },
+    "claim_hierarchy": "No-residual rescue and input-specific auxiliary contribution each need their own PASS; improved replacement of ordinary residual needs separate residualPASS. Sameupdates do not establish efficiency."
+  },
+  "resources": {
+    "discovery_training_updates": 86400,
+    "confirmation_training_updates_if_eligible": 144000,
+    "preflight_optimizer_updates": 2,
+    "shared_prefixes": false,
+    "paid_gpu": false,
+    "timing": "Log real training seconds. Extra auxiliary head/backward work is not FLOP/walltime matched; matched-shuffle arm has equal auxiliary architecture/objective structure."
+  },
+  "uncertainty": {
+    "sources": [
+      "seedvariation",
+      "finitefixedTestsample",
+      "3seedcandidate selection",
+      "synthetic-task restriction",
+      "FP32/CPU backend",
+      "auxiliaryobjective andclipping interactions"
+    ],
+    "u_c": "Paired-seed SD divided bysqrt10,conditional on fixedTest; no global systematic-error combination asserted",
+    "k": "Student-t quantile1\u2212.05/(2\u00d79),df9",
+    "alternatives": [
+      "Retains query identity but cannot retrieve storedvalues",
+      "Any auxiliary gradient/noise yieldssame benefit",
+      "Main task hurt bytaskcompetition",
+      "Effectisolatedtofewseeds",
+      "Extra trainingcompute explainsgain"
+    ]
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "cpu_model": "model name\t: AMD EPYC 9V74 80-Core Processor",
+    "visible_cpus": 9,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "workers": 4,
+    "threads_per_worker": 1,
+    "clock": "not fixed or measured",
+    "dtype": "FP32",
+    "backend": "PyTorch CPU SDPA",
+    "cuda_available": false,
+    "deterministic_algorithms": true,
+    "foreach": false,
+    "fused": false
+  }
+}
