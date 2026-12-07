@@ -1,0 +1,236 @@
+{
+  "study": "residual_transport_20261207",
+  "created_utc": "2026-12-07T06:25:56.394490+00:00",
+  "repository": "Unjuno/residual-free-loop-transformer",
+  "parent_commit": "4acc546f757454ee2379a21a199a5f014b1742e4",
+  "status": "preregistered before discovery training",
+  "source_hashes": {
+    "transport.py": "3a0ca79862ce65488a7c4dc493536d091b6dc7aeea5bf9d2693c451d8f28e62b",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+  },
+  "preflight_sha256": "da25adbfde93a4b2efdffe2993f9976ed7f4b39dbd2699b7b442ca045ad8fdfb",
+  "preflight_source_sha256": "7a3b790357804a2a18df63d37850e343ad446feea1195befa4160fd2ddc2b540",
+  "analysis_lock": "analyze_transport.py must be SHA256-locked before it reads discovery results",
+  "purpose": "Evaluate local backward-only activation-adjoint transport, with unchanged no-residual forward, versus matched controls. No novelty or superiority assumed.",
+  "architecture": {
+    "width": 32,
+    "tokens": 17,
+    "attention_heads": 4,
+    "alternating_attention_mlp_sublayers": 8,
+    "parameters": 51424,
+    "batch": 16,
+    "pre_layernorm": true,
+    "extra_trainable_parameters": 0,
+    "candidates_forward_identity_shortcuts": false
+  },
+  "tasks": {
+    "memory": "One-hop lookup on a random permutation cycle over 16 symbols; 16-way classification.",
+    "addition": "Sum modulo4 of 1..4 active values ID, 5..7 OOD; same 16-way head with labels0..3."
+  },
+  "methods": [
+    "native",
+    "residual",
+    "lr2",
+    "raw_all",
+    "raw_gain_all",
+    "normadd_all",
+    "ortho_all",
+    "ortho_query",
+    "ortho_floor_query",
+    "floor_gain_query"
+  ],
+  "candidates": [
+    "normadd_all",
+    "ortho_all",
+    "ortho_query",
+    "ortho_floor_query"
+  ],
+  "method_definitions": {
+    "native": "No-residual exact derivative",
+    "residual": "Ordinary local residual at all8 sublayers, exact derivative, explicit forward control",
+    "lr2": "No-residual exact derivative, lr.002",
+    "raw_all": "Local native activation adjoint plus .5 times incoming adjoint at all tokens",
+    "raw_gain_all": "Preserve native direction, match the raw-add target norm; zero direction stayszero",
+    "normadd_all": "Add normalized incoming direction with magnitude .5 native norm, then restore native norm",
+    "ortho_all": "Add only incoming direction orthogonal to native, magnitude .5 native norm, then restore native norm",
+    "ortho_query": "Same orthogonal rule only at final query token",
+    "ortho_floor_query": "Query orthogonal rule with target=max(native norm,.1 incoming norm)",
+    "floor_gain_query": "Native query direction only, same norm floor; zero direction stayszero"
+  },
+  "numerics": {
+    "rho": 0.5,
+    "norm_floor": 0.1,
+    "absolute_norm_epsilon": 1e-12,
+    "relative_projection_epsilon": 1e-06,
+    "double_projection": true,
+    "normalization_axis": "feature32 only, separately for each sample and token",
+    "near_zero_unit_direction": "zero when norm<=1e-12",
+    "near_parallel_projection": "zero when twice projected unit direction norm<=1e-6",
+    "gradient_interpretation": "Surrogate adjoints; not gradients of unchanged forward objective; local angle is not global descent guarantee"
+  },
+  "training": {
+    "updates": 1800,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "lr2_control": 0.002,
+    "warmup_updates": 30,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.01,
+    "global_grad_clip": 1.0,
+    "shared_initial_and_training_batches": true,
+    "stream_seed_offset": 700000,
+    "use_of_validation": "logging and discovery selection only; no training adaptation or stopping",
+    "early_stopping": false,
+    "failed_runs": "Preserve all failed rows/checkpoints; no replacements or silent deletion; no PASS if incomplete"
+  },
+  "seeds": {
+    "discovery": [
+      2026121200,
+      2026121201,
+      2026121202
+    ],
+    "confirmation": [
+      2026121300,
+      2026121301,
+      2026121302,
+      2026121303,
+      2026121304,
+      2026121305,
+      2026121306,
+      2026121307,
+      2026121308,
+      2026121309
+    ]
+  },
+  "splits": {
+    "discovery": {
+      "val": 2026121212,
+      "ood_val": 2026121213
+    },
+    "confirmation": {
+      "val": 2026121312,
+      "ood_val": 2026121313,
+      "test": 2026121314,
+      "ood_test": 2026121315
+    }
+  },
+  "val_size": 512,
+  "test_size": 2048,
+  "discovery": {
+    "run_count": 60,
+    "methods": 10,
+    "tasks": 2,
+    "seeds": 3,
+    "selection_task": "addition",
+    "selection_endpoint": "mean OOD validation accuracy over3 seeds",
+    "eligibility": "Candidate mean ID validation accuracy must be >= native mean ID accuracy minus2 percentagepoints",
+    "eligible_candidates": [
+      "normadd_all",
+      "ortho_all",
+      "ortho_query",
+      "ortho_floor_query"
+    ],
+    "tie_break": [
+      "higher mean OOD accuracy",
+      "higher mean ID accuracy",
+      "earlier order in candidates"
+    ],
+    "no_eligible_candidate": "Select native fallback, declare noinnovation and skip redundant confirmation; no positive candidate claim",
+    "validation_only": true
+  },
+  "confirmation": {
+    "run_count_if_eligible": 60,
+    "methods": "native,residual,and single discovery-selected candidate",
+    "tasks": [
+      "memory",
+      "addition"
+    ],
+    "seeds": 10,
+    "weights_lock_before_test": true,
+    "test_evaluation_once": true,
+    "no_candidate_changes": true,
+    "statistical_unit": "paired seed; common held-out examples are conditional finite test sample",
+    "endpoints": [
+      "addition OOD Test accuracy",
+      "addition ID Test accuracy",
+      "memory ID Test accuracy"
+    ],
+    "comparators": [
+      "native",
+      "residual"
+    ],
+    "family_comparisons": 6,
+    "family_alpha": 0.05,
+    "interval": "Two-sided paired Student-t with9 degrees of freedom and Bonferroni correction across6 comparisons:99.1666667% marginal CI",
+    "point_estimates": "mean,median,min,max,andall10pairedseedoutcomes",
+    "failures_and_missing": "No PASS if any planned run missing,failed,unmatched,or protocol lock invalid",
+    "decision_per_comparator": {
+      "PASS": "Mod4 OOD mean gain >2pp and CI lower>0; Mod4 ID CI lower>-2pp; Memory ID CI lower>-2pp",
+      "FAIL": "Mod4 OOD CI upper<=0 OR either ID guard CI upper<-2pp",
+      "UNCERTAIN": "All other outcomes"
+    },
+    "claim_hierarchy": "A PASS versus native only means improvement of the no-residual model; residual improvement/replacement requires independent PASS versus residual. Small toy tasks cannot establish LLM-scale benefit."
+  },
+  "resource_accounting": {
+    "discovery_optimizer_calls": 108000,
+    "confirmation_if_eligible_optimizer_calls": 108000,
+    "preflight_optimizer_calls": 2,
+    "shared_training_prefixes": false,
+    "timing": "Actual training seconds logged; same optimizer-update budget is NOT matched walltime or FLOPs",
+    "paid_gpu": false
+  },
+  "uncertainty": {
+    "seed_count": "3discovery/10freshconfirmation; sequential integer seeds define a reproducible sample, not full universe",
+    "errors": [
+      "seed variation",
+      "finite common test sample",
+      "synthetic task restriction",
+      "FP32/CPU-specific numerics",
+      "optimizer-history and gradient clipping effects",
+      "discovery winner selection"
+    ],
+    "u_c": "Paired-seed sample standard deviation divided bysqrt10 conditional on fixed testset; not a combined uncertainty across hardware or task domains",
+    "k": "Student-t quantile1\u2212.05/(2\u00d76),df9",
+    "alternatives": [
+      "Magnitude or effective step-size effect alone",
+      "Forward information loss cannot be repaired by modified backward",
+      "Orthogonal local transport degrades actual parameter-update direction",
+      "Improvement specific to selected seeds ortask"
+    ]
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "cpu_model": "model name\t: AMD EPYC 9V74 80-Core Processor",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "visible_cpus": 9,
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cpu_quota": "not exposed",
+    "memory_limit": "not exposed",
+    "clock": "not fixed or measured",
+    "workers": 4,
+    "threads_per_worker": 1,
+    "cuda_available": false,
+    "dtype": "FP32",
+    "backend": "PyTorch CPU SDPA",
+    "deterministic_algorithms": true,
+    "foreach": false,
+    "fused": false,
+    "higher_order_derivatives": "not supported for surrogate rules"
+  }
+}

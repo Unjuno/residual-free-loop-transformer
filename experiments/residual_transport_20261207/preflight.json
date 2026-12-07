@@ -1,0 +1,208 @@
+{
+  "status": "PASS",
+  "invariance": [
+    {
+      "method": "native",
+      "params": 51424,
+      "logits_match_plain": true,
+      "exact_param_grad_match": true
+    },
+    {
+      "method": "residual",
+      "params": 51424,
+      "logits_match_plain": false,
+      "exact_param_grad_match": false
+    },
+    {
+      "method": "lr2",
+      "params": 51424,
+      "logits_match_plain": true,
+      "exact_param_grad_match": true
+    },
+    {
+      "method": "raw_all",
+      "params": 51424,
+      "logits_match_plain": true,
+      "exact_param_grad_match": false
+    },
+    {
+      "method": "raw_gain_all",
+      "params": 51424,
+      "logits_match_plain": true,
+      "exact_param_grad_match": false
+    },
+    {
+      "method": "normadd_all",
+      "params": 51424,
+      "logits_match_plain": true,
+      "exact_param_grad_match": false
+    },
+    {
+      "method": "ortho_all",
+      "params": 51424,
+      "logits_match_plain": true,
+      "exact_param_grad_match": false
+    },
+    {
+      "method": "ortho_query",
+      "params": 51424,
+      "logits_match_plain": true,
+      "exact_param_grad_match": false
+    },
+    {
+      "method": "ortho_floor_query",
+      "params": 51424,
+      "logits_match_plain": true,
+      "exact_param_grad_match": false
+    },
+    {
+      "method": "floor_gain_query",
+      "params": 51424,
+      "logits_match_plain": true,
+      "exact_param_grad_match": false
+    }
+  ],
+  "local_vjp": [
+    {
+      "method": "native",
+      "exact_expected_vjp": true,
+      "unchanged_weight_vjp": true
+    },
+    {
+      "method": "raw_all",
+      "exact_expected_vjp": true,
+      "unchanged_weight_vjp": true
+    }
+  ],
+  "numerical_bounds": [
+    {
+      "dtype": "torch.float32",
+      "method": "native",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float32",
+      "method": "residual",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float32",
+      "method": "lr2",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float32",
+      "method": "raw_all",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float32",
+      "method": "raw_gain_all",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float32",
+      "method": "normadd_all",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float32",
+      "method": "ortho_all",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float32",
+      "method": "ortho_query",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float32",
+      "method": "ortho_floor_query",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float32",
+      "method": "floor_gain_query",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float64",
+      "method": "native",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float64",
+      "method": "residual",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float64",
+      "method": "lr2",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float64",
+      "method": "raw_all",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float64",
+      "method": "raw_gain_all",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float64",
+      "method": "normadd_all",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float64",
+      "method": "ortho_all",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float64",
+      "method": "ortho_query",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float64",
+      "method": "ortho_floor_query",
+      "finite": true,
+      "bounds_checked": true
+    },
+    {
+      "dtype": "torch.float64",
+      "method": "floor_gain_query",
+      "finite": true,
+      "bounds_checked": true
+    }
+  ],
+  "native_optimizer_update_equal": true,
+  "optimizer_step_calls": 2,
+  "local_descent_counterexample": true,
+  "source_hashes": {
+    "transport.py": "3a0ca79862ce65488a7c4dc493536d091b6dc7aeea5bf9d2693c451d8f28e62b",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+  },
+  "test_data_generated": false,
+  "note": "Non-native rules are deliberate surrogate adjoints; exact gradcheck is inapplicable."
+}
