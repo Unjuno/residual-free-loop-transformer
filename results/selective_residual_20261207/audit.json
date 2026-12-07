@@ -1,0 +1,28 @@
+{
+  "completed": 66,
+  "updates": 118800,
+  "verified_checkpoint_hashes": 66,
+  "recomputed_streams": 6,
+  "recomputed_validation_metrics": 99,
+  "paired_initial_data_params": true,
+  "counterfactual_models": 33,
+  "test_evaluated": 0,
+  "nonfinite_failures": 0,
+  "archive": {
+    "file": "selective_residual_20261207_full.zip",
+    "bytes": 12951124,
+    "members": 147,
+    "sha256": "f94ea7ef99b03b2cf673dafd767aa34e9280e0f4fae895f63808c70b0180403c",
+    "github_uploaded": false
+  },
+  "sha256": {
+    "selective.py": "07203d4ae8f4c3dd44ec8efb3d41d5d6dbc1aa81a1391d715f424f6f9946fef6",
+    "orth_control.py": "2662b5555fc46b639deb6e5af939afac9e8e8d86bcd446a31dfba2afc4eab8fc",
+    "analyze.py": "73d5085e545a351ee034ee3949297ff9ee1816d244c7585ae9315c420cf44e77",
+    "protocol.json": "1a56e765c6a76a8485262d7cdf19a99e6ac6c158d268808e15521fe2d5f7cbef",
+    "orth_protocol.json": "1a0275094c0877bafa3090d354364c7ee3f8b34c4c84346f62f5230d2c115d41",
+    "summary.json": "0d1e283e8084433eb6b2eb484db0c1e8fe7016a08f042455dfcf3a3672fc0e81",
+    "counts.tsv": "3401e575196f3647f2195bcfcf7857850320bcfb603995fbff1b1150fb3e14a0",
+    "counterfactual.json": "4c1204b7b6031e828823fba243c3df9e710d8c7447ee5779f52a3c37a14b05c3"
+  }
+}
