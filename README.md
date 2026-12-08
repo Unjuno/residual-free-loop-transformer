@@ -67,3 +67,6 @@ Two finite, preregistered studies completed:60 local-adjoint-transport runs and4
 
 ### 2026-12-07 — global feedback allocation diagnostic
 12 states, 48 feedback contexts, 384 JVPs and 96 radius cases. Local VJP candidates plus forward-mode global directional scoring; small-step holdout improved 35/48 vs strength-only24/48, not superior to BP. No training or Test. [Report](results/global_feedback_20261207/REPORT.md) · [Code](experiments/residual_topology/global_feedback/).
+
+### 2026-12-08 — global feedback actual training and guarded allocation
+68 completed trainings,122400 updates across prior and current panels. New20-run guard panel: two-hop joint vs two-hop ordinary OOD+4.30pp, vs diagonal -0.10pp, n2; no independent Test or superiority. [Report](results/global_feedback_train_20261208/REPORT.md) · [Core code](experiments/residual_topology/global_feedback_training/) · [Counts](results/global_feedback_train_20261208/counts.tsv) · [Guarded counts](results/global_feedback_train_20261208/guarded_counts.tsv).
