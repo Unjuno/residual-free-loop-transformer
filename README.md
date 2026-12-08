@@ -70,3 +70,6 @@ Two finite, preregistered studies completed:60 local-adjoint-transport runs and4
 
 ### 2026-12-08 — global feedback actual training and guarded allocation
 68 completed trainings,122400 updates across prior and current panels. New20-run guard panel: two-hop joint vs two-hop ordinary OOD+4.30pp, vs diagonal -0.10pp, n2; no independent Test or superiority. [Report](results/global_feedback_train_20261208/REPORT.md) · [Core code](experiments/residual_topology/global_feedback_training/) · [Counts](results/global_feedback_train_20261208/counts.tsv) · [Guarded counts](results/global_feedback_train_20261208/guarded_counts.tsv).
+
+### 2026-12-08 — feedback reuse and adaptive layer filtering
+36 completed new trainings /64,800 updates. Online EMA reuse Memory82.49% vs two-hop76.69% and BP80.99%; Mod4 OOD55.86% vs two-hop58.40% and BP62.89%, n3. 80% fewer JVP directions per run relative to prior every20 teacher; no matched speed or superiority. [Report](results/feedback_reuse_20261208/REPORT.md) · [Code](experiments/residual_topology/feedback_reuse/) · [Counts](results/feedback_reuse_20261208/counts.tsv).

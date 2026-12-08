@@ -83,3 +83,6 @@
 ## 2026-12-08 — global feedback actual training
 - Observed: random local feedback with joint allocation fails ordinary AdamW; two-hop residual-aware local VJP AdamW solves Memory in2/2, Mod4 OOD69.04% vs82.32% ordinary in prior panel. Frozen path subspace improves gradient projection norm, not proof of training benefit.
 - New paired discovery20 runs: guarded two-hop joint Mod4 OOD51.56% vs47.27% two-hop and51.66% diagonal; both seeds improve over two-hop but no full Gram advantage. Memory all100%. 1022/1080 same-batch guard accepts, not independent evidence. Rejection restoration loss equal in6 forced checks but nonzero FP32 weight difference. No Test, no general speed/novelty claim. [Report](../results/global_feedback_train_20261208/REPORT.md).
+
+## 2026-12-08 — feedback reuse
+- Exploratory paired36 runs: historical phase mean and online EMA filters, Memory gain limited to difficult seed, no successful rescue; Mod4 OOD reuse -7.03pp vs BP. Cached gain trial acceptance41.20% vs fresh teacher94.91% on respective repeated training batches, not independent evidence. Offline vs reversed schedule inconclusive. Exact rejection restoration verified8 cases; 36 weight hashes,54 metrics. No Test or superiority. [Report](../results/feedback_reuse_20261208/REPORT.md).

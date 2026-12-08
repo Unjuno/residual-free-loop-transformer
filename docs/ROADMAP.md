@@ -49,3 +49,6 @@ Frozen diagnostic completed; next compare per-layer/per-edge basis generation, r
 
 ## Global feedback training followup
 68 actual trainings complete,122400 main updates. Prior path diagnostics complete, first interrupted attempt preserved. Next prioritize cheap diagonal/learned blockwise scaling and adaptive residual-path truncation/rank, exact proposal restoration, matched compute and fresh >=10 seed confirmation with locked Test after selection. Full Gram not prioritized absent superiority over diagonal; no jobs ongoing. [Report](../results/global_feedback_train_20261208/REPORT.md).
+
+## Feedback reuse followup
+36 new runs complete;64800 updates. Mean/EMA reuse not sufficient; next state-conditioned gain predictor from causal loss/block proposal/adjoint features, shuffled target and phase-only controls, same teacher budget and actual resource accounting. Expand candidate quality and adaptive truncation; independent locked Test after selection. No ongoing jobs. [Report](../results/feedback_reuse_20261208/REPORT.md).

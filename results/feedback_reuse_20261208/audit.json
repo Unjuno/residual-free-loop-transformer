@@ -1,0 +1,39 @@
+{
+  "completed": 36,
+  "main_updates": 64800,
+  "weights_verified": 36,
+  "streams_verified": 6,
+  "metrics_recomputed": 54,
+  "events": 1728,
+  "accepted": 649,
+  "rejected": 1079,
+  "local_vjps": 1404000,
+  "full_bp": 10800,
+  "jvp_directions": 2160,
+  "extra_forwards": 3456,
+  "forced_rejection_cases": 8,
+  "preflight_updates": 16,
+  "test_evaluated": 0,
+  "archive": {
+    "name": "feedback_reuse_20261208_full.zip",
+    "bytes": 8498764,
+    "files": 96,
+    "sha256": "dfdc59abc79358cdbd42e0ef489790b5b7cd451d455cce8124b59ea84f617062",
+    "github_uploaded": false
+  },
+  "source_sha256": {
+    "reuse.py": "0cd6778f5979216c751380e9fa2c3416359a0e0b1667e4d84bb5cde6f88264cf",
+    "audit.py": "ae68ae579e2c94a6b1b5890ba6f10f68baaac029e837fb1b6be0f2d140f5134f",
+    "counts.tsv": "f58b781ea1e1e442c8c84e6271a3fdc6d1d39c77c7443d97346ac11cd01a412a",
+    "fitted.json": "7c97f01ea691e0858d541a6dd9047789f338f312915a1d9d9ec2230b19f02077",
+    "protocol.json": "613ecbfb421c6c96baa9f849eef254a2470d468c31ece5ed5fdc846f7b1c5747",
+    "summary.json": "b75785382ba50f07d76be4004980c859e860131cea9324bd3d356d55386b9420"
+  },
+  "historical_teacher_inputs": {
+    "guarded/memory_2026121900_two_joint.json": "6cd49deac576f5d61842572159569bab1e2932f08d2c36bf2a11b088f0fcc499",
+    "guarded/memory_2026121901_two_joint.json": "9be29a229b4d5cbeb996966036eb86da9e386dc688dc4dc1b0812a5c7809c2d5",
+    "guarded/addition_2026121900_two_joint.json": "e8c2c261e9ff02de5756281c90e3e43108aa9bb28e9507515f68f8f43e7dec39",
+    "guarded/addition_2026121901_two_joint.json": "ae9596be73cab3f0a7d7034a05bc0d88423f3daa289a14025af50c9b60f8e019"
+  },
+  "historical_archive_sha256": "1606f17a8c2712a383cb2d173cc542b85a63707d8e981ee704be8f0e3a321d31"
+}
