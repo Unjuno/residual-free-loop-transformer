@@ -1,0 +1,62 @@
+{
+  "primary": {
+    "completed": 48,
+    "updates": 86400,
+    "weights_verified": 48,
+    "streams_verified": 6,
+    "metrics_recomputed": 80,
+    "events": 1440,
+    "accepted": 1363,
+    "cal_batches_verified": 1800,
+    "local_vjps": 1990080,
+    "bp": 10800,
+    "jvps": 18720,
+    "extra_forwards": 10080,
+    "test_evaluated": 0,
+    "preflight_cases": 8
+  },
+  "raw": {
+    "completed": 8,
+    "updates": 14400,
+    "weights_verified": 8,
+    "streams_matched_to_audited_two": 8,
+    "metrics_recomputed": 16,
+    "events": 480,
+    "accepted": 437,
+    "local_vjps": 374400,
+    "jvps": 7680,
+    "extra_forwards": 3360,
+    "test_evaluated": 0,
+    "preflight_cases": 2
+  },
+  "diagnostics": {
+    "states": 8,
+    "direction_audit_v1": "failed absolute gate, preserved",
+    "direction_audit_jvp_directions": 384,
+    "max_jvp_abs_error": 0.0001969236917513939,
+    "max_scale_relative_error": 0.00001586817440484376,
+    "max_gram_error": 5.751711806833981e-8,
+    "basis_screen_jvp_directions": 1184,
+    "virtual_candidates": 80,
+    "retained_updates": 0
+  },
+  "archive": {
+    "name": "path_direction_20261209_full.zip",
+    "bytes": 14104569,
+    "files": 144,
+    "sha256": "647a5f575c0c9434c687ad23a4f67a2877e2f350554dfbeba8aec8f4b0b94f68",
+    "github_uploaded": false
+  },
+  "sha256": {
+    "path_grid.py": "3d5b7a04c792aa5bc47a7cac6744ae15bf9d5bf40f97f51fcb92e977edaf8230",
+    "raw_grid.py": "417c57bbdad62845922bcc97e7b2e939134f123de2a16005c91aad3af75344d4",
+    "audit.py": "81ca7aa352497a3e453929ff4113f414fbafb6426234e3ecbe8ea4d758c742e8",
+    "audit_raw.py": "579e1042ad01a223711bd609b1be8be2c9a279be77f46fc0cf9143b84a7d5579",
+    "summary.json": "86f14874f0b638d4e8d3eccedf34bd5e37b4d4e7fae1cc9f5eb9c4639f7dc293",
+    "raw_summary.json": "a7384a13068ad1fac6af3f9a7098ec3a6f3730b01ba6169c942cdb981dbc10b8",
+    "direction_audit.json": "e7320082f319d7d5502035464976a15e1304da0d936a50086697f04db74c7168",
+    "basis_screen.json": "a50562fa29253192dd8fd6f047e6b39d1669799b398cb410c4cc9b4057ad96c8",
+    "protocol.json": "c439783c4ba045d1a568fd1d918d990a25e543e980d7cd6c42d7e0e9d7e44540",
+    "raw_followup/protocol.json": "54b2de291826b381d3ed38b41cb5ad50660aaa5b042250cbaa7b0721b551d803"
+  }
+}
