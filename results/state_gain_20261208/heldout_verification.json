@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "runs": 20,
+  "scores": 60,
+  "method": "recomputed with original state_gain.score_fit",
+  "source_sha256": "89f8eb9ab5faea4d01c9339d92c05c696d6a5fff8181afd2d98b770c2ededc24",
+  "result_sha256": "8bb5d6b230f25dfdac27db83f77fb86d56fb2cda2bfdc85c5d9d58becfa0efc5"
+}

@@ -1,0 +1,2949 @@
+{
+  "protocol_sha256": "8aa1e2b5b7a6b5df665eb9e77ca6cbac62d6fc66826a249c9fb1029e101f2a73",
+  "fitted_sha256": "65bc2fb3384e62a5e667c58ff656f1d461602082477255c88701cdb9a909172d",
+  "decision": "FAIL",
+  "decision_rule": "4 primary paired contrasts: Mod4 state-phase, state-shuffled, state-bp, Memory state-bp; Bonferroni family95% two-sided t intervals (perCI98.75%,df9). PASS iff each OOD mean>2pp and lower>0, Memory lower>-2pp. FAIL if any OOD mean<=0 or Memory mean<=-2pp; otherwise UNCERTAIN. No time efficiency PASS unless actual measured end-to-end cost also improves; exploratory validation only, no independent Test",
+  "primary_confidence": {
+    "family": 0.95,
+    "contrasts": 4,
+    "per_interval": 0.9875,
+    "df": 9,
+    "critical": 3.1109348231794756,
+    "method": "paired Student t with Bonferroni correction"
+  },
+  "primary_contrasts": [
+    {
+      "task": "addition",
+      "first": "state",
+      "second": "phase",
+      "metric": "ood",
+      "unit": "percentage points",
+      "primary": true,
+      "n": 10,
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "deltas": [
+        13.28125,
+        6.0546875,
+        -1.953125,
+        14.0625,
+        4.8828125,
+        6.25,
+        10.15625,
+        0.1953125,
+        8.59375,
+        -10.546875
+      ],
+      "mean": 5.09765625,
+      "median": 6.15234375,
+      "sd": 7.4976995260218775,
+      "standard_error": 2.370980771379403,
+      "coverage_factor": 3.1109348231794756,
+      "confidence_level": 0.9875,
+      "ci_lower": -2.2783103967731195,
+      "ci_upper": 12.473622896773119,
+      "wins": 8,
+      "ties": 0,
+      "losses": 2
+    },
+    {
+      "task": "addition",
+      "first": "state",
+      "second": "shuffled",
+      "metric": "ood",
+      "unit": "percentage points",
+      "primary": true,
+      "n": 10,
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "deltas": [
+        10.9375,
+        -1.3671875,
+        2.734375,
+        10.15625,
+        -4.4921875,
+        6.8359375,
+        1.5625,
+        -5.46875,
+        1.3671875,
+        -2.734375
+      ],
+      "mean": 1.953125,
+      "median": 1.46484375,
+      "sd": 5.798292728701125,
+      "standard_error": 1.833581156308832,
+      "coverage_factor": 3.1109348231794756,
+      "confidence_level": 0.9875,
+      "ci_lower": -3.751026470286835,
+      "ci_upper": 7.657276470286835,
+      "wins": 6,
+      "ties": 0,
+      "losses": 4
+    },
+    {
+      "task": "addition",
+      "first": "state",
+      "second": "bp",
+      "metric": "ood",
+      "unit": "percentage points",
+      "primary": true,
+      "n": 10,
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "deltas": [
+        -9.375,
+        -17.3828125,
+        3.3203125,
+        -6.0546875,
+        0.9765625,
+        -2.1484375,
+        -9.9609375,
+        -17.578125,
+        1.171875,
+        -14.453125
+      ],
+      "mean": -7.1484375,
+      "median": -7.71484375,
+      "sd": 7.822909731466078,
+      "standard_error": 2.473821268132899,
+      "coverage_factor": 3.1109348231794756,
+      "confidence_level": 0.9875,
+      "ci_lower": -14.844334229356647,
+      "ci_upper": 0.5474592293566465,
+      "wins": 3,
+      "ties": 0,
+      "losses": 7
+    },
+    {
+      "task": "memory",
+      "first": "state",
+      "second": "bp",
+      "metric": "val",
+      "unit": "percentage points",
+      "primary": true,
+      "n": 10,
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "median": 0.0,
+      "sd": 0.0,
+      "standard_error": 0.0,
+      "coverage_factor": 3.1109348231794756,
+      "confidence_level": 0.9875,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "wins": 0,
+      "ties": 10,
+      "losses": 0
+    }
+  ],
+  "exploratory_unadjusted_contrasts": [
+    {
+      "task": "memory",
+      "first": "state",
+      "second": "two",
+      "metric": "val",
+      "unit": "percentage points",
+      "primary": false,
+      "n": 10,
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "median": 0.0,
+      "sd": 0.0,
+      "standard_error": 0.0,
+      "coverage_factor": 2.262157162798205,
+      "confidence_level": 0.95,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "wins": 0,
+      "ties": 10,
+      "losses": 0
+    },
+    {
+      "task": "memory",
+      "first": "state",
+      "second": "teacher",
+      "metric": "val",
+      "unit": "percentage points",
+      "primary": false,
+      "n": 10,
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "deltas": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "median": 0.0,
+      "sd": 0.0,
+      "standard_error": 0.0,
+      "coverage_factor": 2.262157162798205,
+      "confidence_level": 0.95,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "wins": 0,
+      "ties": 10,
+      "losses": 0
+    },
+    {
+      "task": "addition",
+      "first": "state",
+      "second": "two",
+      "metric": "ood",
+      "unit": "percentage points",
+      "primary": false,
+      "n": 10,
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "deltas": [
+        17.1875,
+        1.953125,
+        3.125,
+        17.578125,
+        4.1015625,
+        4.1015625,
+        17.1875,
+        -3.90625,
+        2.734375,
+        1.953125
+      ],
+      "mean": 6.6015625,
+      "median": 3.61328125,
+      "sd": 7.7300335037275225,
+      "standard_error": 2.4444512261190647,
+      "coverage_factor": 2.262157162798205,
+      "confidence_level": 0.95,
+      "ci_lower": 1.0718296497239033,
+      "ci_upper": 12.131295350276098,
+      "wins": 9,
+      "ties": 0,
+      "losses": 1
+    },
+    {
+      "task": "addition",
+      "first": "state",
+      "second": "teacher",
+      "metric": "ood",
+      "unit": "percentage points",
+      "primary": false,
+      "n": 10,
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "deltas": [
+        1.3671875,
+        1.7578125,
+        -0.390625,
+        -8.7890625,
+        6.0546875,
+        4.6875,
+        16.6015625,
+        -3.125,
+        0.390625,
+        -1.171875
+      ],
+      "mean": 1.73828125,
+      "median": 0.87890625,
+      "sd": 6.647291639324835,
+      "standard_error": 2.1020581851660967,
+      "coverage_factor": 2.262157162798205,
+      "confidence_level": 0.95,
+      "ci_lower": -3.0169047301920813,
+      "ci_upper": 6.493467230192081,
+      "wins": 6,
+      "ties": 0,
+      "losses": 4
+    }
+  ],
+  "panels": [
+    {
+      "task": "memory",
+      "mode": "bp",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 100.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0,
+        "correct": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.003134828235488385,
+          "median": 0.0030020585982128978,
+          "minimum": 0.0018585253274068236,
+          "maximum": 0.005073741544038057
+        }
+      },
+      "ood": null,
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 16.281556357203954,
+        "median": 15.314056330982567,
+        "minimum": 12.203640268038725,
+        "maximum": 20.863116471955436
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 16.281556357203954,
+        "median": 15.314056330982567,
+        "minimum": 12.203640268038725,
+        "maximum": 20.863116471955436
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 17.075584866799545,
+        "median": 16.05370698600018,
+        "minimum": 12.826500168997882,
+        "maximum": 21.824436702998355
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "guards": {
+        "events": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "accept_fraction": null,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 1,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 2,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 3,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 4,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 5,
+            "events": 0,
+            "accepted": 0
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 0,
+        "full_bp": 18000,
+        "jvp_directions": 0,
+        "guard_forwards": 0,
+        "diagnostic_forwards": 0
+      }
+    },
+    {
+      "task": "memory",
+      "mode": "two",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 100.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0,
+        "correct": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.003257215756457299,
+          "median": 0.003147367504425347,
+          "minimum": 0.0019087049877271056,
+          "maximum": 0.005189431831240654
+        }
+      },
+      "ood": null,
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 30.18067785509629,
+        "median": 32.0233547874941,
+        "minimum": 20.276818019097846,
+        "maximum": 35.8237795379282
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 30.18067785509629,
+        "median": 32.0233547874941,
+        "minimum": 20.276818019097846,
+        "maximum": 35.8237795379282
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 31.000255163199835,
+        "median": 32.86690964199988,
+        "minimum": 20.889922921000107,
+        "maximum": 36.70813247600017
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "guards": {
+        "events": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "accept_fraction": null,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 1,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 2,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 3,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 4,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 5,
+            "events": 0,
+            "accepted": 0
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 468000,
+        "full_bp": 0,
+        "jvp_directions": 0,
+        "guard_forwards": 0,
+        "diagnostic_forwards": 0
+      }
+    },
+    {
+      "task": "memory",
+      "mode": "teacher",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 100.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0,
+        "correct": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.002896336081903428,
+          "median": 0.002708705607801676,
+          "minimum": 0.0017403200035914779,
+          "maximum": 0.0045406511053442955
+        }
+      },
+      "ood": null,
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 34.56236417269283,
+        "median": 34.88959994644392,
+        "minimum": 25.872770688034507,
+        "maximum": 43.29928755900619
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 34.05745780999605,
+        "median": 34.38078798943752,
+        "minimum": 25.517476816054113,
+        "maximum": 42.66276859901336
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 35.41186726839951,
+        "median": 35.77201412499926,
+        "minimum": 26.54295428700061,
+        "maximum": 44.33530859899838
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.5049063626967836,
+        "median": 0.5088119570064009,
+        "minimum": 0.3552938719803933,
+        "maximum": 0.6378073939886235
+      },
+      "guards": {
+        "events": 900,
+        "accepted": 900,
+        "rejected": 0,
+        "accept_fraction": 1.0,
+        "candidate_train_loss_change": {
+          "n": 900,
+          "mean": -0.00887401897731858,
+          "median": -0.005112417042255402,
+          "minimum": -0.10937333106994629,
+          "maximum": -1.7166603356599808e-06
+        },
+        "applied_train_loss_change": {
+          "n": 900,
+          "mean": -0.00887401897731858,
+          "median": -0.005112417042255402,
+          "minimum": -0.10937333106994629,
+          "maximum": -1.7166603356599808e-06
+        },
+        "monitor_events": 900,
+        "monitor_candidate_improves": 651,
+        "monitor_candidate_worsens": 249,
+        "monitor_candidate_change": {
+          "n": 900,
+          "mean": -0.0006242740262920658,
+          "median": -1.7735641449689865e-05,
+          "minimum": -0.047558724880218506,
+          "maximum": 0.04491615295410156
+        },
+        "monitor_applied_change": {
+          "n": 900,
+          "mean": -0.0006242740262920658,
+          "median": -1.7735641449689865e-05,
+          "minimum": -0.047558724880218506,
+          "maximum": 0.04491615295410156
+        },
+        "accepted_monitor_events": 900,
+        "accepted_monitor_improves": 651,
+        "accepted_monitor_worsens": 249,
+        "accepted_monitor_within_1e_7": 0,
+        "accepted_monitor_improve_fraction": 0.7233333333333334,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 150,
+            "accepted": 150
+          },
+          {
+            "phase": 1,
+            "events": 150,
+            "accepted": 150
+          },
+          {
+            "phase": 2,
+            "events": 150,
+            "accepted": 150
+          },
+          {
+            "phase": 3,
+            "events": 150,
+            "accepted": 150
+          },
+          {
+            "phase": 4,
+            "events": 150,
+            "accepted": 150
+          },
+          {
+            "phase": 5,
+            "events": 150,
+            "accepted": 150
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 468000,
+        "full_bp": 0,
+        "jvp_directions": 9000,
+        "guard_forwards": 1800,
+        "diagnostic_forwards": 1800
+      }
+    },
+    {
+      "task": "memory",
+      "mode": "phase",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 100.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0,
+        "correct": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.002888294169679284,
+          "median": 0.0026487148134037852,
+          "minimum": 0.0017467185389250517,
+          "maximum": 0.00485158059746027
+        }
+      },
+      "ood": null,
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 30.734284463139556,
+        "median": 30.50970693652016,
+        "minimum": 22.06963142794484,
+        "maximum": 36.28987509307626
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 30.241807843438437,
+        "median": 30.026951128033033,
+        "minimum": 21.747395807913563,
+        "maximum": 35.62560319007753
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 31.60084482659986,
+        "median": 31.321792984499552,
+        "minimum": 22.7188770870016,
+        "maximum": 37.304314597000484
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.4924766197011195,
+        "median": 0.48275580848712707,
+        "minimum": 0.3222356200312788,
+        "maximum": 0.6642719029987347
+      },
+      "guards": {
+        "events": 900,
+        "accepted": 834,
+        "rejected": 66,
+        "accept_fraction": 0.9266666666666666,
+        "candidate_train_loss_change": {
+          "n": 900,
+          "mean": -0.004396432802443289,
+          "median": -0.0025037527084350586,
+          "minimum": -0.03796494007110596,
+          "maximum": 0.025496602058410645
+        },
+        "applied_train_loss_change": {
+          "n": 900,
+          "mean": -0.004700216395625224,
+          "median": -0.0025037527084350586,
+          "minimum": -0.03796494007110596,
+          "maximum": 0.0
+        },
+        "monitor_events": 900,
+        "monitor_candidate_improves": 642,
+        "monitor_candidate_worsens": 258,
+        "monitor_candidate_change": {
+          "n": 900,
+          "mean": -0.0001542788489152574,
+          "median": -1.569138839840889e-05,
+          "minimum": -0.02381455898284912,
+          "maximum": 0.019801855087280273
+        },
+        "monitor_applied_change": {
+          "n": 900,
+          "mean": -0.0001896037134186675,
+          "median": -1.1585419997572899e-05,
+          "minimum": -0.01634693145751953,
+          "maximum": 0.019801855087280273
+        },
+        "accepted_monitor_events": 834,
+        "accepted_monitor_improves": 607,
+        "accepted_monitor_worsens": 227,
+        "accepted_monitor_within_1e_7": 0,
+        "accepted_monitor_improve_fraction": 0.7278177458033573,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 150,
+            "accepted": 123
+          },
+          {
+            "phase": 1,
+            "events": 150,
+            "accepted": 138
+          },
+          {
+            "phase": 2,
+            "events": 150,
+            "accepted": 136
+          },
+          {
+            "phase": 3,
+            "events": 150,
+            "accepted": 149
+          },
+          {
+            "phase": 4,
+            "events": 150,
+            "accepted": 139
+          },
+          {
+            "phase": 5,
+            "events": 150,
+            "accepted": 149
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 468000,
+        "full_bp": 0,
+        "jvp_directions": 0,
+        "guard_forwards": 1800,
+        "diagnostic_forwards": 1800
+      }
+    },
+    {
+      "task": "memory",
+      "mode": "state",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 100.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0,
+        "correct": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.002930888091214001,
+          "median": 0.0027442966820672154,
+          "minimum": 0.00172849977388978,
+          "maximum": 0.004639576654881239
+        }
+      },
+      "ood": null,
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 32.22505476566221,
+        "median": 35.528375761965435,
+        "minimum": 22.11206468103046,
+        "maximum": 39.218458672912675
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 31.701086252661845,
+        "median": 34.92434673645039,
+        "minimum": 21.76753252702474,
+        "maximum": 38.58376734791091
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 33.08568761800052,
+        "median": 36.425439967000784,
+        "minimum": 22.76984304600046,
+        "maximum": 40.20208107000144
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.5239685130003636,
+        "median": 0.5806216969958768,
+        "minimum": 0.34453215400571935,
+        "maximum": 0.6590716339778737
+      },
+      "guards": {
+        "events": 900,
+        "accepted": 873,
+        "rejected": 27,
+        "accept_fraction": 0.97,
+        "candidate_train_loss_change": {
+          "n": 900,
+          "mean": -0.007600086785387248,
+          "median": -0.0028897523880004883,
+          "minimum": -0.09693455696105957,
+          "maximum": 0.004947185516357422
+        },
+        "applied_train_loss_change": {
+          "n": 900,
+          "mean": -0.0076358180480181346,
+          "median": -0.0028897523880004883,
+          "minimum": -0.09693455696105957,
+          "maximum": 0.0
+        },
+        "monitor_events": 900,
+        "monitor_candidate_improves": 651,
+        "monitor_candidate_worsens": 249,
+        "monitor_candidate_change": {
+          "n": 900,
+          "mean": -0.0005268385860189382,
+          "median": -1.682131551206112e-05,
+          "minimum": -0.04376363754272461,
+          "maximum": 0.04237842559814453
+        },
+        "monitor_applied_change": {
+          "n": 900,
+          "mean": -0.0005438855144246999,
+          "median": -1.38808973133564e-05,
+          "minimum": -0.04376363754272461,
+          "maximum": 0.04237842559814453
+        },
+        "accepted_monitor_events": 873,
+        "accepted_monitor_improves": 637,
+        "accepted_monitor_worsens": 236,
+        "accepted_monitor_within_1e_7": 0,
+        "accepted_monitor_improve_fraction": 0.7296678121420389,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 150,
+            "accepted": 136
+          },
+          {
+            "phase": 1,
+            "events": 150,
+            "accepted": 141
+          },
+          {
+            "phase": 2,
+            "events": 150,
+            "accepted": 147
+          },
+          {
+            "phase": 3,
+            "events": 150,
+            "accepted": 149
+          },
+          {
+            "phase": 4,
+            "events": 150,
+            "accepted": 150
+          },
+          {
+            "phase": 5,
+            "events": 150,
+            "accepted": 150
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 468000,
+        "full_bp": 0,
+        "jvp_directions": 0,
+        "guard_forwards": 1800,
+        "diagnostic_forwards": 1800
+      }
+    },
+    {
+      "task": "memory",
+      "mode": "shuffled",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 100.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0,
+        "correct": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.0028947611805051564,
+          "median": 0.002653021947480738,
+          "minimum": 0.0017529039178043604,
+          "maximum": 0.004827229771763086
+        }
+      },
+      "ood": null,
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 31.942672051209957,
+        "median": 30.44074109306166,
+        "minimum": 22.58550838494557,
+        "maximum": 39.69801874590121
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 31.43718256591601,
+        "median": 29.9631183655747,
+        "minimum": 22.24001466194386,
+        "maximum": 39.06183623388279
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 32.80577765240014,
+        "median": 31.255591704000835,
+        "minimum": 23.227654506001272,
+        "maximum": 40.69543653499932
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.5054894852939469,
+        "median": 0.4776227274869598,
+        "minimum": 0.34549372300170944,
+        "maximum": 0.6405586789878726
+      },
+      "guards": {
+        "events": 900,
+        "accepted": 839,
+        "rejected": 61,
+        "accept_fraction": 0.9322222222222222,
+        "candidate_train_loss_change": {
+          "n": 900,
+          "mean": -0.004837778916892906,
+          "median": -0.002577543258666992,
+          "minimum": -0.0470578670501709,
+          "maximum": 0.011435389518737793
+        },
+        "applied_train_loss_change": {
+          "n": 900,
+          "mean": -0.0050354224174386925,
+          "median": -0.002577543258666992,
+          "minimum": -0.0470578670501709,
+          "maximum": 0.0
+        },
+        "monitor_events": 900,
+        "monitor_candidate_improves": 639,
+        "monitor_candidate_worsens": 261,
+        "monitor_candidate_change": {
+          "n": 900,
+          "mean": -0.0002617724344599992,
+          "median": -1.5691155567765236e-05,
+          "minimum": -0.023967504501342773,
+          "maximum": 0.02323460578918457
+        },
+        "monitor_applied_change": {
+          "n": 900,
+          "mean": -0.00028528658479141694,
+          "median": -1.1403579264879227e-05,
+          "minimum": -0.023967504501342773,
+          "maximum": 0.02323460578918457
+        },
+        "accepted_monitor_events": 839,
+        "accepted_monitor_improves": 608,
+        "accepted_monitor_worsens": 231,
+        "accepted_monitor_within_1e_7": 0,
+        "accepted_monitor_improve_fraction": 0.7246722288438617,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 150,
+            "accepted": 126
+          },
+          {
+            "phase": 1,
+            "events": 150,
+            "accepted": 137
+          },
+          {
+            "phase": 2,
+            "events": 150,
+            "accepted": 138
+          },
+          {
+            "phase": 3,
+            "events": 150,
+            "accepted": 149
+          },
+          {
+            "phase": 4,
+            "events": 150,
+            "accepted": 140
+          },
+          {
+            "phase": 5,
+            "events": 150,
+            "accepted": 149
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 468000,
+        "full_bp": 0,
+        "jvp_directions": 0,
+        "guard_forwards": 1800,
+        "diagnostic_forwards": 1800
+      }
+    },
+    {
+      "task": "addition",
+      "mode": "bp",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 99.609375,
+        "median": 99.8046875,
+        "minimum": 98.828125,
+        "maximum": 100.0,
+        "correct": [
+          511,
+          510,
+          512,
+          506,
+          507,
+          511,
+          512,
+          507,
+          512,
+          512
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.012797666888218373,
+          "median": 0.00623722467571497,
+          "minimum": 0.0007137543288990855,
+          "maximum": 0.047464460134506226
+        }
+      },
+      "ood": {
+        "n": 10,
+        "mean": 63.515625,
+        "median": 60.9375,
+        "minimum": 49.21875,
+        "maximum": 75.1953125,
+        "correct": [
+          372,
+          385,
+          312,
+          312,
+          252,
+          281,
+          363,
+          382,
+          288,
+          305
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 1.7320327401161193,
+          "median": 1.7320916056632996,
+          "minimum": 0.9977446794509888,
+          "maximum": 2.7098398208618164
+        }
+      },
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 17.24599725568114,
+        "median": 15.883070129008047,
+        "minimum": 12.158564822068001,
+        "maximum": 24.49499372901846
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 17.24599725568114,
+        "median": 15.883070129008047,
+        "minimum": 12.158564822068001,
+        "maximum": 24.49499372901846
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 18.561974506599654,
+        "median": 17.13234327849932,
+        "minimum": 13.127767767000478,
+        "maximum": 26.26255597099953
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "guards": {
+        "events": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "accept_fraction": null,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 1,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 2,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 3,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 4,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 5,
+            "events": 0,
+            "accepted": 0
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 0,
+        "full_bp": 18000,
+        "jvp_directions": 0,
+        "guard_forwards": 0,
+        "diagnostic_forwards": 0
+      }
+    },
+    {
+      "task": "addition",
+      "mode": "two",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 98.28125,
+        "median": 98.4375,
+        "minimum": 96.484375,
+        "maximum": 99.4140625,
+        "correct": [
+          507,
+          509,
+          496,
+          507,
+          502,
+          504,
+          494,
+          504,
+          506,
+          503
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.058658804092556235,
+          "median": 0.05123969539999962,
+          "minimum": 0.013705025427043438,
+          "maximum": 0.14105761051177979
+        }
+      },
+      "ood": {
+        "n": 10,
+        "mean": 49.765625,
+        "median": 47.36328125,
+        "minimum": 37.3046875,
+        "maximum": 61.1328125,
+        "correct": [
+          236,
+          286,
+          313,
+          191,
+          236,
+          249,
+          224,
+          312,
+          280,
+          221
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 1.9776588082313538,
+          "median": 2.042439579963684,
+          "minimum": 1.297318458557129,
+          "maximum": 2.7791545391082764
+        }
+      },
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 27.25357373808729,
+        "median": 25.904486845527572,
+        "minimum": 21.522787821009842,
+        "maximum": 36.15862013098376
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 27.25357373808729,
+        "median": 25.904486845527572,
+        "minimum": 21.522787821009842,
+        "maximum": 36.15862013098376
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 28.474961049300326,
+        "median": 27.13224201850062,
+        "minimum": 22.517842599001597,
+        "maximum": 37.56757829500202
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "guards": {
+        "events": 0,
+        "accepted": 0,
+        "rejected": 0,
+        "accept_fraction": null,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 1,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 2,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 3,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 4,
+            "events": 0,
+            "accepted": 0
+          },
+          {
+            "phase": 5,
+            "events": 0,
+            "accepted": 0
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 468000,
+        "full_bp": 0,
+        "jvp_directions": 0,
+        "guard_forwards": 0,
+        "diagnostic_forwards": 0
+      }
+    },
+    {
+      "task": "addition",
+      "mode": "teacher",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 97.96875,
+        "median": 98.33984375,
+        "minimum": 95.1171875,
+        "maximum": 99.4140625,
+        "correct": [
+          506,
+          500,
+          509,
+          509,
+          506,
+          487,
+          496,
+          501,
+          508,
+          494
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.07376007772982121,
+          "median": 0.05683593638241291,
+          "minimum": 0.017223820090293884,
+          "maximum": 0.25966596603393555
+        }
+      },
+      "ood": {
+        "n": 10,
+        "mean": 54.62890625,
+        "median": 56.54296875,
+        "minimum": 44.140625,
+        "maximum": 64.6484375,
+        "correct": [
+          317,
+          287,
+          331,
+          326,
+          226,
+          246,
+          227,
+          308,
+          292,
+          237
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 1.9009639620780945,
+          "median": 1.7897775173187256,
+          "minimum": 1.3921390771865845,
+          "maximum": 2.819439172744751
+        }
+      },
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 37.89814379373274,
+        "median": 40.34455075502774,
+        "minimum": 30.61627737206436,
+        "maximum": 42.53079389392224
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 37.32501361503309,
+        "median": 39.75722274702821,
+        "minimum": 30.179413806086814,
+        "maximum": 41.87114926791037
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 39.353163126100114,
+        "median": 41.917368573500426,
+        "minimum": 31.85358150400134,
+        "maximum": 44.125406171002396
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.5731301786996482,
+        "median": 0.5931454300007317,
+        "minimum": 0.4368635659775464,
+        "maximum": 0.6596446260118682
+      },
+      "guards": {
+        "events": 900,
+        "accepted": 790,
+        "rejected": 110,
+        "accept_fraction": 0.8777777777777778,
+        "candidate_train_loss_change": {
+          "n": 900,
+          "mean": -0.013674351430446324,
+          "median": -0.0047331638634204865,
+          "minimum": -1.4653607904911041,
+          "maximum": 0.36209290474653244
+        },
+        "applied_train_loss_change": {
+          "n": 900,
+          "mean": -0.015627121383505357,
+          "median": -0.0047331638634204865,
+          "minimum": -1.4653607904911041,
+          "maximum": 0.0
+        },
+        "monitor_events": 900,
+        "monitor_candidate_improves": 524,
+        "monitor_candidate_worsens": 376,
+        "monitor_candidate_change": {
+          "n": 900,
+          "mean": -0.012030038005258474,
+          "median": -0.0003202118678018451,
+          "minimum": -1.1429537236690521,
+          "maximum": 0.33304438367486
+        },
+        "monitor_applied_change": {
+          "n": 900,
+          "mean": -0.01295813840218923,
+          "median": -6.642530206590891e-05,
+          "minimum": -1.1429537236690521,
+          "maximum": 0.17330887913703918
+        },
+        "accepted_monitor_events": 790,
+        "accepted_monitor_improves": 479,
+        "accepted_monitor_worsens": 311,
+        "accepted_monitor_within_1e_7": 0,
+        "accepted_monitor_improve_fraction": 0.6063291139240506,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 150,
+            "accepted": 150
+          },
+          {
+            "phase": 1,
+            "events": 150,
+            "accepted": 148
+          },
+          {
+            "phase": 2,
+            "events": 150,
+            "accepted": 137
+          },
+          {
+            "phase": 3,
+            "events": 150,
+            "accepted": 122
+          },
+          {
+            "phase": 4,
+            "events": 150,
+            "accepted": 114
+          },
+          {
+            "phase": 5,
+            "events": 150,
+            "accepted": 119
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 468000,
+        "full_bp": 0,
+        "jvp_directions": 9000,
+        "guard_forwards": 1800,
+        "diagnostic_forwards": 1800
+      }
+    },
+    {
+      "task": "addition",
+      "mode": "phase",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 97.87109375,
+        "median": 99.0234375,
+        "minimum": 91.2109375,
+        "maximum": 99.8046875,
+        "correct": [
+          499,
+          509,
+          511,
+          506,
+          490,
+          508,
+          509,
+          502,
+          467,
+          510
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.06413015704602003,
+          "median": 0.03540852479636669,
+          "minimum": 0.01673734188079834,
+          "maximum": 0.22119279205799103
+        }
+      },
+      "ood": {
+        "n": 10,
+        "mean": 51.26953125,
+        "median": 50.390625,
+        "minimum": 40.8203125,
+        "maximum": 66.2109375,
+        "correct": [
+          256,
+          265,
+          339,
+          209,
+          232,
+          238,
+          260,
+          291,
+          250,
+          285
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 1.9052892446517944,
+          "median": 1.8898548483848572,
+          "minimum": 1.2785807847976685,
+          "maximum": 2.9217538833618164
+        }
+      },
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 32.10332830600637,
+        "median": 30.211493204502403,
+        "minimum": 25.10807854398081,
+        "maximum": 46.52602212007332
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 31.571871322214427,
+        "median": 29.70702736351268,
+        "minimum": 24.714917337008956,
+        "maximum": 45.61091274706996
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 33.47407184870026,
+        "median": 31.498371784000483,
+        "minimum": 26.239737271997,
+        "maximum": 48.31571993000034
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.5314569837919407,
+        "median": 0.4972777884941024,
+        "minimum": 0.39316120697185397,
+        "maximum": 0.9151093730033608
+      },
+      "guards": {
+        "events": 900,
+        "accepted": 153,
+        "rejected": 747,
+        "accept_fraction": 0.17,
+        "candidate_train_loss_change": {
+          "n": 900,
+          "mean": 0.006960065139250623,
+          "median": 0.0033305827528238297,
+          "minimum": -0.1550373136997223,
+          "maximum": 0.25251923128962517
+        },
+        "applied_train_loss_change": {
+          "n": 900,
+          "mean": -0.0006936751865497273,
+          "median": 0.0,
+          "minimum": -0.1550373136997223,
+          "maximum": 0.0
+        },
+        "monitor_events": 900,
+        "monitor_candidate_improves": 413,
+        "monitor_candidate_worsens": 487,
+        "monitor_candidate_change": {
+          "n": 900,
+          "mean": -0.0006270832779894894,
+          "median": 9.540049359202385e-05,
+          "minimum": -0.21693840622901917,
+          "maximum": 0.056613266468048096
+        },
+        "monitor_applied_change": {
+          "n": 900,
+          "mean": -0.0008644985064812418,
+          "median": 0.0,
+          "minimum": -0.21693840622901917,
+          "maximum": 0.034223511815071106
+        },
+        "accepted_monitor_events": 153,
+        "accepted_monitor_improves": 100,
+        "accepted_monitor_worsens": 53,
+        "accepted_monitor_within_1e_7": 0,
+        "accepted_monitor_improve_fraction": 0.6535947712418301,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 150,
+            "accepted": 18
+          },
+          {
+            "phase": 1,
+            "events": 150,
+            "accepted": 9
+          },
+          {
+            "phase": 2,
+            "events": 150,
+            "accepted": 19
+          },
+          {
+            "phase": 3,
+            "events": 150,
+            "accepted": 17
+          },
+          {
+            "phase": 4,
+            "events": 150,
+            "accepted": 41
+          },
+          {
+            "phase": 5,
+            "events": 150,
+            "accepted": 49
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 468000,
+        "full_bp": 0,
+        "jvp_directions": 0,
+        "guard_forwards": 1800,
+        "diagnostic_forwards": 1800
+      }
+    },
+    {
+      "task": "addition",
+      "mode": "state",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 98.30078125,
+        "median": 98.828125,
+        "minimum": 94.921875,
+        "maximum": 99.8046875,
+        "correct": [
+          509,
+          511,
+          486,
+          508,
+          504,
+          509,
+          510,
+          491,
+          504,
+          501
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.04666146831586957,
+          "median": 0.0278830761089921,
+          "minimum": 0.012791356071829796,
+          "maximum": 0.14974135160446167
+        }
+      },
+      "ood": {
+        "n": 10,
+        "mean": 56.3671875,
+        "median": 57.2265625,
+        "minimum": 45.1171875,
+        "maximum": 64.2578125,
+        "correct": [
+          324,
+          296,
+          329,
+          281,
+          257,
+          270,
+          312,
+          292,
+          294,
+          231
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 1.5675039887428284,
+          "median": 1.5488238334655762,
+          "minimum": 1.0850269794464111,
+          "maximum": 1.97407865524292
+        }
+      },
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 26.686658177900608,
+        "median": 24.512874407977506,
+        "minimum": 23.0693299159866,
+        "maximum": 37.26012946794799
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 26.266036263103523,
+        "median": 24.124417110975628,
+        "minimum": 22.70383965097062,
+        "maximum": 36.63532562395994
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 27.875288456400085,
+        "median": 25.647063637999963,
+        "minimum": 24.125030177001463,
+        "maximum": 38.723636568000074
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.42062191479708416,
+        "median": 0.3980064790102915,
+        "minimum": 0.3552102069952525,
+        "maximum": 0.6248038439880474
+      },
+      "guards": {
+        "events": 900,
+        "accepted": 522,
+        "rejected": 378,
+        "accept_fraction": 0.58,
+        "candidate_train_loss_change": {
+          "n": 900,
+          "mean": -0.0029616148597819522,
+          "median": -0.00021146994549781084,
+          "minimum": -0.3483808636665344,
+          "maximum": 0.10245519876480103
+        },
+        "applied_train_loss_change": {
+          "n": 900,
+          "mean": -0.005572175895795226,
+          "median": -0.00021146994549781084,
+          "minimum": -0.3483808636665344,
+          "maximum": 0.0
+        },
+        "monitor_events": 900,
+        "monitor_candidate_improves": 500,
+        "monitor_candidate_worsens": 400,
+        "monitor_candidate_change": {
+          "n": 900,
+          "mean": -0.0037805417564878655,
+          "median": -0.00012071710079908371,
+          "minimum": -0.3175621032714844,
+          "maximum": 0.10649299621582031
+        },
+        "monitor_applied_change": {
+          "n": 900,
+          "mean": -0.003699545091755378,
+          "median": 0.0,
+          "minimum": -0.28196901082992554,
+          "maximum": 0.09634393453598022
+        },
+        "accepted_monitor_events": 522,
+        "accepted_monitor_improves": 333,
+        "accepted_monitor_worsens": 189,
+        "accepted_monitor_within_1e_7": 0,
+        "accepted_monitor_improve_fraction": 0.6379310344827587,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 150,
+            "accepted": 99
+          },
+          {
+            "phase": 1,
+            "events": 150,
+            "accepted": 91
+          },
+          {
+            "phase": 2,
+            "events": 150,
+            "accepted": 75
+          },
+          {
+            "phase": 3,
+            "events": 150,
+            "accepted": 77
+          },
+          {
+            "phase": 4,
+            "events": 150,
+            "accepted": 87
+          },
+          {
+            "phase": 5,
+            "events": 150,
+            "accepted": 93
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 468000,
+        "full_bp": 0,
+        "jvp_directions": 0,
+        "guard_forwards": 1800,
+        "diagnostic_forwards": 1800
+      }
+    },
+    {
+      "task": "addition",
+      "mode": "shuffled",
+      "seeds": [
+        2026122200,
+        2026122201,
+        2026122202,
+        2026122203,
+        2026122204,
+        2026122205,
+        2026122206,
+        2026122207,
+        2026122208,
+        2026122209
+      ],
+      "id": {
+        "n": 10,
+        "mean": 98.6328125,
+        "median": 99.0234375,
+        "minimum": 95.8984375,
+        "maximum": 100.0,
+        "correct": [
+          506,
+          512,
+          507,
+          511,
+          509,
+          507,
+          510,
+          497,
+          500,
+          491
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 0.04401327632367611,
+          "median": 0.03470661770552397,
+          "minimum": 0.0037264348939061165,
+          "maximum": 0.11965393275022507
+        }
+      },
+      "ood": {
+        "n": 10,
+        "mean": 54.4140625,
+        "median": 55.37109375,
+        "minimum": 44.7265625,
+        "maximum": 62.5,
+        "correct": [
+          268,
+          303,
+          315,
+          229,
+          280,
+          235,
+          304,
+          320,
+          287,
+          245
+        ],
+        "total": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "cross_entropy": {
+          "n": 10,
+          "mean": 1.6783483386039735,
+          "median": 1.5977839827537537,
+          "minimum": 1.1884880065917969,
+          "maximum": 2.4735965728759766
+        }
+      },
+      "seconds_including_monitor": {
+        "n": 10,
+        "mean": 31.876758412295022,
+        "median": 31.851927550527762,
+        "minimum": 23.587194497980818,
+        "maximum": 44.1224773139038
+      },
+      "seconds_excluding_monitor": {
+        "n": 10,
+        "mean": 31.370450211807473,
+        "median": 31.351023550058017,
+        "minimum": 23.2248548868738,
+        "maximum": 43.43448427890689
+      },
+      "wall_seconds": {
+        "n": 10,
+        "mean": 33.22934666500005,
+        "median": 33.20688304649957,
+        "minimum": 24.649361879000935,
+        "maximum": 45.93452090400024
+      },
+      "diagnostic_seconds": {
+        "n": 10,
+        "mean": 0.5063082004875469,
+        "median": 0.5009040004697454,
+        "minimum": 0.3568351559952134,
+        "maximum": 0.6879930349969072
+      },
+      "guards": {
+        "events": 900,
+        "accepted": 191,
+        "rejected": 709,
+        "accept_fraction": 0.21222222222222223,
+        "candidate_train_loss_change": {
+          "n": 900,
+          "mean": 0.006368471564621561,
+          "median": 0.0028361082077026367,
+          "minimum": -0.0770195871591568,
+          "maximum": 0.19824832864105701
+        },
+        "applied_train_loss_change": {
+          "n": 900,
+          "mean": -0.000601191618738489,
+          "median": 0.0,
+          "minimum": -0.0770195871591568,
+          "maximum": 0.0
+        },
+        "monitor_events": 900,
+        "monitor_candidate_improves": 433,
+        "monitor_candidate_worsens": 467,
+        "monitor_candidate_change": {
+          "n": 900,
+          "mean": 0.0005562811529832996,
+          "median": 3.413856029510498e-05,
+          "minimum": -0.10233277827501297,
+          "maximum": 0.13851799443364143
+        },
+        "monitor_applied_change": {
+          "n": 900,
+          "mean": -0.000715511505647252,
+          "median": 0.0,
+          "minimum": -0.10112518072128296,
+          "maximum": 0.021523216739296913
+        },
+        "accepted_monitor_events": 191,
+        "accepted_monitor_improves": 130,
+        "accepted_monitor_worsens": 61,
+        "accepted_monitor_within_1e_7": 0,
+        "accepted_monitor_improve_fraction": 0.680628272251309,
+        "by_phase": [
+          {
+            "phase": 0,
+            "events": 150,
+            "accepted": 21
+          },
+          {
+            "phase": 1,
+            "events": 150,
+            "accepted": 11
+          },
+          {
+            "phase": 2,
+            "events": 150,
+            "accepted": 23
+          },
+          {
+            "phase": 3,
+            "events": 150,
+            "accepted": 26
+          },
+          {
+            "phase": 4,
+            "events": 150,
+            "accepted": 49
+          },
+          {
+            "phase": 5,
+            "events": 150,
+            "accepted": 61
+          }
+        ],
+        "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+      },
+      "operation_counts": {
+        "local_vjps": 468000,
+        "full_bp": 0,
+        "jvp_directions": 0,
+        "guard_forwards": 1800,
+        "diagnostic_forwards": 1800
+      }
+    }
+  ],
+  "costs": {
+    "collection": {
+      "runs": 8,
+      "main_optimizer_updates": 14400,
+      "local_vjps": 374400,
+      "full_bp": 0,
+      "jvp_directions": 7200,
+      "guard_forwards": 1440,
+      "diagnostic_forwards": 1440,
+      "sum_worker_step_seconds": 257.75649050324864,
+      "sum_worker_step_seconds_excluding_monitor": 254.09897302018726,
+      "sum_worker_wall_seconds": 262.19366997099496,
+      "diagnostic_seconds": 3.6575174830613832
+    },
+    "evaluation": {
+      "runs": 120,
+      "main_optimizer_updates": 216000,
+      "local_vjps": 4680000,
+      "full_bp": 36000,
+      "jvp_directions": 18000,
+      "guard_forwards": 14400,
+      "diagnostic_forwards": 14400,
+      "sum_worker_step_seconds": 3489.9106934870797,
+      "sum_worker_step_seconds_excluding_monitor": 3449.3271109023954,
+      "sum_worker_wall_seconds": 3619.488230474999,
+      "diagnostic_seconds": 40.583582584684336
+    },
+    "total": {
+      "runs": 128,
+      "main_optimizer_updates": 230400,
+      "local_vjps": 5054400,
+      "full_bp": 36000,
+      "jvp_directions": 25200,
+      "guard_forwards": 15840,
+      "diagnostic_forwards": 15840,
+      "sum_worker_step_seconds": 3747.6671839903283,
+      "sum_worker_step_seconds_excluding_monitor": 3703.4260839225826,
+      "sum_worker_wall_seconds": 3881.681900445994,
+      "diagnostic_seconds": 44.24110006774572
+    },
+    "preflight": {
+      "optimizer_updates": 16,
+      "local_vjps": 616,
+      "full_bp_gradient_calls": 2,
+      "jvp_directions": 40,
+      "guard_forwards": 16,
+      "rejection_verification_forwards": 8
+    },
+    "fit_seconds": 0.5164592130022356,
+    "audit_refit_seconds": 0.5360804470001312,
+    "timing_scope": "Worker step time includes guards and optional diagnostic monitors, excludes sampling, regular validation and checkpoint I/O. Worker wall time includes those. Concurrent sums are not elapsed experiment wall time. Subtracting monitor time is an accounting estimate, not a separately timed run. Collection/fitting costs remain additional."
+  },
+  "fit_cv": {
+    "memory": [
+      {
+        "alpha": 0.01,
+        "folds": [
+          {
+            "seed": 2026122100,
+            "state": 0.04044097589979276,
+            "phase": 0.1656484746915754,
+            "shuffled": 0.1323526478767363
+          },
+          {
+            "seed": 2026122101,
+            "state": 0.04046676393813482,
+            "phase": 0.13962962223596284,
+            "shuffled": 0.16126502868370565
+          },
+          {
+            "seed": 2026122102,
+            "state": 0.06433693534641328,
+            "phase": 0.1710939173617881,
+            "shuffled": 0.19558098989364556
+          },
+          {
+            "seed": 2026122103,
+            "state": 0.04611547006259916,
+            "phase": 0.13261540471914468,
+            "shuffled": 0.14030176658696147
+          }
+        ],
+        "state_mean": 0.04784003631173501
+      },
+      {
+        "alpha": 0.1,
+        "folds": [
+          {
+            "seed": 2026122100,
+            "state": 0.03714088914585485,
+            "phase": 0.1656484746915754,
+            "shuffled": 0.11828478180902488
+          },
+          {
+            "seed": 2026122101,
+            "state": 0.03875852247184546,
+            "phase": 0.13962962223596284,
+            "shuffled": 0.14877131253270087
+          },
+          {
+            "seed": 2026122102,
+            "state": 0.06401299302808386,
+            "phase": 0.1710939173617881,
+            "shuffled": 0.19235228273712884
+          },
+          {
+            "seed": 2026122103,
+            "state": 0.045272477575063585,
+            "phase": 0.13261540471914468,
+            "shuffled": 0.13536360091580354
+          }
+        ],
+        "state_mean": 0.04629622055521194
+      },
+      {
+        "alpha": 1.0,
+        "folds": [
+          {
+            "seed": 2026122100,
+            "state": 0.05204454023206907,
+            "phase": 0.1656484746915754,
+            "shuffled": 0.13251462129037225
+          },
+          {
+            "seed": 2026122101,
+            "state": 0.05486901483791904,
+            "phase": 0.13962962223596284,
+            "shuffled": 0.14024013717469483
+          },
+          {
+            "seed": 2026122102,
+            "state": 0.08175785012078939,
+            "phase": 0.1710939173617881,
+            "shuffled": 0.18713060582997118
+          },
+          {
+            "seed": 2026122103,
+            "state": 0.06031882702314681,
+            "phase": 0.13261540471914468,
+            "shuffled": 0.1318681106911476
+          }
+        ],
+        "state_mean": 0.06224755805348108
+      },
+      {
+        "alpha": 10.0,
+        "folds": [
+          {
+            "seed": 2026122100,
+            "state": 0.10976245840916439,
+            "phase": 0.1656484746915754,
+            "shuffled": 0.15594651294404602
+          },
+          {
+            "seed": 2026122101,
+            "state": 0.0941017697019073,
+            "phase": 0.13962962223596284,
+            "shuffled": 0.13988055734170865
+          },
+          {
+            "seed": 2026122102,
+            "state": 0.12361443344172456,
+            "phase": 0.1710939173617881,
+            "shuffled": 0.17721761737808633
+          },
+          {
+            "seed": 2026122103,
+            "state": 0.09386567588711357,
+            "phase": 0.13261540471914468,
+            "shuffled": 0.13224302638385085
+          }
+        ],
+        "state_mean": 0.10533608435997746
+      }
+    ],
+    "addition": [
+      {
+        "alpha": 0.01,
+        "folds": [
+          {
+            "seed": 2026122100,
+            "state": 0.3728829346017,
+            "phase": 0.5786196607610165,
+            "shuffled": 0.6601695507905142
+          },
+          {
+            "seed": 2026122101,
+            "state": 0.4427970008396471,
+            "phase": 0.5979899910185514,
+            "shuffled": 0.7043108463617062
+          },
+          {
+            "seed": 2026122102,
+            "state": 0.4265024527586029,
+            "phase": 0.5566721611646605,
+            "shuffled": 0.6958616789555074
+          },
+          {
+            "seed": 2026122103,
+            "state": 0.33422888447473714,
+            "phase": 0.4978627698214298,
+            "shuffled": 0.6379497248620192
+          }
+        ],
+        "state_mean": 0.3941028181686718
+      },
+      {
+        "alpha": 0.1,
+        "folds": [
+          {
+            "seed": 2026122100,
+            "state": 0.3558662272991079,
+            "phase": 0.5786196607610165,
+            "shuffled": 0.6278239853953195
+          },
+          {
+            "seed": 2026122101,
+            "state": 0.43816572303258566,
+            "phase": 0.5979899910185514,
+            "shuffled": 0.656539999157778
+          },
+          {
+            "seed": 2026122102,
+            "state": 0.3890538648268216,
+            "phase": 0.5566721611646605,
+            "shuffled": 0.6559647829289014
+          },
+          {
+            "seed": 2026122103,
+            "state": 0.31924437725307486,
+            "phase": 0.4978627698214298,
+            "shuffled": 0.5720162652531109
+          }
+        ],
+        "state_mean": 0.3755825481028975
+      },
+      {
+        "alpha": 1.0,
+        "folds": [
+          {
+            "seed": 2026122100,
+            "state": 0.3990277163411164,
+            "phase": 0.5786196607610165,
+            "shuffled": 0.5940468294875968
+          },
+          {
+            "seed": 2026122101,
+            "state": 0.47040961165180817,
+            "phase": 0.5979899910185514,
+            "shuffled": 0.6121570926456595
+          },
+          {
+            "seed": 2026122102,
+            "state": 0.3997749618413511,
+            "phase": 0.5566721611646605,
+            "shuffled": 0.592283566979103
+          },
+          {
+            "seed": 2026122103,
+            "state": 0.35225842664018214,
+            "phase": 0.4978627698214298,
+            "shuffled": 0.5058862882687463
+          }
+        ],
+        "state_mean": 0.4053676791186145
+      },
+      {
+        "alpha": 10.0,
+        "folds": [
+          {
+            "seed": 2026122100,
+            "state": 0.4973821118684708,
+            "phase": 0.5786196607610165,
+            "shuffled": 0.5797891823906104
+          },
+          {
+            "seed": 2026122101,
+            "state": 0.5355716018248816,
+            "phase": 0.5979899910185514,
+            "shuffled": 0.597356681771651
+          },
+          {
+            "seed": 2026122102,
+            "state": 0.4838882768372697,
+            "phase": 0.5566721611646605,
+            "shuffled": 0.56089170786326
+          },
+          {
+            "seed": 2026122103,
+            "state": 0.43025230732250425,
+            "phase": 0.4978627698214298,
+            "shuffled": 0.4926501330861329
+          }
+        ],
+        "state_mean": 0.48677357446328157
+      }
+    ]
+  },
+  "chosen_alphas": {
+    "memory": {
+      "state": 0.1,
+      "shuffled": 1.0
+    },
+    "addition": {
+      "state": 0.1,
+      "shuffled": 10.0
+    }
+  },
+  "collection_guards": {
+    "events": 720,
+    "accepted": 688,
+    "rejected": 32,
+    "accept_fraction": 0.9555555555555556,
+    "candidate_train_loss_change": {
+      "n": 720,
+      "mean": -0.01382130164598089,
+      "median": -0.005176611244678497,
+      "minimum": -1.0129493474960327,
+      "maximum": 0.021384600549936295
+    },
+    "applied_train_loss_change": {
+      "n": 720,
+      "mean": -0.013992540632575077,
+      "median": -0.005176611244678497,
+      "minimum": -1.0129493474960327,
+      "maximum": 0.0
+    },
+    "monitor_events": 720,
+    "monitor_candidate_improves": 466,
+    "monitor_candidate_worsens": 254,
+    "monitor_candidate_change": {
+      "n": 720,
+      "mean": -0.005861493576311558,
+      "median": -2.9504240956157446e-05,
+      "minimum": -0.5369396209716797,
+      "maximum": 0.46980626694858074
+    },
+    "monitor_applied_change": {
+      "n": 720,
+      "mean": -0.006486400532109352,
+      "median": -1.7940765246748924e-05,
+      "minimum": -0.5369396209716797,
+      "maximum": 0.46980626694858074
+    },
+    "accepted_monitor_events": 688,
+    "accepted_monitor_improves": 452,
+    "accepted_monitor_worsens": 236,
+    "accepted_monitor_within_1e_7": 0,
+    "accepted_monitor_improve_fraction": 0.6569767441860465,
+    "by_phase": [
+      {
+        "phase": 0,
+        "events": 120,
+        "accepted": 120
+      },
+      {
+        "phase": 1,
+        "events": 120,
+        "accepted": 118
+      },
+      {
+        "phase": 2,
+        "events": 120,
+        "accepted": 116
+      },
+      {
+        "phase": 3,
+        "events": 120,
+        "accepted": 111
+      },
+      {
+        "phase": 4,
+        "events": 120,
+        "accepted": 110
+      },
+      {
+        "phase": 5,
+        "events": 120,
+        "accepted": 113
+      }
+    ],
+    "interpretation": "Repeated diagnostic batches within training runs; events are not independent seed-level evidence. Monitor labels never select updates."
+  },
+  "limitations": [
+    "Fixed exploratory validation, not independent Test or a novelty claim.",
+    "Intervals quantify paired seed variability conditional on shared finite validation sets; example error is not an independent extra seed sample.",
+    "Same-batch guard ensures its recorded local comparison only; diagnostic monitors do not select weights.",
+    "No equal FLOP or controlled wall-time budget; no efficiency PASS inferred from accuracy.",
+    "Audit recomputes final metrics and stored-event invariants, not all intermediate training states."
+  ],
+  "_public_derivation": {
+    "source_file": "summary.json",
+    "source_sha256": "220bd61b7805dae8efb7d7303e90542998c969dd539ccf7443b18478ef64d140",
+    "rule": "Recursively remove only arrays whose dictionary key is values; all paired deltas, exact counts, intervals and costs are retained.",
+    "removed_array_count": 120,
+    "removed_paths": [
+      "/panels/0/id/values",
+      "/panels/0/id/cross_entropy/values",
+      "/panels/0/seconds_including_monitor/values",
+      "/panels/0/seconds_excluding_monitor/values",
+      "/panels/0/wall_seconds/values",
+      "/panels/0/diagnostic_seconds/values",
+      "/panels/1/id/values",
+      "/panels/1/id/cross_entropy/values",
+      "/panels/1/seconds_including_monitor/values",
+      "/panels/1/seconds_excluding_monitor/values",
+      "/panels/1/wall_seconds/values",
+      "/panels/1/diagnostic_seconds/values",
+      "/panels/2/id/values",
+      "/panels/2/id/cross_entropy/values",
+      "/panels/2/seconds_including_monitor/values",
+      "/panels/2/seconds_excluding_monitor/values",
+      "/panels/2/wall_seconds/values",
+      "/panels/2/diagnostic_seconds/values",
+      "/panels/2/guards/candidate_train_loss_change/values",
+      "/panels/2/guards/applied_train_loss_change/values",
+      "/panels/2/guards/monitor_candidate_change/values",
+      "/panels/2/guards/monitor_applied_change/values",
+      "/panels/3/id/values",
+      "/panels/3/id/cross_entropy/values",
+      "/panels/3/seconds_including_monitor/values",
+      "/panels/3/seconds_excluding_monitor/values",
+      "/panels/3/wall_seconds/values",
+      "/panels/3/diagnostic_seconds/values",
+      "/panels/3/guards/candidate_train_loss_change/values",
+      "/panels/3/guards/applied_train_loss_change/values",
+      "/panels/3/guards/monitor_candidate_change/values",
+      "/panels/3/guards/monitor_applied_change/values",
+      "/panels/4/id/values",
+      "/panels/4/id/cross_entropy/values",
+      "/panels/4/seconds_including_monitor/values",
+      "/panels/4/seconds_excluding_monitor/values",
+      "/panels/4/wall_seconds/values",
+      "/panels/4/diagnostic_seconds/values",
+      "/panels/4/guards/candidate_train_loss_change/values",
+      "/panels/4/guards/applied_train_loss_change/values",
+      "/panels/4/guards/monitor_candidate_change/values",
+      "/panels/4/guards/monitor_applied_change/values",
+      "/panels/5/id/values",
+      "/panels/5/id/cross_entropy/values",
+      "/panels/5/seconds_including_monitor/values",
+      "/panels/5/seconds_excluding_monitor/values",
+      "/panels/5/wall_seconds/values",
+      "/panels/5/diagnostic_seconds/values",
+      "/panels/5/guards/candidate_train_loss_change/values",
+      "/panels/5/guards/applied_train_loss_change/values",
+      "/panels/5/guards/monitor_candidate_change/values",
+      "/panels/5/guards/monitor_applied_change/values",
+      "/panels/6/id/values",
+      "/panels/6/id/cross_entropy/values",
+      "/panels/6/ood/values",
+      "/panels/6/ood/cross_entropy/values",
+      "/panels/6/seconds_including_monitor/values",
+      "/panels/6/seconds_excluding_monitor/values",
+      "/panels/6/wall_seconds/values",
+      "/panels/6/diagnostic_seconds/values",
+      "/panels/7/id/values",
+      "/panels/7/id/cross_entropy/values",
+      "/panels/7/ood/values",
+      "/panels/7/ood/cross_entropy/values",
+      "/panels/7/seconds_including_monitor/values",
+      "/panels/7/seconds_excluding_monitor/values",
+      "/panels/7/wall_seconds/values",
+      "/panels/7/diagnostic_seconds/values",
+      "/panels/8/id/values",
+      "/panels/8/id/cross_entropy/values",
+      "/panels/8/ood/values",
+      "/panels/8/ood/cross_entropy/values",
+      "/panels/8/seconds_including_monitor/values",
+      "/panels/8/seconds_excluding_monitor/values",
+      "/panels/8/wall_seconds/values",
+      "/panels/8/diagnostic_seconds/values",
+      "/panels/8/guards/candidate_train_loss_change/values",
+      "/panels/8/guards/applied_train_loss_change/values",
+      "/panels/8/guards/monitor_candidate_change/values",
+      "/panels/8/guards/monitor_applied_change/values",
+      "/panels/9/id/values",
+      "/panels/9/id/cross_entropy/values",
+      "/panels/9/ood/values",
+      "/panels/9/ood/cross_entropy/values",
+      "/panels/9/seconds_including_monitor/values",
+      "/panels/9/seconds_excluding_monitor/values",
+      "/panels/9/wall_seconds/values",
+      "/panels/9/diagnostic_seconds/values",
+      "/panels/9/guards/candidate_train_loss_change/values",
+      "/panels/9/guards/applied_train_loss_change/values",
+      "/panels/9/guards/monitor_candidate_change/values",
+      "/panels/9/guards/monitor_applied_change/values",
+      "/panels/10/id/values",
+      "/panels/10/id/cross_entropy/values",
+      "/panels/10/ood/values",
+      "/panels/10/ood/cross_entropy/values",
+      "/panels/10/seconds_including_monitor/values",
+      "/panels/10/seconds_excluding_monitor/values",
+      "/panels/10/wall_seconds/values",
+      "/panels/10/diagnostic_seconds/values",
+      "/panels/10/guards/candidate_train_loss_change/values",
+      "/panels/10/guards/applied_train_loss_change/values",
+      "/panels/10/guards/monitor_candidate_change/values",
+      "/panels/10/guards/monitor_applied_change/values",
+      "/panels/11/id/values",
+      "/panels/11/id/cross_entropy/values",
+      "/panels/11/ood/values",
+      "/panels/11/ood/cross_entropy/values",
+      "/panels/11/seconds_including_monitor/values",
+      "/panels/11/seconds_excluding_monitor/values",
+      "/panels/11/wall_seconds/values",
+      "/panels/11/diagnostic_seconds/values",
+      "/panels/11/guards/candidate_train_loss_change/values",
+      "/panels/11/guards/applied_train_loss_change/values",
+      "/panels/11/guards/monitor_candidate_change/values",
+      "/panels/11/guards/monitor_applied_change/values",
+      "/collection_guards/candidate_train_loss_change/values",
+      "/collection_guards/applied_train_loss_change/values",
+      "/collection_guards/monitor_candidate_change/values",
+      "/collection_guards/monitor_applied_change/values"
+    ],
+    "complete_original": "Full archive supplied to the user; not committed here."
+  }
+}

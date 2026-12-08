@@ -86,3 +86,10 @@
 
 ## 2026-12-08 — feedback reuse
 - Exploratory paired36 runs: historical phase mean and online EMA filters, Memory gain limited to difficult seed, no successful rescue; Mod4 OOD reuse -7.03pp vs BP. Cached gain trial acceptance41.20% vs fresh teacher94.91% on respective repeated training batches, not independent evidence. Offline vs reversed schedule inconclusive. Exact rejection restoration verified8 cases; 36 weight hashes,54 metrics. No Test or superiority. [Report](../results/feedback_reuse_20261208/REPORT.md).
+
+
+## 2026-12-08 — state-conditioned allocation
+- Completed 128 runs / 230400 main updates plus 16 preflight updates; 128 checkpoint hashes, 28 training and 28 monitor streams, 14 initializations, 180 final metrics verified. Standard residual forward in all arms; candidates retain local VJPs, not fully backprop-free.
+- Prespecified exploratory validation decision FAIL. Mod4 OOD State 56.367%, Two 49.766%, BP 63.516%; ten paired seeds. Four primary Bonferroni 98.75% intervals: state-phase +5.098 pp [-2.278, 12.474], state-shuffled +1.953 pp [-3.751, 7.657], state-BP -7.148 pp [-14.844, 0.547], Memory state-BP 0 [0, 0]. All six Memory arms 100% in all ten seeds; zero observed variance at the validation ceiling does not prove general noninferiority. FAIL denotes the fixed adoption rule, not universal impossibility or significant inferiority in every contrast.
+- Posthoc frozen prediction on 20 fresh evaluation teacher trajectories: mean coefficient errors State vs Phase lower 57.78% Memory and 34.61% Mod4, 10/10 seeds each. No refit or model selection; teacher states differ from State deployment states, not an on-policy or independent final-Test guarantee. Coefficient prediction and final task accuracy are distinct.
+- Same-batch loss guard does not ensure independent-batch improvement; local block rescaling cannot introduce new within-block directions. No speed, GPU, LLM, novelty or independent Test claim. Full raw results/checkpoints archived separately; public summaries explicitly document omissions and original SHA256. [Report](../results/state_gain_20261208/REPORT_JA.md).

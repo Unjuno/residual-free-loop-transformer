@@ -52,3 +52,9 @@ Frozen diagnostic completed; next compare per-layer/per-edge basis generation, r
 
 ## Feedback reuse followup
 36 new runs complete;64800 updates. Mean/EMA reuse not sufficient; next state-conditioned gain predictor from causal loss/block proposal/adjoint features, shuffled target and phase-only controls, same teacher budget and actual resource accounting. Expand candidate quality and adaptive truncation; independent locked Test after selection. No ongoing jobs. [Report](../results/feedback_reuse_20261208/REPORT.md).
+
+
+## 2026-12-08 — state-conditioned allocation
+Completed 8 teacher collection and 120 fixed evaluation runs, 230400 main updates plus 16 preflight. Primary criterion FAIL; no candidate adopted. State Mod4 OOD 56.367% vs Two 49.766% and BP 63.516%, n10; all Memory arms 100% and accuracy comparison reaches a ceiling. Frozen teacher-trajectory coefficient prediction improves on Phase in all 10 held-out seeds per task, but this descriptive diagnostic does not establish closed-loop or final-Test superiority.
+Next prioritize teacher objective and direction basis before increasing predictor size: (1) if same-batch teacher gains do not transfer, use independent training-batch or short-horizon targets with fully counted cost; (2) if teacher transfers but prediction fails, test directional/sensitivity features or sparse teacher refresh; (3) if teacher trails BP, test multiple within-block directions or adaptive local propagation depth against same-resource controls. These are conditional unimplemented hypotheses. Select/freeze a candidate before new independent seeds and locked Test; do not reuse current evaluation to claim confirmation.
+All128 checkpoints and 180 final validation metrics audited; full raw archive retained separately. No ongoing training, no paid GPU or speed/novelty claim. Original 19714-route enumeration unchanged. [Report](../results/state_gain_20261208/REPORT_JA.md).
