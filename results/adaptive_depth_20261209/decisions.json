@@ -1,0 +1,47 @@
+{
+  "adapt_010": {
+    "quality": "UNCERTAIN",
+    "efficiency": "FAIL",
+    "adoption": "FAIL",
+    "quality_interval_pp": [
+      -9.791557184694948,
+      10.182182184694948
+    ],
+    "timing_four_state_ratios": [
+      2.9112797039947234,
+      3.2727260096258264,
+      3.2519354305348247,
+      3.4549927240800953
+    ]
+  },
+  "adapt_003": {
+    "quality": "UNCERTAIN",
+    "efficiency": "FAIL",
+    "adoption": "FAIL",
+    "quality_interval_pp": [
+      -3.792368843086898,
+      5.745493843086898
+    ],
+    "timing_four_state_ratios": [
+      3.116186474928103,
+      3.608489045333765,
+      3.266337706046184,
+      3.782725481525755
+    ]
+  },
+  "hybrid_010": {
+    "quality": "PASS",
+    "efficiency": "FAIL",
+    "adoption": "FAIL",
+    "quality_interval_pp": [
+      -0.7340994170442121,
+      7.570036917044212
+    ],
+    "timing_four_state_ratios": [
+      3.003096658405732,
+      3.4644764664862953,
+      2.903251521955203,
+      2.998376380717288
+    ]
+  }
+}

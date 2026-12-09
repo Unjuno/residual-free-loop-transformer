@@ -1,0 +1,504 @@
+{
+  "purpose": "independent theory identity checks; no training",
+  "numpy": "2.3.5",
+  "dtype": "float64",
+  "seed": 2026122901,
+  "passed_cases": 54,
+  "cases": [
+    {
+      "layers": 1,
+      "scale": 0.1,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 1,
+      "scale": 0.1,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 1
+    },
+    {
+      "layers": 1,
+      "scale": 1.0,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 1,
+      "scale": 1.0,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 1
+    },
+    {
+      "layers": 1,
+      "scale": 3.0,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 1,
+      "scale": 3.0,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 1
+    },
+    {
+      "layers": 2,
+      "scale": 0.1,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 2,
+      "scale": 0.1,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 2
+    },
+    {
+      "layers": 2,
+      "scale": 0.1,
+      "round": 2,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 3
+    },
+    {
+      "layers": 2,
+      "scale": 1.0,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 2,
+      "scale": 1.0,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 2
+    },
+    {
+      "layers": 2,
+      "scale": 1.0,
+      "round": 2,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 3
+    },
+    {
+      "layers": 2,
+      "scale": 3.0,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 2,
+      "scale": 3.0,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 2
+    },
+    {
+      "layers": 2,
+      "scale": 3.0,
+      "round": 2,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 3
+    },
+    {
+      "layers": 3,
+      "scale": 0.1,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 3,
+      "scale": 0.1,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 3
+    },
+    {
+      "layers": 3,
+      "scale": 0.1,
+      "round": 2,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 5
+    },
+    {
+      "layers": 3,
+      "scale": 0.1,
+      "round": 3,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 6
+    },
+    {
+      "layers": 3,
+      "scale": 1.0,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 3,
+      "scale": 1.0,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 3
+    },
+    {
+      "layers": 3,
+      "scale": 1.0,
+      "round": 2,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 5
+    },
+    {
+      "layers": 3,
+      "scale": 1.0,
+      "round": 3,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 6
+    },
+    {
+      "layers": 3,
+      "scale": 3.0,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 3,
+      "scale": 3.0,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 3
+    },
+    {
+      "layers": 3,
+      "scale": 3.0,
+      "round": 2,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 5
+    },
+    {
+      "layers": 3,
+      "scale": 3.0,
+      "round": 3,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 6
+    },
+    {
+      "layers": 8,
+      "scale": 0.1,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 8,
+      "scale": 0.1,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 8
+    },
+    {
+      "layers": 8,
+      "scale": 0.1,
+      "round": 2,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 15
+    },
+    {
+      "layers": 8,
+      "scale": 0.1,
+      "round": 3,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 21
+    },
+    {
+      "layers": 8,
+      "scale": 0.1,
+      "round": 4,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 26
+    },
+    {
+      "layers": 8,
+      "scale": 0.1,
+      "round": 5,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 30
+    },
+    {
+      "layers": 8,
+      "scale": 0.1,
+      "round": 6,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 33
+    },
+    {
+      "layers": 8,
+      "scale": 0.1,
+      "round": 7,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 35
+    },
+    {
+      "layers": 8,
+      "scale": 0.1,
+      "round": 8,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 36
+    },
+    {
+      "layers": 8,
+      "scale": 1.0,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 8,
+      "scale": 1.0,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 8
+    },
+    {
+      "layers": 8,
+      "scale": 1.0,
+      "round": 2,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 15
+    },
+    {
+      "layers": 8,
+      "scale": 1.0,
+      "round": 3,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 21
+    },
+    {
+      "layers": 8,
+      "scale": 1.0,
+      "round": 4,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 26
+    },
+    {
+      "layers": 8,
+      "scale": 1.0,
+      "round": 5,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 30
+    },
+    {
+      "layers": 8,
+      "scale": 1.0,
+      "round": 6,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 33
+    },
+    {
+      "layers": 8,
+      "scale": 1.0,
+      "round": 7,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 35
+    },
+    {
+      "layers": 8,
+      "scale": 1.0,
+      "round": 8,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 36
+    },
+    {
+      "layers": 8,
+      "scale": 3.0,
+      "round": 0,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 0
+    },
+    {
+      "layers": 8,
+      "scale": 3.0,
+      "round": 1,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 8
+    },
+    {
+      "layers": 8,
+      "scale": 3.0,
+      "round": 2,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 15
+    },
+    {
+      "layers": 8,
+      "scale": 3.0,
+      "round": 3,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 21
+    },
+    {
+      "layers": 8,
+      "scale": 3.0,
+      "round": 4,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 26
+    },
+    {
+      "layers": 8,
+      "scale": 3.0,
+      "round": 5,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 30
+    },
+    {
+      "layers": 8,
+      "scale": 3.0,
+      "round": 6,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 33
+    },
+    {
+      "layers": 8,
+      "scale": 3.0,
+      "round": 7,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 35
+    },
+    {
+      "layers": 8,
+      "scale": 3.0,
+      "round": 8,
+      "cached_equal_uncached": true,
+      "max_fallback_abs_error": 0.0,
+      "input_vjp_calls": 36
+    }
+  ],
+  "diagnostic_revision": 2,
+  "previous_result": "linear_check_v1.json",
+  "change": "Preserve original all-boundary ratios and add the main experiment's terminal-excluded hidden-only ratios; no training source change.",
+  "counterexample": {
+    "epsilon": 1e-06,
+    "M": 100000000.0,
+    "rounds": [
+      {
+        "round": 1,
+        "ratio": 8.660254037841137e-07,
+        "ratio_all_boundaries": 8.660254037841137e-07,
+        "ratio_hidden_only": 9.999999999994998e-07,
+        "input_vjp_calls": 3
+      },
+      {
+        "round": 2,
+        "ratio": 7.071067811861055e-07,
+        "ratio_all_boundaries": 7.071067811861055e-07,
+        "ratio_hidden_only": 8.164965809270455e-07,
+        "input_vjp_calls": 5
+      }
+    ],
+    "exact_depth_rounds": [
+      {
+        "round": 1,
+        "ratio": 8.660254037841137e-07,
+        "ratio_all_boundaries": 8.660254037841137e-07,
+        "ratio_hidden_only": 9.999999999994998e-07,
+        "input_vjp_calls": 3
+      },
+      {
+        "round": 2,
+        "ratio": 7.071067811861055e-07,
+        "ratio_all_boundaries": 7.071067811861055e-07,
+        "ratio_hidden_only": 8.164965809270455e-07,
+        "input_vjp_calls": 5
+      },
+      {
+        "round": 3,
+        "ratio": 0.9998000499860038,
+        "ratio_all_boundaries": 0.9998000499860038,
+        "ratio_hidden_only": 0.9998500237460628,
+        "input_vjp_calls": 6
+      }
+    ],
+    "ratio_definitions": {
+      "ratio": "Legacy alias of ratio_all_boundaries, includes terminal adjoint q in the denominator.",
+      "ratio_all_boundaries": "norm(a_k-a_(k-1))/max(norm(a_k),1e-30), boundaries 0..L.",
+      "ratio_hidden_only": "norm((a_k-a_(k-1))[:-1])/max(norm(a_k[:-1]),1e-30), boundaries 0..L-1; matches the main training predicate."
+    },
+    "main_predicate_hidden_ratio_round2": 8.164965809270455e-07,
+    "approx_input_adjoint": [
+      1.0,
+      1e-06,
+      1e-06
+    ],
+    "true_input_adjoint": [
+      1.0,
+      1e-06,
+      100.000001
+    ],
+    "relative_input_adjoint_error": 0.9999499937511873
+  }
+}

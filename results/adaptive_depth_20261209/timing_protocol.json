@@ -1,0 +1,103 @@
+{
+  "date_jst": "2026-12-09",
+  "status": "locked before timing; main training already running; not an external preregistration",
+  "main_protocol_sha256": "68c170edd91699373f88b87a41c62bf619858222c369daafaa9e4fe0fdedc449",
+  "source_sha256": {
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "train_feedback.py": "8de9326fd97061394cf25d4f570a14cbc88ce322d4febb6f75092003d6d65038",
+    "fast_directional.py": "b4ac9b5029955b5b10cd894500e8cc917be144ee136ef3825f924c12cdabc458",
+    "residual_feedback.py": "ea6aeff5bfc9c0afe79158883eb2bdf7edab164176cf44375041539bf20257d4",
+    "adaptive.py": "f37b6d88b24aa31e02f09f92235553616b34bd09887b0661f4d6685d2e308597",
+    "experiment.py": "4a864cac583631cbf14cc3c1e25685f8dcc62c158b74aba550932d73bc2c6205",
+    "preflight.py": "717308f2ecbbe78ae20e9d17282b55eb47caa6c583e57817d087c5723baf4aad",
+    "timing.py": "d91a1c27dca09cfd3ac96b0c8c626cb35fc9d494fafde2a7dba9fac43285de7c"
+  },
+  "states": [
+    [
+      "memory",
+      2026122500,
+      0
+    ],
+    [
+      "memory",
+      2026122500,
+      1800
+    ],
+    [
+      "addition",
+      2026122500,
+      0
+    ],
+    [
+      "addition",
+      2026122500,
+      1800
+    ]
+  ],
+  "snapshots": "BP snapshots; fixed weights, no optimizer update",
+  "modes": [
+    "bp",
+    "local_exact",
+    "k0",
+    "k1",
+    "k2",
+    "k3",
+    "k4",
+    "k5",
+    "k6",
+    "k7",
+    "k8",
+    "adapt_010",
+    "adapt_003",
+    "hybrid_010"
+  ],
+  "diagnostic_batch": {
+    "seed": 2513,
+    "batch_size": 16,
+    "distribution": "ID training distribution",
+    "reuse": "fresh np.random.default_rng(2513) for each task/state; same batch for a given task across initial/final"
+  },
+  "threads": 1,
+  "interop_threads": 1,
+  "backend": "CPU FP32 math SDPA deterministic; norm reductions FP64",
+  "clock": "not fixed/measured",
+  "quota": "not exposed in main protocol; record exposed cpu.max if available at timing",
+  "warmups_per_state_mode": 2,
+  "warmup_order": [
+    "bp",
+    "local_exact",
+    "k0",
+    "k1",
+    "k2",
+    "k3",
+    "k4",
+    "k5",
+    "k6",
+    "k7",
+    "k8",
+    "adapt_010",
+    "adapt_003",
+    "hybrid_010"
+  ],
+  "repeats": 7,
+  "calls_per_state_mode_repeat": 5,
+  "randomization": {
+    "seed": 2514,
+    "algorithm": "single numpy.default_rng stream; permutation of all14 modes once per repeat, in fixed state order"
+  },
+  "primary_ratio": "For each state and repeat, mean wall time of5 candidate gradient calls divided by mean wall time of5 BP gradient calls from that repeat. State ratio is median of the7 paired ratios.",
+  "efficiency_gate": "PASS only if primary state ratio <=0.90 in each of4 states. This is a frozen-gradient timing gate, not an end-to-end training or GPU claim.",
+  "secondary": "Per-call wall/process time medians and ranges;7 paired process-time ratios; ratio of per-call wall medians also retained.",
+  "timing_scope": "Build forward/local graphs, gradient, and stopping decisions; exclude optimizer, hashes, progress IO, summaries, numerical-comparison calls.",
+  "numerical_comparison": "Outside timing,1 BP reference plus1 call for each14 modes per state; report global and per-block relative error, cosine, forward equality.",
+  "cost_counts": {
+    "warmup_gradients": 112,
+    "measured_gradients": 1960,
+    "warmup_plus_measured": 2072,
+    "numerical_gradients": 60,
+    "total_gradients": 2132
+  },
+  "controls": "Assert source locks;112 main runs completed with no failure; completion and audit receipts present; no known experiment/audit/preflight process active. Hash complete state_dict and batch after each mode group; weights and buffers unchanged.",
+  "scope_note": "Known-process idle check cannot rule out unrelated host contention. Prefix VJPs are a subset of input VJPs, not additive.",
+  "approval_context": "Root accepted paired-repeat ratio interpretation before timing; this file created only, timing.py not executed."
+}

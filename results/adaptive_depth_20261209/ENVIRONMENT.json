@@ -1,0 +1,14 @@
+{
+  "python": "3.12.16",
+  "packages": {
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "backend": "CPU FP32 math SDPA; FP64 norm accumulation; torch deterministic algorithms",
+  "threads": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1; each worker torch1 thread",
+  "clock": "uncontrolled; not measured",
+  "quota": "not exposed in this runtime",
+  "recorded_after_completion": true
+}

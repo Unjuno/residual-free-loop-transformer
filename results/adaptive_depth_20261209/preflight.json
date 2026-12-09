@@ -1,0 +1,4127 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "task": "memory",
+      "state": "initial",
+      "init": "15895b90b0544edb3176708194f3b4e8b847f9c400582aefb7f74d7930635731",
+      "batch_sha": "dfbcaf15ad3f08abfcfec38a27accfb5284e713ac7f4c98882c2ac13f9f0f305",
+      "checkpoint": null,
+      "checkpoint_sha256": null,
+      "rows": [
+        {
+          "cache_equal": true,
+          "mode": "k0",
+          "rounds": 0,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 0,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 9.002924776286964,
+            "absolute_error": 12.029087576046077,
+            "relative_error": 0.8435489247728125,
+            "cosine": 0.5440926253249692,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 3.716130735659671,
+                "relative_error": 0.9878059112234049
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 5.949860305599097,
+                "relative_error": 1.051283775675936
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 5.745053319874141,
+                "relative_error": 1.0415726076312088
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 5.42894491866148,
+                "relative_error": 0.9032867353012356
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 4.410711142461138,
+                "relative_error": 0.7624140439290372
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 2.938764399823597,
+                "relative_error": 0.6641559112409875
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 1.9882168288417725,
+                "relative_error": 0.6227494158924546
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.9826936934160302,
+                "relative_error": 0.3257953696313867
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 1.051283775675936
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k1",
+          "rounds": 1,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 8,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 11.289331937767773,
+            "absolute_error": 10.534350047808632,
+            "relative_error": 0.738729317567266,
+            "cosine": 0.6827472538390106,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 3.975121589760237,
+                "relative_error": 1.0566497476843746
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 6.131904294648622,
+                "relative_error": 1.0834492186136457
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 5.456910655313843,
+                "relative_error": 0.9893326213707421
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 4.148181865130744,
+                "relative_error": 0.6901889244648244
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 2.828919613487261,
+                "relative_error": 0.4889932649875393
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 1.4997090443717234,
+                "relative_error": 0.3389317724894317
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.577484990313142,
+                "relative_error": 0.18087988955091436
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 1.0834492186136457
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k2",
+          "rounds": 2,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 15,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 12.37209072028103,
+            "absolute_error": 7.658476563192415,
+            "relative_error": 0.5370564998747998,
+            "cosine": 0.843879775689545,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 4.1475141477657935,
+                "relative_error": 1.1024743970205026
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 5.0373670156001715,
+                "relative_error": 0.8900548825729682
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 3.289862130977302,
+                "relative_error": 0.5964488208760894
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 1.9629272856899784,
+                "relative_error": 0.32659866808185917
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 1.1696571940027256,
+                "relative_error": 0.20218124526574924
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.17592297168489054,
+                "relative_error": 0.03975830167760792
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 1.1024743970205026
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k3",
+          "rounds": 3,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 21,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 13.047466768339007,
+            "absolute_error": 5.147238699257001,
+            "relative_error": 0.3609540327026564,
+            "cosine": 0.9327532680802575,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 2.9145505786995995,
+                "relative_error": 0.7747333167190068
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 3.644884352670281,
+                "relative_error": 0.6440164285153791
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 2.0464677642248703,
+                "relative_error": 0.37102262536766234
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 0.7200570548129915,
+                "relative_error": 0.11980559685490642
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 0.08812908028901227,
+                "relative_error": 0.015233563550344116
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.7747333167190068
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k4",
+          "rounds": 4,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 26,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 13.578786888072104,
+            "absolute_error": 2.9607944675327946,
+            "relative_error": 0.20762796627518823,
+            "cosine": 0.9785624174041745,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 2.272108136793576,
+                "relative_error": 0.6039620261274459
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 1.7860986963041805,
+                "relative_error": 0.3155866667009854
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 0.6406860118142869,
+                "relative_error": 0.11615575397529392
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 0.05658069472214464,
+                "relative_error": 0.009414092753264264
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.6039620261274459
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k5",
+          "rounds": 5,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 30,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 14.07189494205032,
+            "absolute_error": 1.3061584287134098,
+            "relative_error": 0.09159535427426857,
+            "cosine": 0.9958372965827128,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 1.227952655654161,
+                "relative_error": 0.3264091008203821
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 0.4414809628059275,
+                "relative_error": 0.07800549082318833
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 0.05724225581621182,
+                "relative_error": 0.0103779655884013
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.3264091008203821
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k6",
+          "rounds": 6,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 33,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 14.242269373993897,
+            "absolute_error": 0.20469118406080053,
+            "relative_error": 0.014354125126564025,
+            "cosine": 0.999897632855749,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 0.20047872229649852,
+                "relative_error": 0.053290392896751124
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 0.04131298510850974,
+                "relative_error": 0.00729961187970188
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.053290392896751124
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k7",
+          "rounds": 7,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 35,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 14.258893647843859,
+            "absolute_error": 0.016849606072598472,
+            "relative_error": 0.0011815914545081243,
+            "cosine": 0.999999305409387,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 0.016849606072598472,
+                "relative_error": 0.004478889916488354
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.004478889916488354
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k8",
+          "rounds": 8,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 36,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 14.260094729284129,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 1.0000000000000002,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        },
+        {
+          "mode": "local_exact",
+          "rounds": 0,
+          "ratios": [],
+          "stop": "local_exact",
+          "input_vjps": 8,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 8,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 14.260094729284129,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 1.0000000000000002,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        },
+        {
+          "mode": "adapt_010",
+          "rounds": 6,
+          "ratios": [
+            0.6991809278496306,
+            0.5044111402934113,
+            0.33884407318346305,
+            0.27111304684937026,
+            0.13700018445519466,
+            0.08537567081077016
+          ],
+          "stop": "threshold",
+          "input_vjps": 33,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 14.242269373993897,
+            "absolute_error": 0.20469118406080053,
+            "relative_error": 0.014354125126564025,
+            "cosine": 0.999897632855749,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 0.20047872229649852,
+                "relative_error": 0.053290392896751124
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 0.04131298510850974,
+                "relative_error": 0.00729961187970188
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.053290392896751124
+          }
+        },
+        {
+          "mode": "adapt_003",
+          "rounds": 7,
+          "ratios": [
+            0.6991809278496306,
+            0.5044111402934113,
+            0.33884407318346305,
+            0.27111304684937026,
+            0.13700018445519466,
+            0.08537567081077016,
+            0.01595497523789
+          ],
+          "stop": "threshold",
+          "input_vjps": 35,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 14.258893647843859,
+            "absolute_error": 0.016849606072598472,
+            "relative_error": 0.0011815914545081243,
+            "cosine": 0.999999305409387,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 0.016849606072598472,
+                "relative_error": 0.004478889916488354
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.004478889916488354
+          }
+        },
+        {
+          "mode": "hybrid_010",
+          "rounds": 4,
+          "ratios": [
+            0.6991809278496306,
+            0.5044111402934113,
+            0.33884407318346305,
+            0.27111304684937026
+          ],
+          "stop": "exact_prefix_fallback",
+          "input_vjps": 30,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 4,
+          "error": {
+            "reference_norm": 14.260094729284129,
+            "approximate_norm": 14.260094729284129,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 1.0000000000000002,
+            "blocks": [
+              {
+                "reference_norm": 3.762004958096693,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.659613934185907,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.515749240890464,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 6.010212157993209,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.78519136364659,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.424811027176528,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.192643426236672,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.016291160085778,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.7527939142763667,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.2716968292758395,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        }
+      ],
+      "forced_fallback_error": {
+        "reference_norm": 14.260094729284129,
+        "approximate_norm": 14.260094729284129,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "cosine": 1.0000000000000002,
+        "blocks": [
+          {
+            "reference_norm": 3.762004958096693,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 5.659613934185907,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 5.515749240890464,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 6.010212157993209,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 5.78519136364659,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 4.424811027176528,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 3.192643426236672,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 3.016291160085778,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 2.7527939142763667,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 3.2716968292758395,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          }
+        ],
+        "max_block_relative_error": 0.0
+      },
+      "weights_unchanged": true
+    },
+    {
+      "task": "memory",
+      "state": "prior_final",
+      "init": "bcc04395dbbeddf28c111bc6a2dc7771bb5e23b5283fd95c5d022a814614e74b",
+      "batch_sha": "dfbcaf15ad3f08abfcfec38a27accfb5284e713ac7f4c98882c2ac13f9f0f305",
+      "checkpoint": "../path_prior/runs/memory_2026122400_bp.pt",
+      "checkpoint_sha256": "f856bfdd87297da9d109abae32eb3f374acfc3dbe4c282f3aa8f1704f926d7e1",
+      "rows": [
+        {
+          "cache_equal": true,
+          "mode": "k0",
+          "rounds": 0,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 0,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.009136720909489686,
+            "absolute_error": 0.006888789455307046,
+            "relative_error": 0.596014750125782,
+            "cosine": 0.8030718219440643,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 0.004966891606462603,
+                "relative_error": 1.0035093481560717
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 0.004282931860294294,
+                "relative_error": 0.9286147843706561
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 0.00154261164701278,
+                "relative_error": 0.6688744784158664
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 0.0007518789056564408,
+                "relative_error": 0.7268850503941168
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.0009623277001641352,
+                "relative_error": 0.5643271753090886
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.000521317521385798,
+                "relative_error": 0.5700536729392421
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0005140780344009933,
+                "relative_error": 0.379704105788869
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.00018656698782397725,
+                "relative_error": 0.3288508698953307
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 1.0035093481560717
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k1",
+          "rounds": 1,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 8,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.009803786127139311,
+            "absolute_error": 0.005305707788876508,
+            "relative_error": 0.4590472858176065,
+            "cosine": 0.8893641102214058,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 0.004661010775596689,
+                "relative_error": 0.9417092732769858
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 0.0024106957103527745,
+                "relative_error": 0.5226811329888132
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 0.0006356526957375627,
+                "relative_error": 0.2756182128784221
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 0.00030229509846230754,
+                "relative_error": 0.29224624633913165
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.000309188613900661,
+                "relative_error": 0.18131405454766852
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.00012329728314766322,
+                "relative_error": 0.13482391486654127
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 8.844991607096083e-05,
+                "relative_error": 0.06533015231424523
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.9417092732769858
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k2",
+          "rounds": 2,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 15,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.010813592863675595,
+            "absolute_error": 0.0027419281362506816,
+            "relative_error": 0.23723030346519142,
+            "cosine": 0.972140927774492,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 0.0026731760903125827,
+                "relative_error": 0.5400877265784506
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 0.0005679088489123471,
+                "relative_error": 0.12313260413129465
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 0.000197755242587708,
+                "relative_error": 0.08574642554786861
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 7.896886228671849e-05,
+                "relative_error": 0.0763437902180967
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 6.383308593915279e-05,
+                "relative_error": 0.03743292962798466
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 1.9004047701130473e-05,
+                "relative_error": 0.02078066964629191
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.5400877265784506
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k3",
+          "rounds": 3,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 21,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.011519613732735847,
+            "absolute_error": 0.0005950452323560952,
+            "relative_error": 0.051483027283267195,
+            "cosine": 0.9986758812032025,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 0.0005504338955387297,
+                "relative_error": 0.11120950555803855
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 0.00021888287777321286,
+                "relative_error": 0.04745764886668877
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 5.295287642878404e-05,
+                "relative_error": 0.022960300909506435
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 1.8370648405215427e-05,
+                "relative_error": 0.017759973835333558
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 7.081889902054565e-06,
+                "relative_error": 0.004152954262456297
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.11120950555803855
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k4",
+          "rounds": 4,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 26,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.011586556850221127,
+            "absolute_error": 0.00026232456337616926,
+            "relative_error": 0.0226961950436811,
+            "cosine": 0.9997461007885022,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 0.0002567327213454051,
+                "relative_error": 0.05187020500154368
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 5.270355170133183e-05,
+                "relative_error": 0.011427054852872926
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 1.0979621278266518e-05,
+                "relative_error": 0.004760750037072307
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 2.0663726022486264e-06,
+                "relative_error": 0.0019976825281554545
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.05187020500154368
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k5",
+          "rounds": 5,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 30,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.011555740754984483,
+            "absolute_error": 5.716139402634337e-05,
+            "relative_error": 0.00494557631619965,
+            "cosine": 0.9999877887379371,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 5.5789219917582955e-05,
+                "relative_error": 0.011271637907456099
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 1.2402947451821982e-05,
+                "relative_error": 0.0026891766549708403
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 1.074617387627655e-06,
+                "relative_error": 0.0004659527535902973
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.011271637907456099
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k6",
+          "rounds": 6,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 33,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.011557043346243233,
+            "absolute_error": 1.2992751917163099e-05,
+            "relative_error": 0.0011241266462844858,
+            "cosine": 0.9999993721782278,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 1.2941447798736404e-05,
+                "relative_error": 0.0026146863820841423
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 1.1534865640856357e-06,
+                "relative_error": 0.00025009612852193024
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0026146863820841423
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k7",
+          "rounds": 7,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 35,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.011558235588155129,
+            "absolute_error": 1.2604570873604395e-06,
+            "relative_error": 0.00010905414091131033,
+            "cosine": 0.999999994137959,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 1.2604570873604395e-06,
+                "relative_error": 0.0002546623865256076
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0002546623865256076
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k8",
+          "rounds": 8,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 36,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.011558085523643914,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 1.0,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        },
+        {
+          "mode": "local_exact",
+          "rounds": 0,
+          "ratios": [],
+          "stop": "local_exact",
+          "input_vjps": 8,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 8,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.011558085523643914,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 1.0,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        },
+        {
+          "mode": "adapt_010",
+          "rounds": 4,
+          "ratios": [
+            0.807503050060431,
+            0.7761451105490871,
+            0.5215403591145223,
+            0.09886679034930604
+          ],
+          "stop": "threshold",
+          "input_vjps": 26,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.011586556850221127,
+            "absolute_error": 0.00026232456337616926,
+            "relative_error": 0.0226961950436811,
+            "cosine": 0.9997461007885022,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 0.0002567327213454051,
+                "relative_error": 0.05187020500154368
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 5.270355170133183e-05,
+                "relative_error": 0.011427054852872926
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 1.0979621278266518e-05,
+                "relative_error": 0.004760750037072307
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 2.0663726022486264e-06,
+                "relative_error": 0.0019976825281554545
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.05187020500154368
+          }
+        },
+        {
+          "mode": "adapt_003",
+          "rounds": 6,
+          "ratios": [
+            0.807503050060431,
+            0.7761451105490871,
+            0.5215403591145223,
+            0.09886679034930604,
+            0.048523616707600595,
+            0.010894093849928763
+          ],
+          "stop": "threshold",
+          "input_vjps": 33,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.011557043346243233,
+            "absolute_error": 1.2992751917163099e-05,
+            "relative_error": 0.0011241266462844858,
+            "cosine": 0.9999993721782278,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 1.2941447798736404e-05,
+                "relative_error": 0.0026146863820841423
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 1.1534865640856357e-06,
+                "relative_error": 0.00025009612852193024
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0026146863820841423
+          }
+        },
+        {
+          "mode": "hybrid_010",
+          "rounds": 4,
+          "ratios": [
+            0.807503050060431,
+            0.7761451105490871,
+            0.5215403591145223,
+            0.09886679034930604
+          ],
+          "stop": "threshold",
+          "input_vjps": 26,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.011558085523643914,
+            "approximate_norm": 0.011586556850221127,
+            "absolute_error": 0.00026232456337616926,
+            "relative_error": 0.0226961950436811,
+            "cosine": 0.9997461007885022,
+            "blocks": [
+              {
+                "reference_norm": 0.004949522010521543,
+                "absolute_error": 0.0002567327213454051,
+                "relative_error": 0.05187020500154368
+              },
+              {
+                "reference_norm": 0.00461217281092174,
+                "absolute_error": 5.270355170133183e-05,
+                "relative_error": 0.011427054852872926
+              },
+              {
+                "reference_norm": 0.0023062797233140593,
+                "absolute_error": 1.0979621278266518e-05,
+                "relative_error": 0.004760750037072307
+              },
+              {
+                "reference_norm": 0.001034384880042274,
+                "absolute_error": 2.0663726022486264e-06,
+                "relative_error": 0.0019976825281554545
+              },
+              {
+                "reference_norm": 0.0017052655662684632,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0009145060301038731,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0013538911656826849,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.0005673300723922649,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.001354428962468457,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.008584692313337127,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.05187020500154368
+          }
+        }
+      ],
+      "forced_fallback_error": {
+        "reference_norm": 0.011558085523643914,
+        "approximate_norm": 0.011558085523643914,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "cosine": 1.0,
+        "blocks": [
+          {
+            "reference_norm": 0.004949522010521543,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.00461217281092174,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.0023062797233140593,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.001034384880042274,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.0017052655662684632,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.0009145060301038731,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.0013538911656826849,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.0005673300723922649,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.001354428962468457,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.008584692313337127,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          }
+        ],
+        "max_block_relative_error": 0.0
+      },
+      "weights_unchanged": true
+    },
+    {
+      "task": "addition",
+      "state": "initial",
+      "init": "f6840810e67d4e8d8334ca68c20086fe522972a0d020c505d0c11f72c82c4a63",
+      "batch_sha": "a5d779cf350446f49823f4cb6b32b044f4faf9f78764ebcee54bd77637a34e99",
+      "checkpoint": null,
+      "checkpoint_sha256": null,
+      "rows": [
+        {
+          "cache_equal": true,
+          "mode": "k0",
+          "rounds": 0,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 0,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 7.780362153921279,
+            "absolute_error": 10.698807380844444,
+            "relative_error": 0.7943421405005083,
+            "cosine": 0.608239846437888,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 3.079785188868538,
+                "relative_error": 0.9781276920299137
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 7.780254744194494,
+                "relative_error": 0.9241834576893899
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 5.023060540471818,
+                "relative_error": 0.8931802285619601
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 2.8901002415600825,
+                "relative_error": 0.6886926626248505
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 2.204621340959528,
+                "relative_error": 0.7023297357291578
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 2.066157976444299,
+                "relative_error": 0.707381563633265
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 1.1915572381458532,
+                "relative_error": 0.4401478822753358
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.5604010941723703,
+                "relative_error": 0.19990862124211775
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.9781276920299137
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k1",
+          "rounds": 1,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 8,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 10.085201793789464,
+            "absolute_error": 8.567486782543208,
+            "relative_error": 0.6361004126254335,
+            "cosine": 0.7719540758226323,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 2.8643632902089458,
+                "relative_error": 0.9097105422526527
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 6.736740088455192,
+                "relative_error": 0.800228778260632
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 3.708459670750516,
+                "relative_error": 0.6594232400039179
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 1.9322644624492062,
+                "relative_error": 0.46044643656414663
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 1.3971867519588064,
+                "relative_error": 0.4451040113040088
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.5396200760504142,
+                "relative_error": 0.18474738984932304
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.28973429656095206,
+                "relative_error": 0.10702460022170356
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.9097105422526527
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k2",
+          "rounds": 2,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 15,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 11.595205572956019,
+            "absolute_error": 5.684217413900934,
+            "relative_error": 0.42202960263706996,
+            "cosine": 0.9077942859475528,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 2.7041096731878027,
+                "relative_error": 0.8588146222635306
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 4.181958458589395,
+                "relative_error": 0.4967571056791507
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 2.4478105636243552,
+                "relative_error": 0.4352597347928876
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 1.1490494283908133,
+                "relative_error": 0.2738112328930375
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.4152872387300507,
+                "relative_error": 0.1322987177934256
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.15743982841429957,
+                "relative_error": 0.05390199262184178
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.8588146222635306
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k3",
+          "rounds": 3,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 21,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 12.911194126083329,
+            "absolute_error": 3.1656301139484415,
+            "relative_error": 0.23503492597211328,
+            "cosine": 0.9720803623142401,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 1.6751020895722002,
+                "relative_error": 0.5320058511579785
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 2.414749177437846,
+                "relative_error": 0.2868378115668201
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 1.1285944216898078,
+                "relative_error": 0.200682077270757
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 0.3010830815941645,
+                "relative_error": 0.0717461997174362
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.14091496449890517,
+                "relative_error": 0.04489150492107868
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.5320058511579785
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k4",
+          "rounds": 4,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 26,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 13.50440049546811,
+            "absolute_error": 1.5632376907173877,
+            "relative_error": 0.11606392461825141,
+            "cosine": 0.993285847154498,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 1.2843914762695392,
+                "relative_error": 0.40791769337911565
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 0.8474189587327083,
+                "relative_error": 0.10066130340751717
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 0.26190897855211187,
+                "relative_error": 0.04657159105305776
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 0.08564700052977195,
+                "relative_error": 0.020409140137243365
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.40791769337911565
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k5",
+          "rounds": 5,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 30,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 13.528242839599754,
+            "absolute_error": 0.45596319995189416,
+            "relative_error": 0.0338533792923246,
+            "cosine": 0.9994392013992466,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 0.4099753571727292,
+                "relative_error": 0.13020656484416204
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 0.19217138568288925,
+                "relative_error": 0.022827223725790918
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 0.053784800326694276,
+                "relative_error": 0.009563794794407119
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.13020656484416204
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k6",
+          "rounds": 6,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 33,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 13.488409078298838,
+            "absolute_error": 0.09641779415649171,
+            "relative_error": 0.007158621916096219,
+            "cosine": 0.9999754764653188,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 0.08191640519924279,
+                "relative_error": 0.026016328881157798
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 0.05085364873081454,
+                "relative_error": 0.006040689214608956
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.026016328881157798
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k7",
+          "rounds": 7,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 35,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 13.47031293640881,
+            "absolute_error": 0.02402254543976992,
+            "relative_error": 0.0017835745130866572,
+            "cosine": 0.9999984162198168,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 0.02402254543976992,
+                "relative_error": 0.00762946617595701
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.00762946617595701
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k8",
+          "rounds": 8,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 36,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 13.468764698928368,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 0.9999999999999999,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        },
+        {
+          "mode": "local_exact",
+          "rounds": 0,
+          "ratios": [],
+          "stop": "local_exact",
+          "input_vjps": 8,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 8,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 13.468764698928368,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 0.9999999999999999,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        },
+        {
+          "mode": "adapt_010",
+          "rounds": 6,
+          "ratios": [
+            0.6335275134323733,
+            0.4488435062961863,
+            0.33507506923167607,
+            0.17816738425062656,
+            0.1229808154841017,
+            0.04318453091243028
+          ],
+          "stop": "threshold",
+          "input_vjps": 33,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 13.488409078298838,
+            "absolute_error": 0.09641779415649171,
+            "relative_error": 0.007158621916096219,
+            "cosine": 0.9999754764653188,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 0.08191640519924279,
+                "relative_error": 0.026016328881157798
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 0.05085364873081454,
+                "relative_error": 0.006040689214608956
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.026016328881157798
+          }
+        },
+        {
+          "mode": "adapt_003",
+          "rounds": 7,
+          "ratios": [
+            0.6335275134323733,
+            0.4488435062961863,
+            0.33507506923167607,
+            0.17816738425062656,
+            0.1229808154841017,
+            0.04318453091243028,
+            0.010311554830791285
+          ],
+          "stop": "threshold",
+          "input_vjps": 35,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 13.47031293640881,
+            "absolute_error": 0.02402254543976992,
+            "relative_error": 0.0017835745130866572,
+            "cosine": 0.9999984162198168,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 0.02402254543976992,
+                "relative_error": 0.00762946617595701
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.00762946617595701
+          }
+        },
+        {
+          "mode": "hybrid_010",
+          "rounds": 4,
+          "ratios": [
+            0.6335275134323733,
+            0.4488435062961863,
+            0.33507506923167607,
+            0.17816738425062656
+          ],
+          "stop": "exact_prefix_fallback",
+          "input_vjps": 30,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 4,
+          "error": {
+            "reference_norm": 13.468764698928368,
+            "approximate_norm": 13.468764698928368,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 0.9999999999999999,
+            "blocks": [
+              {
+                "reference_norm": 3.148653508088543,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 8.418517643289576,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 5.6237928022198345,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 4.196502153144614,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.1390118185309257,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.9208535854851294,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.707174761323675,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.803286274950818,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 2.4028473942607307,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 3.4697006923618785,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        }
+      ],
+      "forced_fallback_error": {
+        "reference_norm": 13.468764698928368,
+        "approximate_norm": 13.468764698928368,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "cosine": 0.9999999999999999,
+        "blocks": [
+          {
+            "reference_norm": 3.148653508088543,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 8.418517643289576,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 5.6237928022198345,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 4.196502153144614,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 3.1390118185309257,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 2.9208535854851294,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 2.707174761323675,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 2.803286274950818,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 2.4028473942607307,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 3.4697006923618785,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          }
+        ],
+        "max_block_relative_error": 0.0
+      },
+      "weights_unchanged": true
+    },
+    {
+      "task": "addition",
+      "state": "prior_final",
+      "init": "19171f3391e44701b0611453f355cd1e1dce369f52e0f5c2257d8391a7a3f0e0",
+      "batch_sha": "a5d779cf350446f49823f4cb6b32b044f4faf9f78764ebcee54bd77637a34e99",
+      "checkpoint": "../path_prior/runs/addition_2026122400_bp.pt",
+      "checkpoint_sha256": "7b09b3299acc20aecb39b7845471352ff16ad2d6427a388fc38f59620428213c",
+      "rows": [
+        {
+          "cache_equal": true,
+          "mode": "k0",
+          "rounds": 0,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 0,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.01185740453493235,
+            "absolute_error": 0.18760847384902496,
+            "relative_error": 0.9962387211222896,
+            "cosine": 0.09110609485880809,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.1482330825741494,
+                "relative_error": 0.9999226663222797
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.10589667310755607,
+                "relative_error": 0.9928507376256585
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.034778042538114354,
+                "relative_error": 0.989434848921565
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.021594416319325793,
+                "relative_error": 1.064302084171153
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.013268922118613845,
+                "relative_error": 0.9846288148748241
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.009091843039014029,
+                "relative_error": 0.9759586278004863
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.007675561620381615,
+                "relative_error": 0.8964566593445832
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0040393200043645034,
+                "relative_error": 0.5561392387921337
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 1.064302084171153
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k1",
+          "rounds": 1,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 8,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.017266398379948717,
+            "absolute_error": 0.18698437959102987,
+            "relative_error": 0.9929246551172267,
+            "cosine": 0.12273857955510216,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.14780823435487353,
+                "relative_error": 0.9970568056329959
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.10570588008669118,
+                "relative_error": 0.9910619279686532
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.03607741806943741,
+                "relative_error": 1.0264020655530939
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.020707877617522512,
+                "relative_error": 1.0206081507915692
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.011333909472126891,
+                "relative_error": 0.8410399693117391
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.007828939869194959,
+                "relative_error": 0.8403930181245886
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.004690936970169371,
+                "relative_error": 0.547871529596939
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 1.0264020655530939
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k2",
+          "rounds": 2,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 15,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.02286801591966611,
+            "absolute_error": 0.18605855761980494,
+            "relative_error": 0.988008354282424,
+            "cosine": 0.1588752783890169,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.1463334594945282,
+                "relative_error": 0.9871085485707175
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.1089091383979831,
+                "relative_error": 1.021094574735011
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.032892810273203385,
+                "relative_error": 0.935800015990126
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.01433858896846957,
+                "relative_error": 0.7066914843888739
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.006448484619419958,
+                "relative_error": 0.47851390729402354
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.003740322736335795,
+                "relative_error": 0.4015027788778361
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 1.021094574735011
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k3",
+          "rounds": 3,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 21,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.036095758313327196,
+            "absolute_error": 0.180401333317035,
+            "relative_error": 0.9579673556597876,
+            "cosine": 0.3105195799823747,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.15241348124879509,
+                "relative_error": 1.0281220083075673
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.09427908359659729,
+                "relative_error": 0.8839282193169646
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.019720870231672127,
+                "relative_error": 0.5610584965180808
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.00571496959135268,
+                "relative_error": 0.28166790697685884
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.0021569868447533906,
+                "relative_error": 0.16006058228880357
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 1.0281220083075673
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k4",
+          "rounds": 4,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 26,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.0694735055141977,
+            "absolute_error": 0.14485002917440845,
+            "relative_error": 0.7691827818788528,
+            "cosine": 0.7379121146295149,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.13391007475887529,
+                "relative_error": 0.9033052317004258
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.05465194853820984,
+                "relative_error": 0.5123978480771503
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.007678930497739199,
+                "relative_error": 0.21846547080914955
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.001954834337525787,
+                "relative_error": 0.09634593632318132
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.9033052317004258
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k5",
+          "rounds": 5,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 30,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.12142098291708109,
+            "absolute_error": 0.07999262287393182,
+            "relative_error": 0.42477691266373263,
+            "cosine": 0.9579330851251393,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.07733434584077468,
+                "relative_error": 0.5216673899547045
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.02034070287872971,
+                "relative_error": 0.19070742511862865
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.0021152952582966394,
+                "relative_error": 0.060180122041759876
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.5216673899547045
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k6",
+          "rounds": 6,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 33,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.16334300903334467,
+            "absolute_error": 0.030070058879968633,
+            "relative_error": 0.1596780592477891,
+            "cosine": 0.9954402338485626,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.02964120641293231,
+                "relative_error": 0.1999480388232654
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.005060367914561239,
+                "relative_error": 0.047444266842324896
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.1999480388232654
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k7",
+          "rounds": 7,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 35,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.18270032108806655,
+            "absolute_error": 0.007390892385573826,
+            "relative_error": 0.03924712475451334,
+            "cosine": 0.999664579944439,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.007390892385573826,
+                "relative_error": 0.04985608267970286
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.04985608267970286
+          }
+        },
+        {
+          "cache_equal": true,
+          "mode": "k8",
+          "rounds": 8,
+          "ratios": [],
+          "stop": "fixed",
+          "input_vjps": 36,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.1883167857977644,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 1.0,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        },
+        {
+          "mode": "local_exact",
+          "rounds": 0,
+          "ratios": [],
+          "stop": "local_exact",
+          "input_vjps": 8,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 8,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.1883167857977644,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 1.0,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        },
+        {
+          "mode": "adapt_010",
+          "rounds": 8,
+          "ratios": [
+            0.754539062218978,
+            0.6453333202586418,
+            0.6457755625408621,
+            0.8284828114916345,
+            0.673430861239848,
+            0.348997801833666,
+            0.1468287130939272,
+            0.04734300917138416
+          ],
+          "stop": "threshold",
+          "input_vjps": 36,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.1883167857977644,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 1.0,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        },
+        {
+          "mode": "adapt_003",
+          "rounds": 8,
+          "ratios": [
+            0.754539062218978,
+            0.6453333202586418,
+            0.6457755625408621,
+            0.8284828114916345,
+            0.673430861239848,
+            0.348997801833666,
+            0.1468287130939272,
+            0.04734300917138416
+          ],
+          "stop": "exact_depth",
+          "input_vjps": 36,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 0,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.1883167857977644,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 1.0,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        },
+        {
+          "mode": "hybrid_010",
+          "rounds": 4,
+          "ratios": [
+            0.754539062218978,
+            0.6453333202586418,
+            0.6457755625408621,
+            0.8284828114916345
+          ],
+          "stop": "exact_prefix_fallback",
+          "input_vjps": 30,
+          "parameter_vjps": 9,
+          "head_vjps": 1,
+          "full_bp": 0,
+          "prefix_vjps": 4,
+          "error": {
+            "reference_norm": 0.1883167857977644,
+            "approximate_norm": 0.1883167857977644,
+            "absolute_error": 0.0,
+            "relative_error": 0.0,
+            "cosine": 1.0,
+            "blocks": [
+              {
+                "reference_norm": 0.14824454687016086,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.10665920776853272,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.035149401272878855,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.020289743523468608,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.013476065211742482,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.009315807842699517,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.00856211121906704,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007263145130952119,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.004245309966174953,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              },
+              {
+                "reference_norm": 0.007138006779041559,
+                "absolute_error": 0.0,
+                "relative_error": 0.0
+              }
+            ],
+            "max_block_relative_error": 0.0
+          }
+        }
+      ],
+      "forced_fallback_error": {
+        "reference_norm": 0.1883167857977644,
+        "approximate_norm": 0.1883167857977644,
+        "absolute_error": 0.0,
+        "relative_error": 0.0,
+        "cosine": 1.0,
+        "blocks": [
+          {
+            "reference_norm": 0.14824454687016086,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.10665920776853272,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.035149401272878855,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.020289743523468608,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.013476065211742482,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.009315807842699517,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.00856211121906704,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.007263145130952119,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.004245309966174953,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          },
+          {
+            "reference_norm": 0.007138006779041559,
+            "absolute_error": 0.0,
+            "relative_error": 0.0
+          }
+        ],
+        "max_block_relative_error": 0.0
+      },
+      "weights_unchanged": true
+    }
+  ],
+  "optimizer_updates": 8,
+  "sources": {
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "train_feedback.py": "8de9326fd97061394cf25d4f570a14cbc88ce322d4febb6f75092003d6d65038",
+    "fast_directional.py": "b4ac9b5029955b5b10cd894500e8cc917be144ee136ef3825f924c12cdabc458",
+    "residual_feedback.py": "ea6aeff5bfc9c0afe79158883eb2bdf7edab164176cf44375041539bf20257d4",
+    "adaptive.py": "f37b6d88b24aa31e02f09f92235553616b34bd09887b0661f4d6685d2e308597",
+    "experiment.py": "4a864cac583631cbf14cc3c1e25685f8dcc62c158b74aba550932d73bc2c6205",
+    "preflight.py": "717308f2ecbbe78ae20e9d17282b55eb47caa6c583e57817d087c5723baf4aad"
+  },
+  "scope": "Numerical correctness only; no validation selection or retained training.",
+  "purity": [
+    {
+      "mode": "bp",
+      "exact_weights_optimizer": true
+    },
+    {
+      "mode": "k2",
+      "exact_weights_optimizer": true
+    },
+    {
+      "mode": "adapt_003",
+      "exact_weights_optimizer": true
+    },
+    {
+      "mode": "hybrid_010",
+      "exact_weights_optimizer": true
+    }
+  ],
+  "wall_seconds": 1.5937843720021192
+}

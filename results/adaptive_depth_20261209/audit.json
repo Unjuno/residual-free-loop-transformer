@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "completed": 112,
+  "main_updates": 201600,
+  "final_checkpoints_hash_verified": 112,
+  "unique_initializations_verified": 6,
+  "unique_training_streams_regenerated": 8,
+  "final_metrics_recomputed": 196,
+  "step_stop_records_verified": 201600,
+  "main_counts": {
+    "input_vjps": 4420831,
+    "parameter_vjps": 1684800,
+    "head_vjps": 187200,
+    "full_bp": 14400,
+    "prefix_vjps": 162652
+  },
+  "main_local_vjp_calls": 6292831,
+  "diagnostic_bp_calls": 672,
+  "diagnostic_batch_hashes_regenerated": 48,
+  "snapshot_hashes_recorded": 32,
+  "snapshot_initial_values_verified": 8,
+  "snapshot_final_values_verified": 8,
+  "protocol_sha256": "68c170edd91699373f88b87a41c62bf619858222c369daafaa9e4fe0fdedc449",
+  "audit_source_sha256": "95a54f05800d4e158c74f14cffdc1be117aba4c57ab3aa45f2387830d5231e1e",
+  "test_evaluations": 0,
+  "exact_control_pairs": 16,
+  "exact_control_pairs_bitwise_equal": 16,
+  "limitations": [
+    "No complete optimizer-trajectory replay.",
+    "Intermediate BP snapshots are hashed now; their full earlier trajectories are not replayed.",
+    "Saved gradient-error arithmetic and batch identities checked; pre-update gradients are not independently recomputed from unavailable checkpoints.",
+    "Main counts exclude preflight, frozen diagnostics and isolated timing; separate diagnostic BP counted explicitly.",
+    "No exact or semantic train/evaluation overlap audit."
+  ],
+  "early_threshold_stop_steps_total": 23413,
+  "threshold_at_exact_depth_steps_total": 6871,
+  "exact_gradient_steps_total": 62987
+}

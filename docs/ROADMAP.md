@@ -61,3 +61,8 @@ All128 checkpoints and 180 final validation metrics audited; full raw archive re
 
 ## Path-direction expansion followup
 56 new trainings completed. No adoption. Prioritize actual base direction quality, depth grid and adaptive path-order truncation/error control with BP fallback; compare cheap extra-batch gradient averaging and matched compute, then independent Test after freezing selection. Do not prioritize expensive coefficient searches without cheap-control advantage. All forward graphs retain standard residuals; original 19714-route enumeration unchanged. No ongoing jobs. [Report](../results/path_direction_20261209/REPORT.md).
+
+## 2026-12-09 — adaptive depth followup
+112 runs / 201600 updates completed and audited; no adoption under the combined quality/efficiency rule. Hybrid Mod4 OOD +3.418pp vs BP,6W0L, adjusted interval[-0.734,7.570]; -2pp quality gate passes but frozen CPU gradient cost2.903–3.464xBP fails speed gate. All approximate hybrid updates occur at steps21–278 in these6Mod4seeds (posthoc); Memory has later approximate updates, so that boundary is task-specific.
+Next unimplemented hypothesis: approximate selected gradients only during an initial phase, then switch directly to ordinary BP to remove repeated failed stopping probes. Compare an initial adaptive phase, fixed early k4, the same number of randomized approximate updates, original hybrid, and BP on fresh seeds and matched measured training budgets. Do not reuse the observed278boundary or current validation outcomes as independent confirmation. Lock schedule/candidate before final Test. This study does not change the original19714-route enumeration. All jobs ended; no paidGPU. [Report](../results/adaptive_depth_20261209/REPORT_JA.md).
+
