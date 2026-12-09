@@ -1,0 +1,156 @@
+{
+  "passed": true,
+  "phase": "screen selection audit only; not confirmation",
+  "protocol_sha256": "2d7ac149510157f1b25fdf7cd3cb7e0ceb0976bc80e7cec431a3f92303ed647b",
+  "selection_lock_sha256": "6254147d6c2a694a540679c05869a516bb0e090747463de0f27ee25e0f6f8621",
+  "screen_summary_sha256": "2a2db72f404dcda0c0d7192f5a3e13afbc8bfddffe8fa38a428c14701fc1e9cc",
+  "source_checks": {
+    "analysis/evaluate.py": {
+      "expected": "9e09753c90072efc35bb44f6bf859b7143500fbc4fcc99dd49e7b96a6c8a8c3a",
+      "actual": "9e09753c90072efc35bb44f6bf859b7143500fbc4fcc99dd49e7b96a6c8a8c3a"
+    },
+    "engine.py": {
+      "expected": "da111bd1c20666e4f68710984e8eb48ece23dc806622e14233fdc3777ac8f4c9",
+      "actual": "da111bd1c20666e4f68710984e8eb48ece23dc806622e14233fdc3777ac8f4c9"
+    },
+    "preflight.py": {
+      "expected": "867e7d1f8db820bf2244c15f909888017ada7dec8c318292bb6ef4a19bfffd15",
+      "actual": "867e7d1f8db820bf2244c15f909888017ada7dec8c318292bb6ef4a19bfffd15"
+    },
+    "prior/adaptive.py": {
+      "expected": "f37b6d88b24aa31e02f09f92235553616b34bd09887b0661f4d6685d2e308597",
+      "actual": "f37b6d88b24aa31e02f09f92235553616b34bd09887b0661f4d6685d2e308597"
+    },
+    "prior/experiment.py": {
+      "expected": "4a864cac583631cbf14cc3c1e25685f8dcc62c158b74aba550932d73bc2c6205",
+      "actual": "4a864cac583631cbf14cc3c1e25685f8dcc62c158b74aba550932d73bc2c6205"
+    },
+    "prior/fast_directional.py": {
+      "expected": "b4ac9b5029955b5b10cd894500e8cc917be144ee136ef3825f924c12cdabc458",
+      "actual": "b4ac9b5029955b5b10cd894500e8cc917be144ee136ef3825f924c12cdabc458"
+    },
+    "prior/pilot.py": {
+      "expected": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+      "actual": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48"
+    },
+    "prior/residual_feedback.py": {
+      "expected": "ea6aeff5bfc9c0afe79158883eb2bdf7edab164176cf44375041539bf20257d4",
+      "actual": "ea6aeff5bfc9c0afe79158883eb2bdf7edab164176cf44375041539bf20257d4"
+    },
+    "prior/train_feedback.py": {
+      "expected": "8de9326fd97061394cf25d4f570a14cbc88ce322d4febb6f75092003d6d65038",
+      "actual": "8de9326fd97061394cf25d4f570a14cbc88ce322d4febb6f75092003d6d65038"
+    }
+  },
+  "source_bound_preflight": true,
+  "configurations": 32,
+  "seeds": [
+    2026122700,
+    2026122701,
+    2026122702,
+    2026122703
+  ],
+  "runs": 128,
+  "updates": 230400,
+  "failures": 0,
+  "record_hashes_verified": 128,
+  "final_weights_sha256_verified": 128,
+  "paired_initial_and_training_streams": true,
+  "selection_independently_recomputed_from_integer_counts": {
+    "baseline": "bp_lr050",
+    "backward": "cap_early",
+    "forward": "forward050"
+  },
+  "selected_summaries": {
+    "baseline": {
+      "name": "bp_lr050",
+      "family": "baseline",
+      "id_sum": 4060,
+      "ood_sum": 2633,
+      "id_mean_percent": 99.12109375,
+      "ood_mean_percent": 64.2822265625,
+      "id_counts": [
+        1011,
+        1021,
+        1019,
+        1009
+      ],
+      "ood_counts": [
+        666,
+        740,
+        566,
+        661
+      ]
+    },
+    "backward": {
+      "name": "cap_early",
+      "family": "backward",
+      "id_sum": 4087,
+      "ood_sum": 2746,
+      "id_mean_percent": 99.7802734375,
+      "ood_mean_percent": 67.041015625,
+      "id_counts": [
+        1023,
+        1019,
+        1022,
+        1023
+      ],
+      "ood_counts": [
+        718,
+        695,
+        682,
+        651
+      ]
+    },
+    "forward": {
+      "name": "forward050",
+      "family": "forward",
+      "id_sum": 4054,
+      "ood_sum": 2307,
+      "id_mean_percent": 98.974609375,
+      "ood_mean_percent": 56.3232421875,
+      "id_counts": [
+        1020,
+        1010,
+        1003,
+        1021
+      ],
+      "ood_counts": [
+        629,
+        600,
+        513,
+        565
+      ]
+    }
+  },
+  "eligible_names": {
+    "backward": [
+      "gain000_early",
+      "gain050_early",
+      "gain050_all",
+      "gain075_early",
+      "gain075_all",
+      "gain125_early",
+      "gain125_all",
+      "gain150_early",
+      "gain150_all",
+      "ramp050_early",
+      "ramp050_all",
+      "half_early",
+      "half_all",
+      "rms_half_early",
+      "rms_half_all",
+      "cap_early",
+      "global_early",
+      "global_all"
+    ],
+    "forward": [
+      "forward050",
+      "forward075",
+      "learned_scalar000"
+    ]
+  },
+  "optimizer_updates_by_reviewer": 0,
+  "gradient_evaluations_this_review": 0,
+  "limitations": "No new training or new model evaluation; uses raw final validation counts whose source-bound evaluation was audited by the main pipeline. Confirmation was not read or used for this selection review."
+}

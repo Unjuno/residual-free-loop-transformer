@@ -70,3 +70,9 @@ Next unimplemented hypothesis: approximate selected gradients only during an ini
 
 ## 2026-12-09 — early-only follow-up
 60 conditions and independent Test complete; neither early adaptive nor fixed k4 adopted. Prioritize fixed inexpensive one-pass nonlinear branch-input gradient gain during initial phase; compare ordinary BP, initial fixed k4, layer-norm matched and magnitude/noise controls with fresh seeds and fixed measured budget. Frozen 12-state diagnostic is not training evidence. Do not use current Test for selection; freeze independent confirmation. Original 19,714-route enumeration unchanged. [Report](../results/early_gradient_20261209/REPORT.md). No running jobs.
+
+
+## 2026-12-09 — residual-filter search completed
+32conditions x4seed discovery and frozen3arm x10seed confirmation completed,302400 learning updates,8 preflight updates. Both candidates fail adoption. cap_early has higher mean OOD but lower ID and higher observed CPU cost; superiority interval includes zero. All seeds retained. [Report](../results/residual_filter_20261209/REPORT_JA.md).
+Next priority: public-text benchmark with per-method LR tuning, strong residual baselines, fixed tokens/compute, parameter-count controls and fresh independent evaluation. [The WikiText-103 small-LM plan](../results/residual_filter_20261209/notes/LITERATURE_2026.md) is proposed, not implemented or executed; its custom tokenizer would not directly establish a published perplexity SOTA. Separate stability, known/unseen value patterns and parameter-space update direction. Do not retune on the current Test. No running training; original19714-route protocol unchanged.
+

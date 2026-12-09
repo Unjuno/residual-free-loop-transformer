@@ -1,0 +1,121 @@
+{
+  "draws_regenerated": 691200,
+  "streams": [
+    {
+      "seed": 2026122700,
+      "steps": 1800,
+      "stream": "b37e36867217e1d89e2d0ea2d84708586acee109fadceec93003601d6cb3c051"
+    },
+    {
+      "seed": 2026122701,
+      "steps": 1800,
+      "stream": "e07d09dfe11724d3fdce5f6e682d44cd050de80f373897269cfe65d4490ca506"
+    },
+    {
+      "seed": 2026122702,
+      "steps": 1800,
+      "stream": "f01788270f34402d0524c19ac55fd191207972407ff553cca70b826d5667d6b8"
+    },
+    {
+      "seed": 2026122703,
+      "steps": 1800,
+      "stream": "775c7ba42d4feb7a571559d0cfff84e50d980667d682288891aec6b1366f785a"
+    },
+    {
+      "seed": 2026122800,
+      "steps": 3600,
+      "stream": "4c7cf6b182c8802f0e298851ed344b2329c891e70e85e1bde8187f28c2f5c629"
+    },
+    {
+      "seed": 2026122801,
+      "steps": 3600,
+      "stream": "7928e61de7a82c5432693a2436f1f95de8804d41cbb1165debb574eb4ba31f1a"
+    },
+    {
+      "seed": 2026122802,
+      "steps": 3600,
+      "stream": "27495a48fe2f56904525326d315a1d251090e8a2c7af5e957d7d110da58c70b5"
+    },
+    {
+      "seed": 2026122803,
+      "steps": 3600,
+      "stream": "29bba357ea702744720141e03a923fcf43dc39e7ad4d72c35aec742a771ac4de"
+    },
+    {
+      "seed": 2026122804,
+      "steps": 3600,
+      "stream": "67f5a2b0e85a1a08647139fc2d0645a8ccd853c0fe272d6642741a176c12e437"
+    },
+    {
+      "seed": 2026122805,
+      "steps": 3600,
+      "stream": "3e604961df4ab9ed8a34ce71a0e8c447c0a77294f9d7d51ffe793a6f04de1cb9"
+    },
+    {
+      "seed": 2026122806,
+      "steps": 3600,
+      "stream": "58ecc2ae0ebf06da26f8f60e64a72d3e879d4144137af067387470b9f6e6a9f8"
+    },
+    {
+      "seed": 2026122807,
+      "steps": 3600,
+      "stream": "e039879874f478cd6cdfb3f25bbb0c0f11754eadde8cc692479c6e0d4ed38f8a"
+    },
+    {
+      "seed": 2026122808,
+      "steps": 3600,
+      "stream": "ed6bb705c2c1114d820b33905e1fb8f7c39b958d62ab9202344fc5592c166a0c"
+    },
+    {
+      "seed": 2026122809,
+      "steps": 3600,
+      "stream": "ab9dc323d08b78ad2067a6d97ce1ad39074be2b9e9fd9e570b56be5d81b7010d"
+    }
+  ],
+  "exact_train_eval_overlap": {
+    "validation_id": 0,
+    "validation_ood": 0,
+    "test_id": 0,
+    "test_ood": 0
+  },
+  "exact_eval_pair_overlap": {
+    "validation_id__validation_ood": 0,
+    "validation_id__test_id": 0,
+    "validation_id__test_ood": 0,
+    "validation_ood__test_id": 0,
+    "validation_ood__test_ood": 0,
+    "test_id__test_ood": 0
+  },
+  "eval_unique_ordered": {
+    "validation_id": 1024,
+    "validation_ood": 1024,
+    "test_id": 2048,
+    "test_ood": 2048
+  },
+  "train_unique_value_multisets": 35,
+  "train_unique_multiset_hops": 69,
+  "eval_multiset_train_seen_examples": {
+    "validation_id": 1024,
+    "validation_ood": 505,
+    "test_id": 2048,
+    "test_ood": 965
+  },
+  "eval_multiset_hops_train_seen_examples": {
+    "validation_id": 1024,
+    "validation_ood": 0,
+    "test_id": 2048,
+    "test_ood": 0
+  },
+  "definition": "Multiset is counts of dst values0,1,2,3 across16tokens, ignores token/source ordering; second key adds hops bits. This structural support overlap is not byte leakage and makes no claim of unseen mathematical problem types.",
+  "passed": true,
+  "runs": 158,
+  "screen_runs": 128,
+  "confirm_runs": 30,
+  "training_updates": 302400,
+  "preflight_updates": 8,
+  "weights_sha_verified": 468,
+  "test_models": 61,
+  "test_metrics": 122,
+  "test_lock_sha256": "8b1e39396dc035a899f55accc9e5962699927123ec616cc27c9e80306098d718",
+  "limitations": "No full optimizer trajectory replay; 10 confirmation seeds conditional on common fixed Test; observational process CPU budget; no GPU or real-data benchmark."
+}

@@ -1,0 +1,377 @@
+{
+  "protocol_sha256": "8b1c602e60d3d7e4f6787c101fee921e2fb8c060357ca80c49710266d430dbf5",
+  "posthoc": true,
+  "rows": [
+    {
+      "seed": 2026122800,
+      "name": "bp_lr050",
+      "full_correct": 1553,
+      "seen_correct": 805,
+      "seen_n": 965,
+      "unseen_correct": 748,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122800,
+      "name": "cap_early",
+      "full_correct": 1304,
+      "seen_correct": 772,
+      "seen_n": 965,
+      "unseen_correct": 532,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122800,
+      "name": "forward050",
+      "full_correct": 1550,
+      "seen_correct": 893,
+      "seen_n": 965,
+      "unseen_correct": 657,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122801,
+      "name": "bp_lr050",
+      "full_correct": 1118,
+      "seen_correct": 742,
+      "seen_n": 965,
+      "unseen_correct": 376,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122801,
+      "name": "cap_early",
+      "full_correct": 1589,
+      "seen_correct": 952,
+      "seen_n": 965,
+      "unseen_correct": 637,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122801,
+      "name": "forward050",
+      "full_correct": 762,
+      "seen_correct": 474,
+      "seen_n": 965,
+      "unseen_correct": 288,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122802,
+      "name": "bp_lr050",
+      "full_correct": 1372,
+      "seen_correct": 944,
+      "seen_n": 965,
+      "unseen_correct": 428,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122802,
+      "name": "cap_early",
+      "full_correct": 1541,
+      "seen_correct": 916,
+      "seen_n": 965,
+      "unseen_correct": 625,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122802,
+      "name": "forward050",
+      "full_correct": 1046,
+      "seen_correct": 889,
+      "seen_n": 965,
+      "unseen_correct": 157,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122803,
+      "name": "bp_lr050",
+      "full_correct": 1185,
+      "seen_correct": 933,
+      "seen_n": 965,
+      "unseen_correct": 252,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122803,
+      "name": "cap_early",
+      "full_correct": 1340,
+      "seen_correct": 733,
+      "seen_n": 965,
+      "unseen_correct": 607,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122803,
+      "name": "forward050",
+      "full_correct": 1506,
+      "seen_correct": 954,
+      "seen_n": 965,
+      "unseen_correct": 552,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122804,
+      "name": "bp_lr050",
+      "full_correct": 969,
+      "seen_correct": 753,
+      "seen_n": 965,
+      "unseen_correct": 216,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122804,
+      "name": "cap_early",
+      "full_correct": 1387,
+      "seen_correct": 910,
+      "seen_n": 965,
+      "unseen_correct": 477,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122804,
+      "name": "forward050",
+      "full_correct": 1096,
+      "seen_correct": 912,
+      "seen_n": 965,
+      "unseen_correct": 184,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122805,
+      "name": "bp_lr050",
+      "full_correct": 1398,
+      "seen_correct": 947,
+      "seen_n": 965,
+      "unseen_correct": 451,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122805,
+      "name": "cap_early",
+      "full_correct": 1237,
+      "seen_correct": 910,
+      "seen_n": 965,
+      "unseen_correct": 327,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122805,
+      "name": "forward050",
+      "full_correct": 1292,
+      "seen_correct": 876,
+      "seen_n": 965,
+      "unseen_correct": 416,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122806,
+      "name": "bp_lr050",
+      "full_correct": 718,
+      "seen_correct": 472,
+      "seen_n": 965,
+      "unseen_correct": 246,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122806,
+      "name": "cap_early",
+      "full_correct": 503,
+      "seen_correct": 224,
+      "seen_n": 965,
+      "unseen_correct": 279,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122806,
+      "name": "forward050",
+      "full_correct": 1190,
+      "seen_correct": 834,
+      "seen_n": 965,
+      "unseen_correct": 356,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122807,
+      "name": "bp_lr050",
+      "full_correct": 1213,
+      "seen_correct": 812,
+      "seen_n": 965,
+      "unseen_correct": 401,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122807,
+      "name": "cap_early",
+      "full_correct": 1411,
+      "seen_correct": 771,
+      "seen_n": 965,
+      "unseen_correct": 640,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122807,
+      "name": "forward050",
+      "full_correct": 982,
+      "seen_correct": 737,
+      "seen_n": 965,
+      "unseen_correct": 245,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122808,
+      "name": "bp_lr050",
+      "full_correct": 1076,
+      "seen_correct": 860,
+      "seen_n": 965,
+      "unseen_correct": 216,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122808,
+      "name": "cap_early",
+      "full_correct": 1201,
+      "seen_correct": 824,
+      "seen_n": 965,
+      "unseen_correct": 377,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122808,
+      "name": "forward050",
+      "full_correct": 1130,
+      "seen_correct": 860,
+      "seen_n": 965,
+      "unseen_correct": 270,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122809,
+      "name": "bp_lr050",
+      "full_correct": 1486,
+      "seen_correct": 909,
+      "seen_n": 965,
+      "unseen_correct": 577,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122809,
+      "name": "cap_early",
+      "full_correct": 1284,
+      "seen_correct": 916,
+      "seen_n": 965,
+      "unseen_correct": 368,
+      "unseen_n": 1083
+    },
+    {
+      "seed": 2026122809,
+      "name": "forward050",
+      "full_correct": 1330,
+      "seen_correct": 810,
+      "seen_n": 965,
+      "unseen_correct": 520,
+      "unseen_n": 1083
+    }
+  ],
+  "summary": {
+    "bp_lr050": {
+      "seen": {
+        "mean": 84.73575129533678,
+        "values": [
+          83.41968911917098,
+          76.89119170984456,
+          97.8238341968912,
+          96.6839378238342,
+          78.03108808290155,
+          98.13471502590673,
+          48.9119170984456,
+          84.14507772020725,
+          89.11917098445596,
+          94.19689119170984
+        ]
+      },
+      "unseen": {
+        "mean": 36.11265004616805,
+        "values": [
+          69.067405355494,
+          34.71837488457987,
+          39.51985226223454,
+          23.26869806094183,
+          19.94459833795014,
+          41.64358264081256,
+          22.714681440443215,
+          37.02677746999077,
+          19.94459833795014,
+          53.27793167128347
+        ]
+      }
+    },
+    "cap_early": {
+      "seen": {
+        "mean": 82.15544041450775,
+        "values": [
+          80.0,
+          98.65284974093264,
+          94.92227979274611,
+          75.95854922279793,
+          94.30051813471502,
+          94.30051813471502,
+          23.212435233160623,
+          79.89637305699482,
+          85.38860103626943,
+          94.92227979274611
+        ]
+      },
+      "unseen": {
+        "mean": 44.958448753462605,
+        "values": [
+          49.12280701754386,
+          58.81809787626962,
+          57.71006463527239,
+          56.04801477377654,
+          44.04432132963989,
+          30.193905817174514,
+          25.761772853185594,
+          59.095106186518926,
+          34.81071098799631,
+          33.97968605724839
+        ]
+      }
+    },
+    "forward050": {
+      "seen": {
+        "mean": 85.37823834196891,
+        "values": [
+          92.53886010362694,
+          49.119170984455955,
+          92.12435233160622,
+          98.860103626943,
+          94.50777202072538,
+          90.77720207253886,
+          86.42487046632124,
+          76.37305699481865,
+          89.11917098445596,
+          83.93782383419689
+        ]
+      },
+      "unseen": {
+        "mean": 33.65650969529086,
+        "values": [
+          60.664819944598335,
+          26.592797783933516,
+          14.496768236380424,
+          50.96952908587257,
+          16.989843028624193,
+          38.41181902123731,
+          32.87165281625116,
+          22.62234533702678,
+          24.930747922437675,
+          48.01477377654663
+        ]
+      }
+    }
+  },
+  "models_evaluated": 30,
+  "optimizer_updates": 0,
+  "predictions_sha256": "49f0bd0664cfb82cb27e9a64c74ae68c30b1aa7449aee4f25be959c9ebb2569d"
+}

@@ -1,0 +1,23 @@
+{
+  "posthoc": true,
+  "after_primary_summary_sha256": "2efef77c496205466653502fd5122925f289c58d11f549b9020f86b55544653d",
+  "source_sha256": "e5bfa3f1ec46de875ac7e151d9f0b34d19707ce6b7b2625a51411f6972e0fd33",
+  "names": [
+    "bp_lr050",
+    "cap_early",
+    "forward050"
+  ],
+  "seeds": [
+    2026122800,
+    2026122801,
+    2026122802,
+    2026122803,
+    2026122804,
+    2026122805,
+    2026122806,
+    2026122807,
+    2026122808,
+    2026122809
+  ],
+  "rule": "At most4 nonzero dst values is a value-multiset pattern in training support; >4 is outside training multiset support. Extra hops bits remain OOD in both. Threshold follows train generator, not fitted predictions. Fixed30models, same locked2048 OOD examples, descriptive counts only. No new learning, no candidate selection or adoption changes."
+}

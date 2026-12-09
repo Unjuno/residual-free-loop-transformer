@@ -1,0 +1,1030 @@
+{
+  "rows": [
+    {
+      "name": "cap_early",
+      "family": "backward",
+      "id_mean": 99.7802734375,
+      "ood_mean": 67.041015625,
+      "id_values": [
+        99.90234375,
+        99.51171875,
+        99.8046875,
+        99.90234375
+      ],
+      "ood_values": [
+        70.1171875,
+        67.87109375,
+        66.6015625,
+        63.57421875
+      ],
+      "cpu_median": 15.940721397999962,
+      "cpu_range": [
+        13.846570814999723,
+        20.981462390000075
+      ],
+      "params": 51424,
+      "config": {
+        "name": "cap_early",
+        "family": "backward",
+        "kind": "cap",
+        "schedule": "early",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "bp_lr050",
+      "family": "baseline",
+      "id_mean": 99.12109375,
+      "ood_mean": 64.2822265625,
+      "id_values": [
+        98.73046875,
+        99.70703125,
+        99.51171875,
+        98.53515625
+      ],
+      "ood_values": [
+        65.0390625,
+        72.265625,
+        55.2734375,
+        64.55078125
+      ],
+      "cpu_median": 12.6348931904988,
+      "cpu_range": [
+        12.378803068000252,
+        16.859068652000015
+      ],
+      "params": 51424,
+      "config": {
+        "name": "bp_lr050",
+        "family": "baseline",
+        "kind": "bp",
+        "schedule": "all",
+        "gain": 1.0,
+        "lr": 0.0005
+      }
+    },
+    {
+      "name": "ramp050_all",
+      "family": "backward",
+      "id_mean": 99.4140625,
+      "ood_mean": 63.8671875,
+      "id_values": [
+        100.0,
+        99.70703125,
+        99.90234375,
+        98.046875
+      ],
+      "ood_values": [
+        61.1328125,
+        64.94140625,
+        64.55078125,
+        64.84375
+      ],
+      "cpu_median": 16.140761249500255,
+      "cpu_range": [
+        12.379859749000218,
+        22.06507726399974
+      ],
+      "params": 51424,
+      "config": {
+        "name": "ramp050_all",
+        "family": "backward",
+        "kind": "ramp",
+        "schedule": "all",
+        "gain": 0.5,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "gain050_early",
+      "family": "backward",
+      "id_mean": 99.0966796875,
+      "ood_mean": 63.623046875,
+      "id_values": [
+        99.90234375,
+        99.90234375,
+        99.0234375,
+        97.55859375
+      ],
+      "ood_values": [
+        62.109375,
+        68.9453125,
+        62.20703125,
+        61.23046875
+      ],
+      "cpu_median": 15.680521674500156,
+      "cpu_range": [
+        12.811316940002257,
+        19.983819105999828
+      ],
+      "params": 51424,
+      "config": {
+        "name": "gain050_early",
+        "family": "backward",
+        "kind": "scalar",
+        "schedule": "early",
+        "gain": 0.5,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "rms_half_early",
+      "family": "backward",
+      "id_mean": 99.21875,
+      "ood_mean": 63.3056640625,
+      "id_values": [
+        98.2421875,
+        99.90234375,
+        100.0,
+        98.73046875
+      ],
+      "ood_values": [
+        65.91796875,
+        76.26953125,
+        60.546875,
+        50.48828125
+      ],
+      "cpu_median": 17.559858098500186,
+      "cpu_range": [
+        14.3691227059997,
+        20.240694622999115
+      ],
+      "params": 51424,
+      "config": {
+        "name": "rms_half_early",
+        "family": "backward",
+        "kind": "rms_half",
+        "schedule": "early",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "gain125_all",
+      "family": "backward",
+      "id_mean": 98.73046875,
+      "ood_mean": 62.5732421875,
+      "id_values": [
+        99.4140625,
+        96.38671875,
+        99.609375,
+        99.51171875
+      ],
+      "ood_values": [
+        65.625,
+        58.10546875,
+        66.30859375,
+        60.25390625
+      ],
+      "cpu_median": 14.601884577001357,
+      "cpu_range": [
+        12.847917442000009,
+        21.731938448998108
+      ],
+      "params": 51424,
+      "config": {
+        "name": "gain125_all",
+        "family": "backward",
+        "kind": "scalar",
+        "schedule": "all",
+        "gain": 1.25,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "global_all",
+      "family": "backward",
+      "id_mean": 99.3408203125,
+      "ood_mean": 60.64453125,
+      "id_values": [
+        99.4140625,
+        99.4140625,
+        99.70703125,
+        98.828125
+      ],
+      "ood_values": [
+        57.2265625,
+        71.484375,
+        56.73828125,
+        57.12890625
+      ],
+      "cpu_median": 17.262783860499958,
+      "cpu_range": [
+        14.666830363001338,
+        18.64533619899936
+      ],
+      "params": 51424,
+      "config": {
+        "name": "global_all",
+        "family": "backward",
+        "kind": "global",
+        "schedule": "all",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "half_all",
+      "family": "backward",
+      "id_mean": 98.14453125,
+      "ood_mean": 60.4736328125,
+      "id_values": [
+        95.703125,
+        97.4609375,
+        99.609375,
+        99.8046875
+      ],
+      "ood_values": [
+        42.7734375,
+        58.88671875,
+        58.7890625,
+        81.4453125
+      ],
+      "cpu_median": 14.737414298999369,
+      "cpu_range": [
+        12.781248758999936,
+        20.110250802998337
+      ],
+      "params": 51424,
+      "config": {
+        "name": "half_all",
+        "family": "backward",
+        "kind": "half",
+        "schedule": "all",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "rms_half_all",
+      "family": "backward",
+      "id_mean": 99.072265625,
+      "ood_mean": 60.4248046875,
+      "id_values": [
+        97.65625,
+        99.51171875,
+        99.609375,
+        99.51171875
+      ],
+      "ood_values": [
+        59.1796875,
+        61.62109375,
+        60.05859375,
+        60.83984375
+      ],
+      "cpu_median": 21.05844317549969,
+      "cpu_range": [
+        13.24306151300027,
+        21.58785281099881
+      ],
+      "params": 51424,
+      "config": {
+        "name": "rms_half_all",
+        "family": "backward",
+        "kind": "rms_half",
+        "schedule": "all",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "gain125_early",
+      "family": "backward",
+      "id_mean": 98.974609375,
+      "ood_mean": 60.302734375,
+      "id_values": [
+        97.36328125,
+        99.21875,
+        99.609375,
+        99.70703125
+      ],
+      "ood_values": [
+        63.76953125,
+        61.328125,
+        59.27734375,
+        56.8359375
+      ],
+      "cpu_median": 15.65246508250069,
+      "cpu_range": [
+        12.534260657999653,
+        20.01544784599986
+      ],
+      "params": 51424,
+      "config": {
+        "name": "gain125_early",
+        "family": "backward",
+        "kind": "scalar",
+        "schedule": "early",
+        "gain": 1.25,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "global_early",
+      "family": "backward",
+      "id_mean": 98.92578125,
+      "ood_mean": 59.3505859375,
+      "id_values": [
+        98.33984375,
+        99.0234375,
+        99.609375,
+        98.73046875
+      ],
+      "ood_values": [
+        56.34765625,
+        61.328125,
+        64.55078125,
+        55.17578125
+      ],
+      "cpu_median": 13.153465438500024,
+      "cpu_range": [
+        12.891797704000169,
+        19.557105042000785
+      ],
+      "params": 51424,
+      "config": {
+        "name": "global_early",
+        "family": "backward",
+        "kind": "global",
+        "schedule": "early",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "gain150_early",
+      "family": "backward",
+      "id_mean": 98.4619140625,
+      "ood_mean": 58.1298828125,
+      "id_values": [
+        96.97265625,
+        97.8515625,
+        99.609375,
+        99.4140625
+      ],
+      "ood_values": [
+        55.46875,
+        59.86328125,
+        58.88671875,
+        58.30078125
+      ],
+      "cpu_median": 12.683131010500793,
+      "cpu_range": [
+        12.277813435999917,
+        12.801369010000101
+      ],
+      "params": 51424,
+      "config": {
+        "name": "gain150_early",
+        "family": "backward",
+        "kind": "scalar",
+        "schedule": "early",
+        "gain": 1.5,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "early_k4",
+      "family": "reference",
+      "id_mean": 98.974609375,
+      "ood_mean": 57.080078125,
+      "id_values": [
+        99.70703125,
+        99.70703125,
+        99.0234375,
+        97.4609375
+      ],
+      "ood_values": [
+        65.33203125,
+        55.17578125,
+        52.9296875,
+        54.8828125
+      ],
+      "cpu_median": 24.186088218999714,
+      "cpu_range": [
+        17.761996809000436,
+        25.24858339800079
+      ],
+      "params": 51424,
+      "config": {
+        "name": "early_k4",
+        "family": "reference",
+        "kind": "k4",
+        "schedule": "early",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "ramp050_early",
+      "family": "backward",
+      "id_mean": 98.8525390625,
+      "ood_mean": 57.080078125,
+      "id_values": [
+        98.73046875,
+        98.92578125,
+        99.70703125,
+        98.046875
+      ],
+      "ood_values": [
+        53.41796875,
+        57.91015625,
+        55.2734375,
+        61.71875
+      ],
+      "cpu_median": 14.975072146500676,
+      "cpu_range": [
+        13.039353651000766,
+        20.07320460599982
+      ],
+      "params": 51424,
+      "config": {
+        "name": "ramp050_early",
+        "family": "backward",
+        "kind": "ramp",
+        "schedule": "early",
+        "gain": 0.5,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "gain150_all",
+      "family": "backward",
+      "id_mean": 97.802734375,
+      "ood_mean": 57.03125,
+      "id_values": [
+        99.4140625,
+        97.16796875,
+        99.51171875,
+        95.1171875
+      ],
+      "ood_values": [
+        54.58984375,
+        58.7890625,
+        57.12890625,
+        57.6171875
+      ],
+      "cpu_median": 14.112101993000266,
+      "cpu_range": [
+        13.062936785999597,
+        17.619125825000722
+      ],
+      "params": 51424,
+      "config": {
+        "name": "gain150_all",
+        "family": "backward",
+        "kind": "scalar",
+        "schedule": "all",
+        "gain": 1.5,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "bp_lr200",
+      "family": "baseline",
+      "id_mean": 98.33984375,
+      "ood_mean": 57.0068359375,
+      "id_values": [
+        99.12109375,
+        95.8984375,
+        98.53515625,
+        99.8046875
+      ],
+      "ood_values": [
+        53.41796875,
+        54.296875,
+        56.34765625,
+        63.96484375
+      ],
+      "cpu_median": 16.42828678049986,
+      "cpu_range": [
+        12.068218630000118,
+        20.019266620999872
+      ],
+      "params": 51424,
+      "config": {
+        "name": "bp_lr200",
+        "family": "baseline",
+        "kind": "bp",
+        "schedule": "all",
+        "gain": 1.0,
+        "lr": 0.002
+      }
+    },
+    {
+      "name": "forward050",
+      "family": "forward",
+      "id_mean": 98.974609375,
+      "ood_mean": 56.3232421875,
+      "id_values": [
+        99.609375,
+        98.6328125,
+        97.94921875,
+        99.70703125
+      ],
+      "ood_values": [
+        61.42578125,
+        58.59375,
+        50.09765625,
+        55.17578125
+      ],
+      "cpu_median": 14.85665520200024,
+      "cpu_range": [
+        14.197053651000175,
+        17.82067796600029
+      ],
+      "params": 51424,
+      "config": {
+        "name": "forward050",
+        "family": "forward",
+        "kind": "forward_fixed",
+        "schedule": "all",
+        "gain": 0.5,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "gain000_early",
+      "family": "backward",
+      "id_mean": 98.5107421875,
+      "ood_mean": 56.25,
+      "id_values": [
+        97.0703125,
+        97.55859375,
+        99.609375,
+        99.8046875
+      ],
+      "ood_values": [
+        63.0859375,
+        44.62890625,
+        60.3515625,
+        56.93359375
+      ],
+      "cpu_median": 13.420980944500123,
+      "cpu_range": [
+        12.10170745899984,
+        13.81394525200011
+      ],
+      "params": 51424,
+      "config": {
+        "name": "gain000_early",
+        "family": "backward",
+        "kind": "scalar",
+        "schedule": "early",
+        "gain": 0.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "forward075",
+      "family": "forward",
+      "id_mean": 99.21875,
+      "ood_mean": 55.7861328125,
+      "id_values": [
+        98.53515625,
+        99.21875,
+        99.21875,
+        99.90234375
+      ],
+      "ood_values": [
+        54.58984375,
+        59.375,
+        55.2734375,
+        53.90625
+      ],
+      "cpu_median": 14.746919102000334,
+      "cpu_range": [
+        11.628654113999993,
+        17.96690953300049
+      ],
+      "params": 51424,
+      "config": {
+        "name": "forward075",
+        "family": "forward",
+        "kind": "forward_fixed",
+        "schedule": "all",
+        "gain": 0.75,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "gain050_all",
+      "family": "backward",
+      "id_mean": 98.486328125,
+      "ood_mean": 55.712890625,
+      "id_values": [
+        99.609375,
+        96.09375,
+        98.92578125,
+        99.31640625
+      ],
+      "ood_values": [
+        56.25,
+        42.48046875,
+        61.23046875,
+        62.890625
+      ],
+      "cpu_median": 20.084975639500115,
+      "cpu_range": [
+        18.80476587400041,
+        20.62673902000091
+      ],
+      "params": 51424,
+      "config": {
+        "name": "gain050_all",
+        "family": "backward",
+        "kind": "scalar",
+        "schedule": "all",
+        "gain": 0.5,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "gain075_early",
+      "family": "backward",
+      "id_mean": 99.3896484375,
+      "ood_mean": 54.8095703125,
+      "id_values": [
+        98.73046875,
+        99.70703125,
+        99.12109375,
+        100.0
+      ],
+      "ood_values": [
+        60.25390625,
+        43.26171875,
+        57.51953125,
+        58.203125
+      ],
+      "cpu_median": 12.616999341000394,
+      "cpu_range": [
+        12.440219385998773,
+        14.817816556000082
+      ],
+      "params": 51424,
+      "config": {
+        "name": "gain075_early",
+        "family": "backward",
+        "kind": "scalar",
+        "schedule": "early",
+        "gain": 0.75,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "gain075_all",
+      "family": "backward",
+      "id_mean": 99.169921875,
+      "ood_mean": 54.6142578125,
+      "id_values": [
+        99.0234375,
+        99.4140625,
+        98.33984375,
+        99.90234375
+      ],
+      "ood_values": [
+        61.5234375,
+        34.5703125,
+        60.64453125,
+        61.71875
+      ],
+      "cpu_median": 13.843810151499717,
+      "cpu_range": [
+        13.13718247799963,
+        18.682329265000675
+      ],
+      "params": 51424,
+      "config": {
+        "name": "gain075_all",
+        "family": "backward",
+        "kind": "scalar",
+        "schedule": "all",
+        "gain": 0.75,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "bp_lr100",
+      "family": "baseline",
+      "id_mean": 99.0478515625,
+      "ood_mean": 53.662109375,
+      "id_values": [
+        98.828125,
+        99.70703125,
+        98.4375,
+        99.21875
+      ],
+      "ood_values": [
+        48.73046875,
+        59.765625,
+        50.9765625,
+        55.17578125
+      ],
+      "cpu_median": 13.034570587000246,
+      "cpu_range": [
+        12.57635236600089,
+        14.519680713999435
+      ],
+      "params": 51424,
+      "config": {
+        "name": "bp_lr100",
+        "family": "baseline",
+        "kind": "bp",
+        "schedule": "all",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "learned_scalar000",
+      "family": "forward",
+      "id_mean": 98.388671875,
+      "ood_mean": 53.22265625,
+      "id_values": [
+        98.53515625,
+        99.21875,
+        98.92578125,
+        96.875
+      ],
+      "ood_values": [
+        40.52734375,
+        56.93359375,
+        64.84375,
+        50.5859375
+      ],
+      "cpu_median": 17.59121882449999,
+      "cpu_range": [
+        12.700298542000155,
+        20.640413069998772
+      ],
+      "params": 51432,
+      "config": {
+        "name": "learned_scalar000",
+        "family": "forward",
+        "kind": "learned_scalar",
+        "schedule": "all",
+        "gain": 0.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "half_early",
+      "family": "backward",
+      "id_mean": 98.4130859375,
+      "ood_mean": 52.9296875,
+      "id_values": [
+        99.12109375,
+        99.4140625,
+        99.90234375,
+        95.21484375
+      ],
+      "ood_values": [
+        43.84765625,
+        58.3984375,
+        58.30078125,
+        51.171875
+      ],
+      "cpu_median": 16.268895866499925,
+      "cpu_range": [
+        14.073142007000342,
+        20.824358628999335
+      ],
+      "params": 51424,
+      "config": {
+        "name": "half_early",
+        "family": "backward",
+        "kind": "half",
+        "schedule": "early",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "learned_diag010",
+      "family": "forward",
+      "id_mean": 97.0703125,
+      "ood_mean": 51.7578125,
+      "id_values": [
+        99.8046875,
+        96.38671875,
+        96.875,
+        95.21484375
+      ],
+      "ood_values": [
+        43.84765625,
+        45.703125,
+        55.56640625,
+        61.9140625
+      ],
+      "cpu_median": 14.096123918499785,
+      "cpu_range": [
+        12.763280483999637,
+        15.441979931999725
+      ],
+      "params": 51680,
+      "config": {
+        "name": "learned_diag010",
+        "family": "forward",
+        "kind": "learned_diag",
+        "schedule": "all",
+        "gain": 0.1,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "cap_all",
+      "family": "backward",
+      "id_mean": 96.8505859375,
+      "ood_mean": 50.48828125,
+      "id_values": [
+        95.3125,
+        98.92578125,
+        95.60546875,
+        97.55859375
+      ],
+      "ood_values": [
+        53.7109375,
+        53.90625,
+        45.41015625,
+        48.92578125
+      ],
+      "cpu_median": 18.340244513000112,
+      "cpu_range": [
+        13.499180788000018,
+        21.442241668998946
+      ],
+      "params": 51424,
+      "config": {
+        "name": "cap_all",
+        "family": "backward",
+        "kind": "cap",
+        "schedule": "all",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "conflict_all",
+      "family": "backward",
+      "id_mean": 96.0693359375,
+      "ood_mean": 42.724609375,
+      "id_values": [
+        98.73046875,
+        99.51171875,
+        96.19140625,
+        89.84375
+      ],
+      "ood_values": [
+        32.6171875,
+        50.87890625,
+        49.51171875,
+        37.890625
+      ],
+      "cpu_median": 13.796581320499357,
+      "cpu_range": [
+        13.505788946998905,
+        15.385486972000336
+      ],
+      "params": 51424,
+      "config": {
+        "name": "conflict_all",
+        "family": "backward",
+        "kind": "conflict",
+        "schedule": "all",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "conflict_early",
+      "family": "backward",
+      "id_mean": 94.091796875,
+      "ood_mean": 42.3583984375,
+      "id_values": [
+        98.92578125,
+        87.6953125,
+        95.80078125,
+        93.9453125
+      ],
+      "ood_values": [
+        34.1796875,
+        40.72265625,
+        48.828125,
+        45.703125
+      ],
+      "cpu_median": 13.416825823000039,
+      "cpu_range": [
+        12.079066398000151,
+        15.278677709999926
+      ],
+      "params": 51424,
+      "config": {
+        "name": "conflict_early",
+        "family": "backward",
+        "kind": "conflict",
+        "schedule": "early",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "align_half_early",
+      "family": "backward",
+      "id_mean": 69.9462890625,
+      "ood_mean": 30.2490234375,
+      "id_values": [
+        70.8984375,
+        65.52734375,
+        76.953125,
+        66.40625
+      ],
+      "ood_values": [
+        32.8125,
+        29.98046875,
+        30.76171875,
+        27.44140625
+      ],
+      "cpu_median": 13.840028451999942,
+      "cpu_range": [
+        13.238293713001667,
+        20.471647236999615
+      ],
+      "params": 51424,
+      "config": {
+        "name": "align_half_early",
+        "family": "backward",
+        "kind": "align_half",
+        "schedule": "early",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "gain000_all",
+      "family": "backward",
+      "id_mean": 66.69921875,
+      "ood_mean": 29.19921875,
+      "id_values": [
+        65.0390625,
+        68.9453125,
+        65.33203125,
+        67.48046875
+      ],
+      "ood_values": [
+        29.1015625,
+        31.34765625,
+        27.83203125,
+        28.515625
+      ],
+      "cpu_median": 17.480980103500826,
+      "cpu_range": [
+        13.104748199000937,
+        18.24750806199947
+      ],
+      "params": 51424,
+      "config": {
+        "name": "gain000_all",
+        "family": "backward",
+        "kind": "scalar",
+        "schedule": "all",
+        "gain": 0.0,
+        "lr": 0.001
+      }
+    },
+    {
+      "name": "align_half_all",
+      "family": "backward",
+      "id_mean": 43.359375,
+      "ood_mean": 26.46484375,
+      "id_values": [
+        41.6015625,
+        55.76171875,
+        30.859375,
+        45.21484375
+      ],
+      "ood_values": [
+        25.390625,
+        28.125,
+        25.9765625,
+        26.3671875
+      ],
+      "cpu_median": 17.047693484499433,
+      "cpu_range": [
+        16.123138858999596,
+        17.723683156999982
+      ],
+      "params": 51424,
+      "config": {
+        "name": "align_half_all",
+        "family": "backward",
+        "kind": "align_half",
+        "schedule": "all",
+        "gain": 1.0,
+        "lr": 0.001
+      }
+    }
+  ],
+  "weights_verified": 128,
+  "metrics_recomputed": 256
+}

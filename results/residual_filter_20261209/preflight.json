@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "endpoint_checks": [
+    {
+      "seed": 2026122790,
+      "endpoint": 0.0,
+      "gradient_relative_error": 0.0
+    },
+    {
+      "seed": 2026122790,
+      "endpoint": 1.0,
+      "gradient_relative_error": 0.0
+    },
+    {
+      "seed": 2026122790,
+      "optimizer_endpoint_equal": true
+    },
+    {
+      "seed": 2026122791,
+      "endpoint": 0.0,
+      "gradient_relative_error": 0.0
+    },
+    {
+      "seed": 2026122791,
+      "endpoint": 1.0,
+      "gradient_relative_error": 0.0
+    },
+    {
+      "seed": 2026122791,
+      "optimizer_endpoint_equal": true
+    }
+  ],
+  "analytic_cases": [
+    {
+      "gamma": 0.0,
+      "max_absolute_error": 0.0
+    },
+    {
+      "gamma": 0.5,
+      "max_absolute_error": 2.220446049250313e-16
+    },
+    {
+      "gamma": 1.0,
+      "max_absolute_error": 1.1102230246251565e-16
+    },
+    {
+      "gamma": 1.5,
+      "max_absolute_error": 5.551115123125783e-17
+    }
+  ],
+  "configs_same_base_initial": 32,
+  "identity_forward_cases": 168,
+  "optimizer_updates": 4,
+  "filter_cases": [
+    "conflict_projection",
+    "cap_norm",
+    "zero_safe",
+    "top16",
+    "conflict_can_reverse_descent",
+    "global_lag",
+    "zero_forward_gate"
+  ],
+  "source_sha256": "867e7d1f8db820bf2244c15f909888017ada7dec8c318292bb6ef4a19bfffd15",
+  "sources": {
+    "analysis/evaluate.py": "9e09753c90072efc35bb44f6bf859b7143500fbc4fcc99dd49e7b96a6c8a8c3a",
+    "engine.py": "da111bd1c20666e4f68710984e8eb48ece23dc806622e14233fdc3777ac8f4c9",
+    "preflight.py": "867e7d1f8db820bf2244c15f909888017ada7dec8c318292bb6ef4a19bfffd15",
+    "prior/adaptive.py": "f37b6d88b24aa31e02f09f92235553616b34bd09887b0661f4d6685d2e308597",
+    "prior/experiment.py": "4a864cac583631cbf14cc3c1e25685f8dcc62c158b74aba550932d73bc2c6205",
+    "prior/fast_directional.py": "b4ac9b5029955b5b10cd894500e8cc917be144ee136ef3825f924c12cdabc458",
+    "prior/pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "prior/residual_feedback.py": "ea6aeff5bfc9c0afe79158883eb2bdf7edab164176cf44375041539bf20257d4",
+    "prior/train_feedback.py": "8de9326fd97061394cf25d4f570a14cbc88ce322d4febb6f75092003d6d65038"
+  },
+  "total_optimizer_updates": 8
+}

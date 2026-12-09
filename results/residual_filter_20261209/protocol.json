@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "date_jst": "2026-12-09",
+  "base_commit": "67f6527f8f9d8f5ef8ce20fb83ec44b56da715b0",
+  "configurations": {
+    "bp_lr050": {
+      "name": "bp_lr050",
+      "family": "baseline",
+      "kind": "bp",
+      "schedule": "all",
+      "gain": 1.0,
+      "lr": 0.0005
+    },
+    "bp_lr100": {
+      "name": "bp_lr100",
+      "family": "baseline",
+      "kind": "bp",
+      "schedule": "all",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "bp_lr200": {
+      "name": "bp_lr200",
+      "family": "baseline",
+      "kind": "bp",
+      "schedule": "all",
+      "gain": 1.0,
+      "lr": 0.002
+    },
+    "gain000_early": {
+      "name": "gain000_early",
+      "family": "backward",
+      "kind": "scalar",
+      "schedule": "early",
+      "gain": 0.0,
+      "lr": 0.001
+    },
+    "gain000_all": {
+      "name": "gain000_all",
+      "family": "backward",
+      "kind": "scalar",
+      "schedule": "all",
+      "gain": 0.0,
+      "lr": 0.001
+    },
+    "gain050_early": {
+      "name": "gain050_early",
+      "family": "backward",
+      "kind": "scalar",
+      "schedule": "early",
+      "gain": 0.5,
+      "lr": 0.001
+    },
+    "gain050_all": {
+      "name": "gain050_all",
+      "family": "backward",
+      "kind": "scalar",
+      "schedule": "all",
+      "gain": 0.5,
+      "lr": 0.001
+    },
+    "gain075_early": {
+      "name": "gain075_early",
+      "family": "backward",
+      "kind": "scalar",
+      "schedule": "early",
+      "gain": 0.75,
+      "lr": 0.001
+    },
+    "gain075_all": {
+      "name": "gain075_all",
+      "family": "backward",
+      "kind": "scalar",
+      "schedule": "all",
+      "gain": 0.75,
+      "lr": 0.001
+    },
+    "gain125_early": {
+      "name": "gain125_early",
+      "family": "backward",
+      "kind": "scalar",
+      "schedule": "early",
+      "gain": 1.25,
+      "lr": 0.001
+    },
+    "gain125_all": {
+      "name": "gain125_all",
+      "family": "backward",
+      "kind": "scalar",
+      "schedule": "all",
+      "gain": 1.25,
+      "lr": 0.001
+    },
+    "gain150_early": {
+      "name": "gain150_early",
+      "family": "backward",
+      "kind": "scalar",
+      "schedule": "early",
+      "gain": 1.5,
+      "lr": 0.001
+    },
+    "gain150_all": {
+      "name": "gain150_all",
+      "family": "backward",
+      "kind": "scalar",
+      "schedule": "all",
+      "gain": 1.5,
+      "lr": 0.001
+    },
+    "ramp050_early": {
+      "name": "ramp050_early",
+      "family": "backward",
+      "kind": "ramp",
+      "schedule": "early",
+      "gain": 0.5,
+      "lr": 0.001
+    },
+    "ramp050_all": {
+      "name": "ramp050_all",
+      "family": "backward",
+      "kind": "ramp",
+      "schedule": "all",
+      "gain": 0.5,
+      "lr": 0.001
+    },
+    "half_early": {
+      "name": "half_early",
+      "family": "backward",
+      "kind": "half",
+      "schedule": "early",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "half_all": {
+      "name": "half_all",
+      "family": "backward",
+      "kind": "half",
+      "schedule": "all",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "rms_half_early": {
+      "name": "rms_half_early",
+      "family": "backward",
+      "kind": "rms_half",
+      "schedule": "early",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "rms_half_all": {
+      "name": "rms_half_all",
+      "family": "backward",
+      "kind": "rms_half",
+      "schedule": "all",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "align_half_early": {
+      "name": "align_half_early",
+      "family": "backward",
+      "kind": "align_half",
+      "schedule": "early",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "align_half_all": {
+      "name": "align_half_all",
+      "family": "backward",
+      "kind": "align_half",
+      "schedule": "all",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "conflict_early": {
+      "name": "conflict_early",
+      "family": "backward",
+      "kind": "conflict",
+      "schedule": "early",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "conflict_all": {
+      "name": "conflict_all",
+      "family": "backward",
+      "kind": "conflict",
+      "schedule": "all",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "cap_early": {
+      "name": "cap_early",
+      "family": "backward",
+      "kind": "cap",
+      "schedule": "early",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "cap_all": {
+      "name": "cap_all",
+      "family": "backward",
+      "kind": "cap",
+      "schedule": "all",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "global_early": {
+      "name": "global_early",
+      "family": "backward",
+      "kind": "global",
+      "schedule": "early",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "global_all": {
+      "name": "global_all",
+      "family": "backward",
+      "kind": "global",
+      "schedule": "all",
+      "gain": 1.0,
+      "lr": 0.001
+    },
+    "forward050": {
+      "name": "forward050",
+      "family": "forward",
+      "kind": "forward_fixed",
+      "schedule": "all",
+      "gain": 0.5,
+      "lr": 0.001
+    },
+    "forward075": {
+      "name": "forward075",
+      "family": "forward",
+      "kind": "forward_fixed",
+      "schedule": "all",
+      "gain": 0.75,
+      "lr": 0.001
+    },
+    "learned_scalar000": {
+      "name": "learned_scalar000",
+      "family": "forward",
+      "kind": "learned_scalar",
+      "schedule": "all",
+      "gain": 0.0,
+      "lr": 0.001
+    },
+    "learned_diag010": {
+      "name": "learned_diag010",
+      "family": "forward",
+      "kind": "learned_diag",
+      "schedule": "all",
+      "gain": 0.1,
+      "lr": 0.001
+    },
+    "early_k4": {
+      "name": "early_k4",
+      "family": "reference",
+      "kind": "k4",
+      "schedule": "early",
+      "gain": 1.0,
+      "lr": 0.001
+    }
+  },
+  "screen_seeds": [
+    2026122700,
+    2026122701,
+    2026122702,
+    2026122703
+  ],
+  "confirm_seeds": [
+    2026122800,
+    2026122801,
+    2026122802,
+    2026122803,
+    2026122804,
+    2026122805,
+    2026122806,
+    2026122807,
+    2026122808,
+    2026122809
+  ],
+  "steps": 1800,
+  "cutoff": 300,
+  "bp_extension": 3600,
+  "batch": 16,
+  "validation": [
+    2026122710,
+    2026122711,
+    1024
+  ],
+  "test": [
+    2026122812,
+    2026122813,
+    2048
+  ],
+  "model": "A ordinary residual, 8 untied pre-LN sublayers, width32, 4 heads, 17 tokens; 51424 base parameters, learned scalar +8 or diagonal +256",
+  "optimizer": "AdamW lr by config, wd=.01, global clip1, warmup30, foreach=False; no resets; learned gates also have weight decay",
+  "data": "Same seed -> same initial base parameters and ordered train stream, RNG700000+seed; synthetic Mod4 active slots1..4 train/ID and5..7 OOD; 16 logits, targets0..3",
+  "filters": "Branch-input gradients only. Scalar early/all; ramp .5 atstep1 to1 at300/1800. Fixed16of32 perlayer masks, independent RNG[seed,27100,layer]; RMS-half times sqrt2. Alignment half selects16 largest elementwise branch*skip products, stable ties. Conflict removes negative projection onto skip pertoken. Cap branch L2 norm to skip L2 norm pertoken. Global raw branch/skip Frobenius ratio eachlayer, EMA .95, startones, nextstep gain geomean(EMA)/EMA clipped[.5,1.5]. Learned forward gates retain pre-LN, inspired controls not exact ReZero/LayerScale reproductions. No filter implies descent.",
+  "selection": "Screen32configs x4seeds, finalValidation only. Tune BP among3LR eligible when meanID >= defaultBP(.001)meanID-2pp; choose largest meanOOD, thenID, thenname. Separately choose one backward and one forward winner. Prefer candidates with meanID >= tunedBPmeanID-2pp; if none eligible retain strongest and flag. Rank by meanOOD, thenID, thenname. k4 is descriptive reference only. Freeze names and checkpoints before fresh10seed confirmation. No changes after confirmation/Test.",
+  "timing": "Training process_time primary/perf_counter secondary; include zero_grad,data/sample/hash,forward,gradient,filter/controller,clip,AdamW; exclude setup,validation,record append/checkpointIO. All jobs shuffled by RNG27199(screen)/28199(confirm), 4workers1thread, hardware clock uncontrolled. Baseline checkpoints500..3600 every100. Freeze both largest BP checkpointCPU<=candidate1800CPU and smallest BP checkpointCPU>=candidate1800CPU, only when candidate is within range. Primary uses conservative ceiling (BP receives at least candidate CPUtime); floor descriptive. This is observational CPU-budget comparison, not exact equal-time/isolated wall-clock throughput.",
+  "inference": "Six primary two-sided paired t intervals, Bonferroni family95% (t df9 at1-.05/12) when10pairs: backward/forward each equal-updateOOD, equal-updateID, ceiling-budgetOOD. Conditional on fixedTestsets. Adoption per candidate requires meanEQ-OODgain>2pp, lowerEQ-OOD>0, lowerEQ-ID>-2pp, all10budget matches and lowerCeilingOOD>0, medianpairedCPUratio<=1.10. Failure to meet gates means not adopted, not universal ineffectiveness. BudgetID/floor contrasts descriptive. Exact ordered overlap and task-invariant multiset overlap audited.",
+  "stopping": "All128screen runs and30confirmation runs fixed; no performance stopping, no seed removal. Nonfinite/exception preserved and aborts stage; any corrected rerun uses new lock. All test generated after training and model/time-match locks. No GPU claim or public benchmark SOTA.",
+  "sources": {
+    "analysis/evaluate.py": "9e09753c90072efc35bb44f6bf859b7143500fbc4fcc99dd49e7b96a6c8a8c3a",
+    "engine.py": "da111bd1c20666e4f68710984e8eb48ece23dc806622e14233fdc3777ac8f4c9",
+    "preflight.py": "867e7d1f8db820bf2244c15f909888017ada7dec8c318292bb6ef4a19bfffd15",
+    "prior/adaptive.py": "f37b6d88b24aa31e02f09f92235553616b34bd09887b0661f4d6685d2e308597",
+    "prior/experiment.py": "4a864cac583631cbf14cc3c1e25685f8dcc62c158b74aba550932d73bc2c6205",
+    "prior/fast_directional.py": "b4ac9b5029955b5b10cd894500e8cc917be144ee136ef3825f924c12cdabc458",
+    "prior/pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "prior/residual_feedback.py": "ea6aeff5bfc9c0afe79158883eb2bdf7edab164176cf44375041539bf20257d4",
+    "prior/train_feedback.py": "8de9326fd97061394cf25d4f570a14cbc88ce322d4febb6f75092003d6d65038"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "cpu": "model name\t: INTEL(R) XEON(R) PLATINUM 8573C",
+    "visible_cpus": 9,
+    "cpu_quota": "not exposed",
+    "memory_quota": "not exposed",
+    "clock": "not fixed or measured",
+    "workers": 4,
+    "threads": 1,
+    "backend": "CPU FP32 math SDPA; deterministic algorithms",
+    "cuda": false
+  }
+}

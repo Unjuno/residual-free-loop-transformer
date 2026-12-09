@@ -110,3 +110,14 @@
 ## 2026-12-09 — early-only gradient approximation
 - 60 conditions completed, 126000 logical updates, 123000 physical updates including18000 BP extension and3000 exact shared prefix. Locked Test on ten fresh Mod4 seeds. Full hybrid exploratory mean -4.873pp vs BP; early adaptive -5.337pp (adjusted CI[-23.829,13.155]), early fixed +2.695pp [-3.672,9.063]. Both FAIL prespecified adoption, not proof of universal inferiority. Early adaptive vs random early -5.542pp and random early vs random late +4.219pp, both adjusted intervals include zero. Five of ten hybrid seeds use late approximation; the other five exactly match early adaptive final parameter bytes. No seed deletion.
 - One-pass nonlinear branch-input gain equals k0/BP at gains0/1 on all24 prior-state batches. Per-state calibrated gains improve holdout k4 matching in5/12, tie6, lose1; no optimizer update, accuracy or speed claim. [Report](../results/early_gradient_20261209/REPORT.md). All logs/weights retained separately, no running jobs.
+
+
+## 2026-12-09 — residual-filter search
+- Completed128 discovery runs (32conditions x4seeds) and30 confirmation runs (3arms x10newseeds),302400 optimizer updates including18000 BP extension;8 preflight updates separate, training failures0. Source/protocol, selection and Test/CPU-budget locks retained.
+- cap_early vs tuned BP: OOD +3.4619pp [-10.2671,17.1909], ID -6.5771pp [-23.5737,10.4194], conservative ceiling-BP OOD +2.5977pp [-10.9213,16.1166]; CPU ratio median1.2935. No adoption. Seed2026122806 ID1005/2048 vs BP2044/2048 retained.
+- forward050: OOD -0.9961pp [-15.0915,13.0993], ID -0.4590pp [-1.5775,0.6595], ceiling-BP OOD -0.9766pp [-13.9215,11.9684]; CPU ratio1.1903. No adoption. All20 budget pairs matched; six Bonferroni intervals use ten seed pairs.
+- BP LR=.0005, candidates=.001; confirmation cannot isolate filter causality from LR. Candidate-side LR interaction and equal per-family search budgets are not exhausted. This is a finite grid, not all residual mechanisms.
+- Ordered input overlaps zero. Training contains35 value-multiset patterns; ignoring hops, these cover all ID and965/2048 OOD Test examples. Posthoc cap unseen-multiset OOD44.958% vs BP36.113%, known-multiset82.155% vs84.736%: descriptive, no adoption override.
+- Geometric counterexamples (explanation, not novelty): nonnegative local input-adjoint alignment under a branch norm cap does not guarantee parameter-space descent; denominator epsilon can also break local alignment. Four frozen autograd calls, zero optimizer updates, no change to the experiment.
+- All158 records,468 checkpoints,61 Test models/122 metrics and14 regenerated streams independently checked. [Report and proofs](../results/residual_filter_20261209/REPORT_JA.md). No SOTA, GPU speed or general impossibility claim. Original19714-route enumeration unchanged.
+

@@ -1,0 +1,190 @@
+{
+  "post_screen_theory": true,
+  "source_sha256": "2c795cab9d370f8d6e91a8e51a9745e6943e3126ee2ed7d6c96e4a9b6d0710f6",
+  "engine_sha256": "da111bd1c20666e4f68710984e8eb48ece23dc806622e14233fdc3777ac8f4c9",
+  "torch": "2.10.0+cpu",
+  "backend": "CPU math only; no attention",
+  "optimizer_updates": 0,
+  "autograd_calls": 4,
+  "parameter_cases": 2,
+  "epsilon_cases": 2,
+  "algebra_cases": 22,
+  "rows": [
+    {
+      "dtype": "torch.float64",
+      "true_parameter_gradient": 1.0,
+      "cap_parameter_gradient": -0.44529980377477085,
+      "local_input_dot": 2.05085107923876,
+      "eta": 0.1,
+      "next_parameter": 1.044529980377477,
+      "next_loss": 0.5455214399536863,
+      "epsilon_true_gradient": -2e-13,
+      "epsilon_cap_gradient": 1.2e-13,
+      "epsilon_dot": -2.3999999999999998e-26
+    },
+    {
+      "dtype": "torch.float32",
+      "true_parameter_gradient": 1.0,
+      "cap_parameter_gradient": -0.44529980421066284,
+      "local_input_dot": 2.05085107923876,
+      "eta": 0.1,
+      "next_parameter": 1.0445299804210664,
+      "next_loss": 0.5455214399992167,
+      "epsilon_true_gradient": -1.99999996490334e-13,
+      "epsilon_cap_gradient": 1.199999978942004e-13,
+      "epsilon_dot": -2.3999999113140872e-26
+    }
+  ],
+  "algebra": [
+    {
+      "u": 1.0,
+      "v": 0.5,
+      "cosine": -1.0,
+      "dot": 0.25,
+      "expected": 0.25
+    },
+    {
+      "u": 1.0,
+      "v": 0.5,
+      "cosine": -0.5,
+      "dot": 0.75,
+      "expected": 0.75
+    },
+    {
+      "u": 1.0,
+      "v": 0.5,
+      "cosine": 0.0,
+      "dot": 1.25,
+      "expected": 1.25
+    },
+    {
+      "u": 1.0,
+      "v": 0.5,
+      "cosine": 0.5,
+      "dot": 1.75,
+      "expected": 1.75
+    },
+    {
+      "u": 1.0,
+      "v": 0.5,
+      "cosine": 1.0,
+      "dot": 2.25,
+      "expected": 2.25
+    },
+    {
+      "u": 1.0,
+      "v": 1.0,
+      "cosine": -1.0,
+      "dot": 0.0,
+      "expected": 0.0
+    },
+    {
+      "u": 1.0,
+      "v": 1.0,
+      "cosine": -0.5,
+      "dot": 0.9999999999999999,
+      "expected": 0.9999999999999999
+    },
+    {
+      "u": 1.0,
+      "v": 1.0,
+      "cosine": 0.0,
+      "dot": 2.0,
+      "expected": 2.0
+    },
+    {
+      "u": 1.0,
+      "v": 1.0,
+      "cosine": 0.5,
+      "dot": 3.0,
+      "expected": 3.0
+    },
+    {
+      "u": 1.0,
+      "v": 1.0,
+      "cosine": 1.0,
+      "dot": 4.0,
+      "expected": 4.0
+    },
+    {
+      "u": 1.0,
+      "v": 2.0,
+      "cosine": -1.0,
+      "dot": 0.0,
+      "expected": 0.0
+    },
+    {
+      "u": 1.0,
+      "v": 2.0,
+      "cosine": -0.5,
+      "dot": 1.4999999999999998,
+      "expected": 1.5
+    },
+    {
+      "u": 1.0,
+      "v": 2.0,
+      "cosine": 0.0,
+      "dot": 3.0,
+      "expected": 3.0
+    },
+    {
+      "u": 1.0,
+      "v": 2.0,
+      "cosine": 0.5,
+      "dot": 4.5,
+      "expected": 4.5
+    },
+    {
+      "u": 1.0,
+      "v": 2.0,
+      "cosine": 1.0,
+      "dot": 6.0,
+      "expected": 6.0
+    },
+    {
+      "u": 2.0,
+      "v": 5.0,
+      "cosine": -1.0,
+      "dot": 0.0,
+      "expected": 0.0
+    },
+    {
+      "u": 2.0,
+      "v": 5.0,
+      "cosine": -0.5,
+      "dot": 6.999999999999999,
+      "expected": 7.0
+    },
+    {
+      "u": 2.0,
+      "v": 5.0,
+      "cosine": 0.0,
+      "dot": 14.0,
+      "expected": 14.0
+    },
+    {
+      "u": 2.0,
+      "v": 5.0,
+      "cosine": 0.5,
+      "dot": 21.0,
+      "expected": 21.0
+    },
+    {
+      "u": 2.0,
+      "v": 5.0,
+      "cosine": 1.0,
+      "dot": 28.0,
+      "expected": 28.0
+    },
+    {
+      "zero_case": true,
+      "dot": 0.0
+    },
+    {
+      "zero_case": true,
+      "dot": 5.0
+    }
+  ],
+  "passed": true,
+  "scope": "Exact mathematical counterexamples with floating-point spot checks, not empirical explanation of observed training failures."
+}

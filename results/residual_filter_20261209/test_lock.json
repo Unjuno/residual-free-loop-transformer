@@ -1,0 +1,1069 @@
+{
+  "selection_sha256": "6254147d6c2a694a540679c05869a516bb0e090747463de0f27ee25e0f6f8621",
+  "protocol_sha256": "2d7ac149510157f1b25fdf7cd3cb7e0ceb0976bc80e7cec431a3f92303ed647b",
+  "test_seeds": [
+    2026122812,
+    2026122813
+  ],
+  "test_n": 2048,
+  "models": {
+    "2026122800_bp_lr050_1800.pt": {
+      "seed": 2026122800,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122800_bp_lr050_1800.pt",
+        "sha256": "97492e3a08fcfd200f2af146bd20b3b1345db54c7d91c4e7588f550a4a3b6c9b",
+        "state_sha": "0d0144c5aa4d432a1fe16f0e85209bf6cddb94a8a1f7170c511239e6cf3a7d63",
+        "cpu": 12.491282902000018,
+        "wall": 12.494221481465502,
+        "stream": "2a3936d736240ebc82551ada9b755d306c14bd7ed581d3a65bb7504f81d4bc09"
+      }
+    },
+    "2026122800_cap_early_1800.pt": {
+      "seed": 2026122800,
+      "name": "cap_early",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122800_cap_early_1800.pt",
+        "sha256": "bed121a47790cf64a1b28a07966734de99414dc062f5403c1ab53484e985c75f",
+        "state_sha": "63463f1c3cf9194b09c8c9ce510fdaa31cfe1d4490719402e8528db0ac2133ad",
+        "cpu": 15.185623309999926,
+        "wall": 15.211448507776367,
+        "stream": "2a3936d736240ebc82551ada9b755d306c14bd7ed581d3a65bb7504f81d4bc09"
+      }
+    },
+    "2026122800_bp_lr050_2100.pt": {
+      "seed": 2026122800,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2100,
+        "path": "2026122800_bp_lr050_2100.pt",
+        "sha256": "e6ada72da46ec44d25d171d8795226873fad86510e0fb51acb88f9be396928d2",
+        "state_sha": "6c3f2a11b5c3f88f6a2278f0ea4097004aae9954e5d0052442e3dc9588945b8d",
+        "cpu": 14.546161003000012,
+        "wall": 14.549542026346899,
+        "stream": "fcb8ab41be636f790dc883754ed69b7ff64c18cf22010f90c7cdae590e8eb918"
+      }
+    },
+    "2026122800_bp_lr050_2200.pt": {
+      "seed": 2026122800,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2200,
+        "path": "2026122800_bp_lr050_2200.pt",
+        "sha256": "80376ff02dca9c3a7388d687e87e073a017b8aaf424156078514a5a6ff90adeb",
+        "state_sha": "f9f9a5fd2caafc9fcb5a7c1731169406138d68403f119d081516565e3ba39c1e",
+        "cpu": 15.211396139,
+        "wall": 15.214930485366494,
+        "stream": "841483734e2e15f3abbaa03818d4589cdb3e93324a0743817f90e1fb53835a75"
+      }
+    },
+    "2026122800_forward050_1800.pt": {
+      "seed": 2026122800,
+      "name": "forward050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122800_forward050_1800.pt",
+        "sha256": "e34e1d0b7338caf6fb4befe4336a698ee1741d2f6daf99826f0f4dec76afe21f",
+        "state_sha": "145f55c9c030e1f4ddc36ec61b0045e5bf18d407719403bb000c5363d6c259c1",
+        "cpu": 13.079904511000098,
+        "wall": 13.11976954084821,
+        "stream": "2a3936d736240ebc82551ada9b755d306c14bd7ed581d3a65bb7504f81d4bc09"
+      }
+    },
+    "2026122800_bp_lr050_1900.pt": {
+      "seed": 2026122800,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1900,
+        "path": "2026122800_bp_lr050_1900.pt",
+        "sha256": "b1912314d9f37b2902ad5bced44cc0d5c56a8663cf81861ea32342858543d516",
+        "state_sha": "a3756290663da07a2243ee660430b4098909b54cc8297be9fde4ca6d00bb3a50",
+        "cpu": 13.167033577000012,
+        "wall": 13.170122775482014,
+        "stream": "babdb74b1828eceecc7292859e0c994b415edad9d73dfb7044b6f000ef1d1989"
+      }
+    },
+    "2026122801_bp_lr050_1800.pt": {
+      "seed": 2026122801,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122801_bp_lr050_1800.pt",
+        "sha256": "30d6926bc81744213ae33a1f7a7c0a5fc553c6252c00724ca361daaa0fa454cf",
+        "state_sha": "66981ab9f18e5a8a096dc4b805e95a5cd32c3458fc778b8760ee3989e82192b7",
+        "cpu": 12.268637519999984,
+        "wall": 12.274402285343967,
+        "stream": "fbb3d0f7054cfe434b95d8cc50976af3191e9fd4849ace4e062849dc5143b263"
+      }
+    },
+    "2026122801_cap_early_1800.pt": {
+      "seed": 2026122801,
+      "name": "cap_early",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122801_cap_early_1800.pt",
+        "sha256": "b0ff9359b862862152e733b678d7d1c0ce8190e0e8bb93ee2e3da9d901135a95",
+        "state_sha": "cf38320abe405e66d3033d907fc9e23f3369cdd79c097911f38c065e62dfb359",
+        "cpu": 13.843343025000166,
+        "wall": 13.874811724715983,
+        "stream": "fbb3d0f7054cfe434b95d8cc50976af3191e9fd4849ace4e062849dc5143b263"
+      }
+    },
+    "2026122801_bp_lr050_2000.pt": {
+      "seed": 2026122801,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2000,
+        "path": "2026122801_bp_lr050_2000.pt",
+        "sha256": "821c986a56ee95cb28ec6abe02847e26c0c5da0c2be870246123a302b15e9653",
+        "state_sha": "4ede0bd291cf3c359cd9cec5f7de955850b686cf3bdecbdb0602436ceb188f1c",
+        "cpu": 13.650437881999974,
+        "wall": 13.656797460353118,
+        "stream": "847402e4da16dee0b67677fcac76edaec168f92917a1bf12579d1e38f5b708d4"
+      }
+    },
+    "2026122801_bp_lr050_2100.pt": {
+      "seed": 2026122801,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2100,
+        "path": "2026122801_bp_lr050_2100.pt",
+        "sha256": "779bbbb1b166b964f54ccd3528b39acf2291000fe83a9acccd39ad852ec2e836",
+        "state_sha": "312555c25323e269c5bed47b47d0e92652a6e15291f8b170630eb832c87772cf",
+        "cpu": 14.319514028999967,
+        "wall": 14.326115476404084,
+        "stream": "8b973957cdbe30872b6131b73d5fe5ff14b2c17fcd3cb30eca7664400ca1560f"
+      }
+    },
+    "2026122801_forward050_1800.pt": {
+      "seed": 2026122801,
+      "name": "forward050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122801_forward050_1800.pt",
+        "sha256": "90da9a1590c9b65b74bfc31fb808a5ad710d67d6d352914bca9b4e7a609f7cc4",
+        "state_sha": "47734c2e735020320b466bb6a0bba4c8ad7db7025d0cc7f7cd7033dedc48b5fc",
+        "cpu": 12.91035120399993,
+        "wall": 12.942266276557348,
+        "stream": "fbb3d0f7054cfe434b95d8cc50976af3191e9fd4849ace4e062849dc5143b263"
+      }
+    },
+    "2026122801_bp_lr050_1900.pt": {
+      "seed": 2026122801,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1900,
+        "path": "2026122801_bp_lr050_1900.pt",
+        "sha256": "340d9ed5c4a94403908d4ed09d71e3531f1e92498dbd1ec17a7bf419176f77d7",
+        "state_sha": "d67eef38334ec0702e7c78c74993e464199c8040eaa7b8fd86a49980230c6efc",
+        "cpu": 12.956195382999992,
+        "wall": 12.962405467376811,
+        "stream": "8c82dda7e858cfd323242400c1aa160f8b553e3f218bfa385d6ace979d5a6364"
+      }
+    },
+    "2026122802_bp_lr050_1800.pt": {
+      "seed": 2026122802,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122802_bp_lr050_1800.pt",
+        "sha256": "82440309209be45df1c32cd00e5c06dda6bc2786c506d1af7b3c810b752f8b23",
+        "state_sha": "893bd1d6eeeeb0894c98b4dba4f5a74e4f95ce41a03a2e2e97d0f7d37913ae9f",
+        "cpu": 12.634361738000209,
+        "wall": 12.708800293010427,
+        "stream": "d5e777eb627b2befff6bc7ce00ba8293a3ecfb6f718ab2f9e6cd1ffa19472211"
+      }
+    },
+    "2026122802_cap_early_1800.pt": {
+      "seed": 2026122802,
+      "name": "cap_early",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122802_cap_early_1800.pt",
+        "sha256": "b76154c11e6784d17aebb068bf37ba81e0f7dac17e44b3c52ba7262bda4ad045",
+        "state_sha": "7a22aaa436e32ba27a55b2f473a9f601f08444e0f3cd3e872d52e2fc96bb0f09",
+        "cpu": 17.261150517000033,
+        "wall": 17.407398761512013,
+        "stream": "d5e777eb627b2befff6bc7ce00ba8293a3ecfb6f718ab2f9e6cd1ffa19472211"
+      }
+    },
+    "2026122802_bp_lr050_2400.pt": {
+      "seed": 2026122802,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2400,
+        "path": "2026122802_bp_lr050_2400.pt",
+        "sha256": "b4049b97ef915e9fa8079d0a4dfbef97693d75b87e5d86497cf3ab94177f9e20",
+        "state_sha": "eb2124d620f886f7bfb7f826a208b3d3863cd10ac3ca54d70d5ef3412a87f8e7",
+        "cpu": 16.818393876000158,
+        "wall": 16.90341082327359,
+        "stream": "c8730d7db6da920f9cd07d918b58dc53bda0881a38d1d1b5cccfa13f20554a15"
+      }
+    },
+    "2026122802_bp_lr050_2500.pt": {
+      "seed": 2026122802,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2500,
+        "path": "2026122802_bp_lr050_2500.pt",
+        "sha256": "fa516e225abf296ecf746a15c7028f7804915fe487ac5b53f7bb66fb92464acd",
+        "state_sha": "11394d4342afb72ac180119d45c9c7bbb9fd080eb0610e6dec6db61f4c49df24",
+        "cpu": 17.9290551240002,
+        "wall": 18.014290610241005,
+        "stream": "7a1c07b316b720c6511df7fd897a06e1740f7c92e5d71b9e3e30c9843f20ddd7"
+      }
+    },
+    "2026122802_forward050_1800.pt": {
+      "seed": 2026122802,
+      "name": "forward050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122802_forward050_1800.pt",
+        "sha256": "9b796176bd17c97fbc2f2a419ee8eec2024d65ab8ddf24e7f52202c747c04bb5",
+        "state_sha": "f330c82846985038b6a2d6431618d756e9508f9ec87daaf69746d94bf44352dd",
+        "cpu": 14.85198856200012,
+        "wall": 15.003720145425177,
+        "stream": "d5e777eb627b2befff6bc7ce00ba8293a3ecfb6f718ab2f9e6cd1ffa19472211"
+      }
+    },
+    "2026122802_bp_lr050_2100.pt": {
+      "seed": 2026122802,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2100,
+        "path": "2026122802_bp_lr050_2100.pt",
+        "sha256": "d285ebf7a9431a78884feca3f2d58b46dd77b9be446d92240d83f170b1c94e49",
+        "state_sha": "0197b44720540c3a11db91a4c7332141f1bf7f262fb1241c6aaf70c74f539c72",
+        "cpu": 14.56091245500032,
+        "wall": 14.638125622965163,
+        "stream": "17af8ee28d366d07ff411134944b1f2f568620d9acc1d5f51293744a40238a77"
+      }
+    },
+    "2026122802_bp_lr050_2200.pt": {
+      "seed": 2026122802,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2200,
+        "path": "2026122802_bp_lr050_2200.pt",
+        "sha256": "d40fbb4d6c9e76c41e0b092f5fa0341ed5bf0e2ff0e96251377e8784920d1138",
+        "state_sha": "454df9851a00694513207219f2bd40ba1db3bb43a61c5f64ebcbca9602eb42eb",
+        "cpu": 15.20327913300028,
+        "wall": 15.28192063406459,
+        "stream": "d2ed93549fa18c48d2891e759255a56e1409488f5e20c5774f77e512a7d6f0b6"
+      }
+    },
+    "2026122803_bp_lr050_1800.pt": {
+      "seed": 2026122803,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122803_bp_lr050_1800.pt",
+        "sha256": "cf5007c98b098bfcd86f50e68be6c991e2873acfbc7a91b352fdaf56679dbe4f",
+        "state_sha": "bfca66ec05be93ebb27cde212d496f81e35c23d70698eb901686881d026e504e",
+        "cpu": 12.801473297999948,
+        "wall": 12.903976746296394,
+        "stream": "6f9202add9f832b9248965e59dbcf8049e91fc194450e0f32c5d2ac19d54d5a4"
+      }
+    },
+    "2026122803_cap_early_1800.pt": {
+      "seed": 2026122803,
+      "name": "cap_early",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122803_cap_early_1800.pt",
+        "sha256": "5feb0aad6fe6e5735d89a00eaac03a66b09f32dd82ff280878d04ee23ed03984",
+        "state_sha": "caeeb67849b6e2680110b8530dd65b409a61fbc11cbd2d0fe1b813ad45830452",
+        "cpu": 17.146843940999844,
+        "wall": 17.294157084746985,
+        "stream": "6f9202add9f832b9248965e59dbcf8049e91fc194450e0f32c5d2ac19d54d5a4"
+      }
+    },
+    "2026122803_bp_lr050_2400.pt": {
+      "seed": 2026122803,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2400,
+        "path": "2026122803_bp_lr050_2400.pt",
+        "sha256": "8935371dcfe75300adcd3d4d6b312e7f2172f2c18acf6f5a03a93b012b3f3e2e",
+        "state_sha": "edfaa2958c7822c47233d9ff8fd617690b08598c3c5c9f96540c2659ec80246d",
+        "cpu": 16.819042309999816,
+        "wall": 16.923237813229207,
+        "stream": "07921378efe09d5fd6b67f423ee67a9b6ea9c535bbb27c4e1ad57069f1c125da"
+      }
+    },
+    "2026122803_bp_lr050_2500.pt": {
+      "seed": 2026122803,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2500,
+        "path": "2026122803_bp_lr050_2500.pt",
+        "sha256": "207a0b1fa806033d90932a9c731e43c4d842e33543611148164ee82285946072",
+        "state_sha": "130907cbba193ba6eb3bdfeb5de0714ca31e6db313e30a62216b1746e7f114c4",
+        "cpu": 17.545109133999894,
+        "wall": 17.649460464221193,
+        "stream": "a6037773a90d95a36799b25235fe236792c6def60ec4087ad8f33651fda76a5b"
+      }
+    },
+    "2026122803_forward050_1800.pt": {
+      "seed": 2026122803,
+      "name": "forward050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122803_forward050_1800.pt",
+        "sha256": "c9fdda72a6b08d701a78530daed05a11d12cf63451bd387bafb9b2c6aec65316",
+        "state_sha": "c46197ca5c45d1c18b1e4db4785fe7eae089e2222d5d68fbd6378f8906d51c38",
+        "cpu": 18.511992866000455,
+        "wall": 18.53822483921249,
+        "stream": "6f9202add9f832b9248965e59dbcf8049e91fc194450e0f32c5d2ac19d54d5a4"
+      }
+    },
+    "2026122803_bp_lr050_2600.pt": {
+      "seed": 2026122803,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2600,
+        "path": "2026122803_bp_lr050_2600.pt",
+        "sha256": "4b84787d87f53ce08712ee496e7b86199530c24ed296c807184640a56ea04a63",
+        "state_sha": "627bc6b7c5da8f5a316e1fbe9924198460da5c2a6633969238c46a64cb1328a6",
+        "cpu": 18.245244565999904,
+        "wall": 18.349757256219164,
+        "stream": "8c60d0ee1237fbbb9f032c26676979ac856532c57c9db54cacce10560cdabfbc"
+      }
+    },
+    "2026122803_bp_lr050_2700.pt": {
+      "seed": 2026122803,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2700,
+        "path": "2026122803_bp_lr050_2700.pt",
+        "sha256": "4208dc9d8432e81c5cc0d1b81a81f130aeb14f2f12930206c41be3fbaf3a0c6b",
+        "state_sha": "c001182efaa63fafd63a3470e5c9a3d8f7da5e3871ba93b3dd2554801e4fde5c",
+        "cpu": 18.978516348999882,
+        "wall": 19.083202658221126,
+        "stream": "cda5f2529dd76ff47adfff4c317a620766110faed49226c83df87f7215f7ba94"
+      }
+    },
+    "2026122804_bp_lr050_1800.pt": {
+      "seed": 2026122804,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122804_bp_lr050_1800.pt",
+        "sha256": "d7e770fe00d0f5e90b89c2e41248063751f89c3ac5c0607ae0507ef18a7d921d",
+        "state_sha": "2c5cf8e7799f7ba8805a01de91bbb617653bea429e7f4dbf0157ef2794a2200b",
+        "cpu": 13.615033251000199,
+        "wall": 13.719263548919116,
+        "stream": "ef117914651dabbc5f35c0f51ed777ef17c2446708a235686d8a951eb46b0d2f"
+      }
+    },
+    "2026122804_cap_early_1800.pt": {
+      "seed": 2026122804,
+      "name": "cap_early",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122804_cap_early_1800.pt",
+        "sha256": "5117ecac8fad035e90a75060c4d5479d2ef129e78cf8cd052ff917b33c73de40",
+        "state_sha": "a0301ff8bab486742e5dfb315cfe1c7a5c68c61ca8a99425da8c7ac3e54b90d4",
+        "cpu": 17.699222088000084,
+        "wall": 17.704954266926507,
+        "stream": "ef117914651dabbc5f35c0f51ed777ef17c2446708a235686d8a951eb46b0d2f"
+      }
+    },
+    "2026122804_bp_lr050_2100.pt": {
+      "seed": 2026122804,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2100,
+        "path": "2026122804_bp_lr050_2100.pt",
+        "sha256": "5583bb7e6085b6d9abb305af3014256ebba7f6bea61b158f63f4ccb6e1017a37",
+        "state_sha": "db7affa52f30cf95e029676415d7f5dee05aa018694ea83e7080ad88de3faff0",
+        "cpu": 16.942676796000285,
+        "wall": 17.105634380073752,
+        "stream": "30e1ab9722d7755db97bd5b4f30efe2abf817ca5f01931db6a712a62fbe91065"
+      }
+    },
+    "2026122804_bp_lr050_2200.pt": {
+      "seed": 2026122804,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2200,
+        "path": "2026122804_bp_lr050_2200.pt",
+        "sha256": "063ba02db9348ccd72a973f9a763218053516fb0426bc188bc032d8afab48ce2",
+        "state_sha": "552c4b9f25f9dc7cf8f07c165a8e118f221578e675ce18d742770956c49889f2",
+        "cpu": 17.843415514000355,
+        "wall": 18.00744230511191,
+        "stream": "f21f0aac3f1982322fa11e4442e550d2e61ef3876d9e921da3a28e855809db99"
+      }
+    },
+    "2026122804_forward050_1800.pt": {
+      "seed": 2026122804,
+      "name": "forward050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122804_forward050_1800.pt",
+        "sha256": "ae17ad23ea7d405bf7b9ee6b1965d29cffdc932af567acea0cfd5eb270ce107d",
+        "state_sha": "6e1e1011ec8019ac1338e3767cd6c24f276939244f6a1023ac0b6f1437351273",
+        "cpu": 16.407531717000055,
+        "wall": 16.417272249120288,
+        "stream": "ef117914651dabbc5f35c0f51ed777ef17c2446708a235686d8a951eb46b0d2f"
+      }
+    },
+    "2026122804_bp_lr050_2000.pt": {
+      "seed": 2026122804,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2000,
+        "path": "2026122804_bp_lr050_2000.pt",
+        "sha256": "eea6b93c851f1f96cbcb92bd1e672311646fa2395b92b7287ad68b2e47bf135a",
+        "state_sha": "6c14810f7f22faf98d3a99f936f633f2e8da18cdafe0d4d6bb4031124bd2a90a",
+        "cpu": 15.832034278000265,
+        "wall": 15.993971474017599,
+        "stream": "53c20bafb90a73b12e2816ab9c1ed738d846fb97def9e497169f131c298446ae"
+      }
+    },
+    "2026122805_bp_lr050_1800.pt": {
+      "seed": 2026122805,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122805_bp_lr050_1800.pt",
+        "sha256": "df42d10d1e5dc28c4548a25a3f5ef3054a8c0382a5c9ae462c5f2667ee79d8e3",
+        "state_sha": "720ce7c3fe9f58bda8354b1149fe930c45c7397424c7074afb659c0058be9912",
+        "cpu": 19.227262252999964,
+        "wall": 19.373052418028237,
+        "stream": "841d2e9d53976c223405b530c73e02583a4c1432113db123067e6bfda8af82a0"
+      }
+    },
+    "2026122805_cap_early_1800.pt": {
+      "seed": 2026122805,
+      "name": "cap_early",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122805_cap_early_1800.pt",
+        "sha256": "b51ea1f7df548f95e33fac053fe7e2f5d5d61e847140ae9c1454ce1ce35e4278",
+        "state_sha": "0f5d84b34f44648f3798f562abc41de2565d206e956846e434af40c925c0fa52",
+        "cpu": 19.05615698499999,
+        "wall": 19.0883877795859,
+        "stream": "841d2e9d53976c223405b530c73e02583a4c1432113db123067e6bfda8af82a0"
+      }
+    },
+    "2026122805_bp_lr050_1700.pt": {
+      "seed": 2026122805,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1700,
+        "path": "2026122805_bp_lr050_1700.pt",
+        "sha256": "0f286b88516d92e90844e1e4d6221a887d5de119eb3a27140e805c50f1480c4f",
+        "state_sha": "954caa22a1e273734c872c2495d395b96734ae545255cf19163cee52d9237b3f",
+        "cpu": 18.19863777399985,
+        "wall": 18.294685943008517,
+        "stream": "35a6d0e395133cb1ed5afcc25c86b263ec15a0cd1af415376cbb026dfe5f69af"
+      }
+    },
+    "2026122805_forward050_1800.pt": {
+      "seed": 2026122805,
+      "name": "forward050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122805_forward050_1800.pt",
+        "sha256": "3ed9b10370c44e1d9b03b19aef42973b0f57b44de7c2490624452f01d970881b",
+        "state_sha": "c4d66840343757a970ce64a73b0a749a08c6a1f4194c8bf0324b0c4d691129cd",
+        "cpu": 15.692732322999632,
+        "wall": 15.771135266841156,
+        "stream": "841d2e9d53976c223405b530c73e02583a4c1432113db123067e6bfda8af82a0"
+      }
+    },
+    "2026122805_bp_lr050_1300.pt": {
+      "seed": 2026122805,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1300,
+        "path": "2026122805_bp_lr050_1300.pt",
+        "sha256": "9d578171cdcac0e8e2adf36af6e9700cd805e9bf09ee88d200857c115661677d",
+        "state_sha": "5a5aaff40ff7f54a86ce0b076f76e5ec3b548272a445841974d1cca9ebeaa374",
+        "cpu": 14.73700713299975,
+        "wall": 14.800396561971866,
+        "stream": "c998b6c74d8d03d38e0b930a29fb9a00f3ef9c379b9431adaff0e9404122378d"
+      }
+    },
+    "2026122805_bp_lr050_1400.pt": {
+      "seed": 2026122805,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1400,
+        "path": "2026122805_bp_lr050_1400.pt",
+        "sha256": "eb781e408559eeb80f4c000f11866c2042d83127b68f435cd4ff394dcd03987f",
+        "state_sha": "42b3cb5b2f3e8a3788025aced11c8b110eeb60a9ac38b29e994e8e8778d112cd",
+        "cpu": 15.876663271999803,
+        "wall": 15.940236116075539,
+        "stream": "a9b3477a65a4f80c2b7550e8ee76c98065fe1c62a53f9a5f74166ad797f1ae95"
+      }
+    },
+    "2026122806_bp_lr050_1800.pt": {
+      "seed": 2026122806,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122806_bp_lr050_1800.pt",
+        "sha256": "8b36baa8cf521e0d13d55d3972889c6e5d84f5c73bbdfb2b4502b6eafba765e6",
+        "state_sha": "fb0b8a01d19861cd8e082497207e2e422c5813e49f8269743250a16823a6244f",
+        "cpu": 14.17102649599974,
+        "wall": 14.324156435730401,
+        "stream": "270f8489d0bc847392cb60a72dfe2d14f56f71a93032a0de0f5fe753f11dbe66"
+      }
+    },
+    "2026122806_cap_early_1800.pt": {
+      "seed": 2026122806,
+      "name": "cap_early",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122806_cap_early_1800.pt",
+        "sha256": "efdadeb06eb56ed5dda28fb1bd8bb4fc84943b6e575ca5a0a0f4cfec426cbb25",
+        "state_sha": "d3776a312d73eb2fb50286de5df15309ef64ab4698fbdeb9a9a5be830675222a",
+        "cpu": 19.121491630999913,
+        "wall": 19.185671066879877,
+        "stream": "270f8489d0bc847392cb60a72dfe2d14f56f71a93032a0de0f5fe753f11dbe66"
+      }
+    },
+    "2026122806_bp_lr050_2300.pt": {
+      "seed": 2026122806,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2300,
+        "path": "2026122806_bp_lr050_2300.pt",
+        "sha256": "495aeff43e383b21829aa54ef2e003e92db5bb62ef12c034699160b57a783f9f",
+        "state_sha": "a36eac9626f74e311246b98728989aeeca3b0198b0da8ae00039da961d41898c",
+        "cpu": 18.928028446999846,
+        "wall": 19.081936617643805,
+        "stream": "5a564d168d351c98a202a90c7cf04574ed6056ab1496593ea98ec14df3debe63"
+      }
+    },
+    "2026122806_bp_lr050_2400.pt": {
+      "seed": 2026122806,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2400,
+        "path": "2026122806_bp_lr050_2400.pt",
+        "sha256": "84b7d66bcb07e9be4ce1305a92fec71a155a23e7bb1c4999802a52bbb841234a",
+        "state_sha": "12f2b9091dbda27443b0ebc2a8c253d3bd63c31cf6d68257059775dba845ed2c",
+        "cpu": 20.035132453999893,
+        "wall": 20.189180699628196,
+        "stream": "f2d2c155ea57aecfa473ae37f536bf494011ca8deb70529532c0061bf02722f9"
+      }
+    },
+    "2026122806_forward050_1800.pt": {
+      "seed": 2026122806,
+      "name": "forward050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122806_forward050_1800.pt",
+        "sha256": "2a0511f590b46dfeb9b883923026c0704dbffd52a8120b681e79b39cfdb682be",
+        "state_sha": "3f6a21dc9eaa6e3157d55a22a733266943a4559221f95d9b1be1dbd228de2bd9",
+        "cpu": 19.31604152600056,
+        "wall": 19.318798713720753,
+        "stream": "270f8489d0bc847392cb60a72dfe2d14f56f71a93032a0de0f5fe753f11dbe66"
+      }
+    },
+    "2026122807_bp_lr050_1800.pt": {
+      "seed": 2026122807,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122807_bp_lr050_1800.pt",
+        "sha256": "a683539eff4f6488b4133f30722b75e2a39ee4d028958467310953cf67db30cc",
+        "state_sha": "1a124e6eb3206fd4b3fddf7932e5c915dbf9833d206c235e417f00adb89eb94c",
+        "cpu": 14.74528613100022,
+        "wall": 14.793099482223624,
+        "stream": "266024cb62cba55859d9cdd7ed3522c73ea0cdd747ecd832b7c01c638a753c92"
+      }
+    },
+    "2026122807_cap_early_1800.pt": {
+      "seed": 2026122807,
+      "name": "cap_early",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122807_cap_early_1800.pt",
+        "sha256": "3a36d875c525382d9211e49c0b4d5136dd527dc4895e8b228afe354ff329af06",
+        "state_sha": "5b90ed52fb03e4017b28dfd822ab11b2385dc0e99aad5b8d5e805f49612c6d39",
+        "cpu": 15.331802547000024,
+        "wall": 15.4536390282301,
+        "stream": "266024cb62cba55859d9cdd7ed3522c73ea0cdd747ecd832b7c01c638a753c92"
+      }
+    },
+    "2026122807_bp_lr050_1900.pt": {
+      "seed": 2026122807,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1900,
+        "path": "2026122807_bp_lr050_1900.pt",
+        "sha256": "2e818ce1e9efbd89cbeea50c5304b02f2c5bb7dd375dc5b0367d5fb3d0340332",
+        "state_sha": "654a4fcd9b21a7cc7e8f05ee6b39bca059cafdbd4abeaaee2f0788381d9f18a9",
+        "cpu": 15.462657814000188,
+        "wall": 15.51574849827739,
+        "stream": "baeb0d82c681bf0aebdac88097c32626446f8db9e807b822af24e4c75adc0861"
+      }
+    },
+    "2026122807_forward050_1800.pt": {
+      "seed": 2026122807,
+      "name": "forward050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122807_forward050_1800.pt",
+        "sha256": "4046cf6039be2da7785c3c2bdb282fd5ce75b39e9be842fdaf97e12d1317f211",
+        "state_sha": "8ffb3b56e03e118fc1534e131022d07f9c238528af684c05658661bff23b7006",
+        "cpu": 18.050377006999696,
+        "wall": 18.05728506189189,
+        "stream": "266024cb62cba55859d9cdd7ed3522c73ea0cdd747ecd832b7c01c638a753c92"
+      }
+    },
+    "2026122807_bp_lr050_2200.pt": {
+      "seed": 2026122807,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2200,
+        "path": "2026122807_bp_lr050_2200.pt",
+        "sha256": "8ce6e56363a5cc5d794319fae80f1d3a104ef105abc25be57599bd4e7e6a6824",
+        "state_sha": "34233d7c63d1bcbf1d32f4f7b5ba477d0e0cf6cb5670b2087709945d2f3d69d8",
+        "cpu": 17.860453234000254,
+        "wall": 17.919031330093276,
+        "stream": "16b14867a4ef9c8128979cccad2a80dfde3ae297219f4f707214f07d9340c792"
+      }
+    },
+    "2026122807_bp_lr050_2300.pt": {
+      "seed": 2026122807,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2300,
+        "path": "2026122807_bp_lr050_2300.pt",
+        "sha256": "673c3618562dd15f66c495d644c131dc5392569012888e2faf3e55ac41541bc9",
+        "state_sha": "0c62a7ba3d40ed7a7470ebdc5d504d7a1d62044eb1ede4725d8a241f499eab93",
+        "cpu": 18.966060057000313,
+        "wall": 19.024905314086936,
+        "stream": "4cec2faeb6702a48f4b69634890f5377186d50c8a3f43d59c778ebc26952d91c"
+      }
+    },
+    "2026122808_bp_lr050_1800.pt": {
+      "seed": 2026122808,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122808_bp_lr050_1800.pt",
+        "sha256": "8f0f66b4e6a5719e95b475424dbd34226fe044cc132d6d867dc4272a0d89317f",
+        "state_sha": "016869c29446109a5699d918521167f7aea8ba1685dfb371f3513e153ba0b4e9",
+        "cpu": 12.830521741999945,
+        "wall": 12.833400229152176,
+        "stream": "9e0006178d3e364ba387bbe4c6b57747ff5a5933109123f4765a18bf0baddd2b"
+      }
+    },
+    "2026122808_cap_early_1800.pt": {
+      "seed": 2026122808,
+      "name": "cap_early",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122808_cap_early_1800.pt",
+        "sha256": "d9600049a492932d9974127ce90280db1dff2db99e5c1fc3abfddb3829e51e01",
+        "state_sha": "fa6b8ad73395a2cca2c96e8819a5e3ae5d0bd6787379c992052da0be9d0d9352",
+        "cpu": 20.14159576500002,
+        "wall": 20.170621971745277,
+        "stream": "9e0006178d3e364ba387bbe4c6b57747ff5a5933109123f4765a18bf0baddd2b"
+      }
+    },
+    "2026122808_bp_lr050_2600.pt": {
+      "seed": 2026122808,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2600,
+        "path": "2026122808_bp_lr050_2600.pt",
+        "sha256": "ff26565bd9113d668b6fb9d10b1d6fd01bf4fc5ea53a3c6a269a1cb126e5b6ac",
+        "state_sha": "4d94751fb73f0626cc88f2d6b2fbefc3d3cbd72682ab4e394b6435eda021c425",
+        "cpu": 19.570923009000495,
+        "wall": 19.579558133307728,
+        "stream": "b58e3a91792c74288c631b1836de1617dbf7f264d2be2c4575bb3174e6cd3069"
+      }
+    },
+    "2026122808_bp_lr050_2700.pt": {
+      "seed": 2026122808,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2700,
+        "path": "2026122808_bp_lr050_2700.pt",
+        "sha256": "0b8b293a5f0cdc86309e5f845f7a35e2592682543c9cb892badd7da60390eef8",
+        "state_sha": "e5415c689a8e2f8794c5259aeff8a9ea652819e4c2e677cc4828233c1b0377df",
+        "cpu": 20.297039587000455,
+        "wall": 20.305859165353468,
+        "stream": "202dae33a063997536bcdc9b46fc23fd983dd73d36b20bc8c4d751fccf5967f3"
+      }
+    },
+    "2026122808_forward050_1800.pt": {
+      "seed": 2026122808,
+      "name": "forward050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122808_forward050_1800.pt",
+        "sha256": "1ece04620a857d4b59f01459b7e3fd3a850401cf17e9100456ef6bc8843d5d0e",
+        "state_sha": "0395453d623f7070a7319c4d7d104cc33124b0cabb8e292f1afa36cf211e210f",
+        "cpu": 13.460996279000454,
+        "wall": 13.500369250119547,
+        "stream": "9e0006178d3e364ba387bbe4c6b57747ff5a5933109123f4765a18bf0baddd2b"
+      }
+    },
+    "2026122808_bp_lr050_1900.pt": {
+      "seed": 2026122808,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1900,
+        "path": "2026122808_bp_lr050_1900.pt",
+        "sha256": "dd356c9c6afc33fb40ac381624901fd9c92a9a28758ee007f13cb87c9fded109",
+        "state_sha": "84096cd080c1313811b07ce5dcfb7826c01598f1de94f76ac04f4c35882768ec",
+        "cpu": 13.93961854000014,
+        "wall": 13.942849846192985,
+        "stream": "178b511621be4a4caedbf1699639a4160dba62e8ee905e2ce4778b0ae03f43d5"
+      }
+    },
+    "2026122809_bp_lr050_1800.pt": {
+      "seed": 2026122809,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122809_bp_lr050_1800.pt",
+        "sha256": "e6ee1929b22727c535502f1e208fc8c17b747ba2f166e720c7db337b7517bb4b",
+        "state_sha": "78aadc4d29a36b150f830b4b9361f19ce6a42a2e1450c623eae62bd6655ae48e",
+        "cpu": 15.549206249000072,
+        "wall": 15.562419669920928,
+        "stream": "38f64ef49b0e66c54c50c6d37001ef2fb61ef9e60a311e97fecf7c553b5a1636"
+      }
+    },
+    "2026122809_cap_early_1800.pt": {
+      "seed": 2026122809,
+      "name": "cap_early",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122809_cap_early_1800.pt",
+        "sha256": "9dd26a6b51c3de631d80dbbc62a3091156a421fd85be8b5a01bd55c0b7721489",
+        "state_sha": "0a530df601f4318a9f57ce7da5e007c10ef64a5b5f34ae17457916c92e1b00a1",
+        "cpu": 20.013722000000286,
+        "wall": 20.02740901694051,
+        "stream": "38f64ef49b0e66c54c50c6d37001ef2fb61ef9e60a311e97fecf7c553b5a1636"
+      }
+    },
+    "2026122809_bp_lr050_2200.pt": {
+      "seed": 2026122809,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2200,
+        "path": "2026122809_bp_lr050_2200.pt",
+        "sha256": "1a9f744fb827fc3f57c4955a338458e1158cdf802e867faa39708bad99ce4918",
+        "state_sha": "29b0b1e60982eda7d43ce5201ef2cd7b78ffd441e6802269f83365d2e4741ed6",
+        "cpu": 19.920141114999858,
+        "wall": 19.93407474993728,
+        "stream": "17131fd6bb30bbb55e817647c82a4d9808beb203d51a1536078ab582b4b3bdda"
+      }
+    },
+    "2026122809_bp_lr050_2300.pt": {
+      "seed": 2026122809,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2300,
+        "path": "2026122809_bp_lr050_2300.pt",
+        "sha256": "f43a7daf70f1edf5930546835197c353b2af0fb077f71671ba889f241aad327e",
+        "state_sha": "b176b66bf96fc99d21bae96758b151fcec7f857a35d3d2fe476228d662bf9171",
+        "cpu": 20.99478997399985,
+        "wall": 21.008857474909746,
+        "stream": "89359c1363d34dbd343f1b062e3063263efe817466e16a10df3e99425a5ded39"
+      }
+    },
+    "2026122809_forward050_1800.pt": {
+      "seed": 2026122809,
+      "name": "forward050",
+      "checkpoint": {
+        "step": 1800,
+        "path": "2026122809_forward050_1800.pt",
+        "sha256": "12319b6810ca37afd7a13753adf93f470bcb15597a9750dd10ce2fce0d53a4b2",
+        "state_sha": "f3a5a07ada17e8920b2c58501066548de60eb2f3a0d2320123bca619dead9e35",
+        "cpu": 19.654084111999822,
+        "wall": 19.767050817376003,
+        "stream": "38f64ef49b0e66c54c50c6d37001ef2fb61ef9e60a311e97fecf7c553b5a1636"
+      }
+    },
+    "2026122809_bp_lr050_2100.pt": {
+      "seed": 2026122809,
+      "name": "bp_lr050",
+      "checkpoint": {
+        "step": 2100,
+        "path": "2026122809_bp_lr050_2100.pt",
+        "sha256": "544fd801486d55788edd0b5e41391636d9529336acd36d7565b37c183c108496",
+        "state_sha": "1391fb731ceae5b61f345e724e8ace5668bb2f5cde7363a5f102c1314552ae03",
+        "cpu": 18.83921254300001,
+        "wall": 18.853008959966246,
+        "stream": "62b9f9a1c493e8f0de4bc2642798d71a25283a2f2c868fbe8ebe1263e44fdabc"
+      }
+    }
+  },
+  "matches": [
+    {
+      "seed": 2026122800,
+      "family": "backward",
+      "candidate": "2026122800_cap_early_1800.pt",
+      "budget": 15.185623309999926,
+      "matched": true,
+      "floor": "2026122800_bp_lr050_2100.pt",
+      "ceiling": "2026122800_bp_lr050_2200.pt",
+      "floor_step": 2100,
+      "ceiling_step": 2200,
+      "floor_cpu": 14.546161003000012,
+      "ceiling_cpu": 15.211396139
+    },
+    {
+      "seed": 2026122800,
+      "family": "forward",
+      "candidate": "2026122800_forward050_1800.pt",
+      "budget": 13.079904511000098,
+      "matched": true,
+      "floor": "2026122800_bp_lr050_1800.pt",
+      "ceiling": "2026122800_bp_lr050_1900.pt",
+      "floor_step": 1800,
+      "ceiling_step": 1900,
+      "floor_cpu": 12.491282902000018,
+      "ceiling_cpu": 13.167033577000012
+    },
+    {
+      "seed": 2026122801,
+      "family": "backward",
+      "candidate": "2026122801_cap_early_1800.pt",
+      "budget": 13.843343025000166,
+      "matched": true,
+      "floor": "2026122801_bp_lr050_2000.pt",
+      "ceiling": "2026122801_bp_lr050_2100.pt",
+      "floor_step": 2000,
+      "ceiling_step": 2100,
+      "floor_cpu": 13.650437881999974,
+      "ceiling_cpu": 14.319514028999967
+    },
+    {
+      "seed": 2026122801,
+      "family": "forward",
+      "candidate": "2026122801_forward050_1800.pt",
+      "budget": 12.91035120399993,
+      "matched": true,
+      "floor": "2026122801_bp_lr050_1800.pt",
+      "ceiling": "2026122801_bp_lr050_1900.pt",
+      "floor_step": 1800,
+      "ceiling_step": 1900,
+      "floor_cpu": 12.268637519999984,
+      "ceiling_cpu": 12.956195382999992
+    },
+    {
+      "seed": 2026122802,
+      "family": "backward",
+      "candidate": "2026122802_cap_early_1800.pt",
+      "budget": 17.261150517000033,
+      "matched": true,
+      "floor": "2026122802_bp_lr050_2400.pt",
+      "ceiling": "2026122802_bp_lr050_2500.pt",
+      "floor_step": 2400,
+      "ceiling_step": 2500,
+      "floor_cpu": 16.818393876000158,
+      "ceiling_cpu": 17.9290551240002
+    },
+    {
+      "seed": 2026122802,
+      "family": "forward",
+      "candidate": "2026122802_forward050_1800.pt",
+      "budget": 14.85198856200012,
+      "matched": true,
+      "floor": "2026122802_bp_lr050_2100.pt",
+      "ceiling": "2026122802_bp_lr050_2200.pt",
+      "floor_step": 2100,
+      "ceiling_step": 2200,
+      "floor_cpu": 14.56091245500032,
+      "ceiling_cpu": 15.20327913300028
+    },
+    {
+      "seed": 2026122803,
+      "family": "backward",
+      "candidate": "2026122803_cap_early_1800.pt",
+      "budget": 17.146843940999844,
+      "matched": true,
+      "floor": "2026122803_bp_lr050_2400.pt",
+      "ceiling": "2026122803_bp_lr050_2500.pt",
+      "floor_step": 2400,
+      "ceiling_step": 2500,
+      "floor_cpu": 16.819042309999816,
+      "ceiling_cpu": 17.545109133999894
+    },
+    {
+      "seed": 2026122803,
+      "family": "forward",
+      "candidate": "2026122803_forward050_1800.pt",
+      "budget": 18.511992866000455,
+      "matched": true,
+      "floor": "2026122803_bp_lr050_2600.pt",
+      "ceiling": "2026122803_bp_lr050_2700.pt",
+      "floor_step": 2600,
+      "ceiling_step": 2700,
+      "floor_cpu": 18.245244565999904,
+      "ceiling_cpu": 18.978516348999882
+    },
+    {
+      "seed": 2026122804,
+      "family": "backward",
+      "candidate": "2026122804_cap_early_1800.pt",
+      "budget": 17.699222088000084,
+      "matched": true,
+      "floor": "2026122804_bp_lr050_2100.pt",
+      "ceiling": "2026122804_bp_lr050_2200.pt",
+      "floor_step": 2100,
+      "ceiling_step": 2200,
+      "floor_cpu": 16.942676796000285,
+      "ceiling_cpu": 17.843415514000355
+    },
+    {
+      "seed": 2026122804,
+      "family": "forward",
+      "candidate": "2026122804_forward050_1800.pt",
+      "budget": 16.407531717000055,
+      "matched": true,
+      "floor": "2026122804_bp_lr050_2000.pt",
+      "ceiling": "2026122804_bp_lr050_2100.pt",
+      "floor_step": 2000,
+      "ceiling_step": 2100,
+      "floor_cpu": 15.832034278000265,
+      "ceiling_cpu": 16.942676796000285
+    },
+    {
+      "seed": 2026122805,
+      "family": "backward",
+      "candidate": "2026122805_cap_early_1800.pt",
+      "budget": 19.05615698499999,
+      "matched": true,
+      "floor": "2026122805_bp_lr050_1700.pt",
+      "ceiling": "2026122805_bp_lr050_1800.pt",
+      "floor_step": 1700,
+      "ceiling_step": 1800,
+      "floor_cpu": 18.19863777399985,
+      "ceiling_cpu": 19.227262252999964
+    },
+    {
+      "seed": 2026122805,
+      "family": "forward",
+      "candidate": "2026122805_forward050_1800.pt",
+      "budget": 15.692732322999632,
+      "matched": true,
+      "floor": "2026122805_bp_lr050_1300.pt",
+      "ceiling": "2026122805_bp_lr050_1400.pt",
+      "floor_step": 1300,
+      "ceiling_step": 1400,
+      "floor_cpu": 14.73700713299975,
+      "ceiling_cpu": 15.876663271999803
+    },
+    {
+      "seed": 2026122806,
+      "family": "backward",
+      "candidate": "2026122806_cap_early_1800.pt",
+      "budget": 19.121491630999913,
+      "matched": true,
+      "floor": "2026122806_bp_lr050_2300.pt",
+      "ceiling": "2026122806_bp_lr050_2400.pt",
+      "floor_step": 2300,
+      "ceiling_step": 2400,
+      "floor_cpu": 18.928028446999846,
+      "ceiling_cpu": 20.035132453999893
+    },
+    {
+      "seed": 2026122806,
+      "family": "forward",
+      "candidate": "2026122806_forward050_1800.pt",
+      "budget": 19.31604152600056,
+      "matched": true,
+      "floor": "2026122806_bp_lr050_2300.pt",
+      "ceiling": "2026122806_bp_lr050_2400.pt",
+      "floor_step": 2300,
+      "ceiling_step": 2400,
+      "floor_cpu": 18.928028446999846,
+      "ceiling_cpu": 20.035132453999893
+    },
+    {
+      "seed": 2026122807,
+      "family": "backward",
+      "candidate": "2026122807_cap_early_1800.pt",
+      "budget": 15.331802547000024,
+      "matched": true,
+      "floor": "2026122807_bp_lr050_1800.pt",
+      "ceiling": "2026122807_bp_lr050_1900.pt",
+      "floor_step": 1800,
+      "ceiling_step": 1900,
+      "floor_cpu": 14.74528613100022,
+      "ceiling_cpu": 15.462657814000188
+    },
+    {
+      "seed": 2026122807,
+      "family": "forward",
+      "candidate": "2026122807_forward050_1800.pt",
+      "budget": 18.050377006999696,
+      "matched": true,
+      "floor": "2026122807_bp_lr050_2200.pt",
+      "ceiling": "2026122807_bp_lr050_2300.pt",
+      "floor_step": 2200,
+      "ceiling_step": 2300,
+      "floor_cpu": 17.860453234000254,
+      "ceiling_cpu": 18.966060057000313
+    },
+    {
+      "seed": 2026122808,
+      "family": "backward",
+      "candidate": "2026122808_cap_early_1800.pt",
+      "budget": 20.14159576500002,
+      "matched": true,
+      "floor": "2026122808_bp_lr050_2600.pt",
+      "ceiling": "2026122808_bp_lr050_2700.pt",
+      "floor_step": 2600,
+      "ceiling_step": 2700,
+      "floor_cpu": 19.570923009000495,
+      "ceiling_cpu": 20.297039587000455
+    },
+    {
+      "seed": 2026122808,
+      "family": "forward",
+      "candidate": "2026122808_forward050_1800.pt",
+      "budget": 13.460996279000454,
+      "matched": true,
+      "floor": "2026122808_bp_lr050_1800.pt",
+      "ceiling": "2026122808_bp_lr050_1900.pt",
+      "floor_step": 1800,
+      "ceiling_step": 1900,
+      "floor_cpu": 12.830521741999945,
+      "ceiling_cpu": 13.93961854000014
+    },
+    {
+      "seed": 2026122809,
+      "family": "backward",
+      "candidate": "2026122809_cap_early_1800.pt",
+      "budget": 20.013722000000286,
+      "matched": true,
+      "floor": "2026122809_bp_lr050_2200.pt",
+      "ceiling": "2026122809_bp_lr050_2300.pt",
+      "floor_step": 2200,
+      "ceiling_step": 2300,
+      "floor_cpu": 19.920141114999858,
+      "ceiling_cpu": 20.99478997399985
+    },
+    {
+      "seed": 2026122809,
+      "family": "forward",
+      "candidate": "2026122809_forward050_1800.pt",
+      "budget": 19.654084111999822,
+      "matched": true,
+      "floor": "2026122809_bp_lr050_2100.pt",
+      "ceiling": "2026122809_bp_lr050_2200.pt",
+      "floor_step": 2100,
+      "ceiling_step": 2200,
+      "floor_cpu": 18.83921254300001,
+      "ceiling_cpu": 19.920141114999858
+    }
+  ],
+  "all_training_complete": true,
+  "test_generated": false,
+  "rule": "ceiling receives >= candidate recorded training CPU time; floor descriptive; no accuracy-based checkpoint selection"
+}

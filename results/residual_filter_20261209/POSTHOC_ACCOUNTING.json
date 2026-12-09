@@ -1,0 +1,13 @@
+{
+  "main_optimizer_updates": 302400,
+  "preflight_optimizer_updates": 8,
+  "independent_review_gradient_evaluations": 2,
+  "semantic_slice_model_evaluations": 30,
+  "semantic_slice_optimizer_updates": 0,
+  "cap_geometry": "notes/cap_geometry_checks.json",
+  "main_adoption_unchanged": true,
+  "cap_geometry_autograd_calls": 4,
+  "cap_geometry_optimizer_updates": 0,
+  "cap_geometry_algebra_cases": 22,
+  "cap_geometry_epsilon_cases": 2
+}
