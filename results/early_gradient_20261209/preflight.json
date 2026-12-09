@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "seed": 2026122600,
+      "exact_error": 0.0,
+      "clone_equal": true
+    },
+    {
+      "seed": 2026122601,
+      "exact_error": 0.0,
+      "clone_equal": true
+    }
+  ],
+  "optimizer_updates": 6
+}

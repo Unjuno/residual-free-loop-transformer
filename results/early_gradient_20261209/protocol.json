@@ -1,0 +1,76 @@
+{
+  "base_commit": "d2c1319fac079f06708aa37e3712a1e4d365ccbf",
+  "seeds": [
+    2026122600,
+    2026122601,
+    2026122602,
+    2026122603,
+    2026122604,
+    2026122605,
+    2026122606,
+    2026122607,
+    2026122608,
+    2026122609
+  ],
+  "modes": [
+    "bp",
+    "hybrid",
+    "early_adapt",
+    "early_fixed",
+    "random_early",
+    "random_late"
+  ],
+  "steps": 1800,
+  "cutoff": 300,
+  "extension": 3600,
+  "validation": [
+    2026122610,
+    2026122611,
+    512
+  ],
+  "locked_test": [
+    2026122612,
+    2026122613,
+    2048
+  ],
+  "checks": [
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    600,
+    900,
+    1200,
+    1500,
+    1800
+  ],
+  "model": "A residual-on width32, 8 untied sublayers, 4 heads, 17 tokens, 51424 parameters, batch16",
+  "optimizer": "AdamW .001, wd .01, global clip1, warmup30, foreach=False; no reset at switch",
+  "policy": "Hybrid identical to prior max4 tau .10; early_adapt uses exact shared prefix then native BP; early_fixed k4 all steps 1..300; random_early and random_late k4 count matched to each hybrid prefix; late sampled from 301..1800; random independent RNG; all other steps BP; no eval-based choices. BP extension uses same optimizer and stream. Hybrid computed first, then early_adapt, fixed, random early/late, then BP; within-seed execution order not randomized. Timing includes data sampling/hash, forward, VJP, stop, clip, optimizer; excludes diagnostics, validation, snapshots/IO. Prefix time attributed logically to both arms. Process CPU time primary; wall secondary, not controlled hardware throughput. Baseline checkpoints 1800..3600 every100. Time-match choose largest checkpoint with CPU <= candidate final CPU, only if candidate budget >= BP1800 and <= BP3600; else not matched. No inference/selection from Test until all 60 finished.",
+  "primary": "Six two-sided paired t intervals, Bonferroni familywise 95%: early_adapt vs BP OOD and ID, early_fixed vs BP OOD and ID, early_adapt vs random_early OOD, random_early vs random_late OOD. All on fresh locked test; no selection after test. Eligibility per early_adapt/fixed: mean OOD gain >2pp, adjusted lower>0, adjusted ID lower>-2pp, median CPU ratio<=1.10. Otherwise not adopted. Other comparisons exploratory. Timing matched results descriptive, no GPU claim.",
+  "sources": {
+    "early.py": "d6498bcaa5427b653598670883fa8c0956617bbc780508a8281b01761a2d5e6a"
+  },
+  "prior_sources": {
+    "adaptive.py": "f37b6d88b24aa31e02f09f92235553616b34bd09887b0661f4d6685d2e308597",
+    "experiment.py": "4a864cac583631cbf14cc3c1e25685f8dcc62c158b74aba550932d73bc2c6205",
+    "fast_directional.py": "b4ac9b5029955b5b10cd894500e8cc917be144ee136ef3825f924c12cdabc458",
+    "pilot.py": "066b7b7983be6835c801c3137d6045d10fc09d910ac53abe3357626634674b48",
+    "residual_feedback.py": "ea6aeff5bfc9c0afe79158883eb2bdf7edab164176cf44375041539bf20257d4",
+    "train_feedback.py": "8de9326fd97061394cf25d4f570a14cbc88ce322d4febb6f75092003d6d65038"
+  },
+  "prior_archive_sha256": "e0729aa0d4bbb51648c3bcf2dfa92e67bcfb18e0ce80ade2017e191c2933cac7",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "cpu": "model name\t: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "quota": "400000 100000",
+    "clock": "not fixed or measured",
+    "workers": 4,
+    "threads": 1,
+    "backend": "CPU FP32 math SDPA, deterministic"
+  }
+}
