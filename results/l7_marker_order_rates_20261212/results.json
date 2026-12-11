@@ -1,0 +1,213 @@
+{
+  "schema": "rflt.paired_marker_order.v1",
+  "evidence": {
+    "build": "a393a87267675cab553ec0c65ee21838791f74bc4f19f81859764f3ef9843ced",
+    "source_sha256": "5be5b85a0452bc9239c25f6b3a73e72bf82b5d472bc8d44bc08d4afcff83fe1a",
+    "python_version": "3.15.2",
+    "fuel_used": 158573419,
+    "exit_code": 0,
+    "stop_observed": true
+  },
+  "results": [
+    {
+      "arch": "ORDER",
+      "updates": 72,
+      "metrics": [
+        "cross_entropy",
+        "accuracy"
+      ],
+      "rows": [
+        {
+          "seed": 31,
+          "sizes": [
+            48,
+            16,
+            16,
+            128
+          ],
+          "fixed_validation": [
+            0.024100439567806116,
+            1
+          ],
+          "comparisons": {
+            "fixed": {
+              "id": [
+                0.02757922144435281,
+                1
+              ],
+              "ood": [
+                0.04491320021550428,
+                1
+              ],
+              "coefficients": [
+                0.5
+              ]
+            },
+            "shared": {
+              "id": [
+                0.009034515685431128,
+                1
+              ],
+              "ood": [
+                0.011528620059150962,
+                1
+              ],
+              "coefficients": [
+                0.9
+              ]
+            },
+            "layer": {
+              "id": [
+                0.010238677810638773,
+                1
+              ],
+              "ood": [
+                0.015191982812353278,
+                1
+              ],
+              "coefficients": [
+                0.5326584819396722,
+                0.9,
+                0.9
+              ]
+            },
+            "gain": {
+              "id": [
+                0.006028317704978045,
+                1
+              ],
+              "ood": [
+                0.010562997326805011,
+                1
+              ],
+              "coefficients": [
+                0.9,
+                0.9,
+                0.9
+              ]
+            }
+          }
+        },
+        {
+          "seed": 47,
+          "sizes": [
+            48,
+            16,
+            16,
+            128
+          ],
+          "fixed_validation": [
+            0.03959823368799813,
+            1
+          ],
+          "comparisons": {
+            "fixed": {
+              "id": [
+                0.03672991224895651,
+                1
+              ],
+              "ood": [
+                0.06405030626448228,
+                1
+              ],
+              "coefficients": [
+                0.5
+              ]
+            },
+            "shared": {
+              "id": [
+                0.01131622168900051,
+                1
+              ],
+              "ood": [
+                0.014921862027892184,
+                1
+              ],
+              "coefficients": [
+                0.9
+              ]
+            },
+            "layer": {
+              "id": [
+                0.009168137664228056,
+                1
+              ],
+              "ood": [
+                0.012851897418163706,
+                1
+              ],
+              "coefficients": [
+                0.6371153908540815,
+                0.9,
+                0.9
+              ]
+            },
+            "gain": {
+              "id": [
+                0.007751742917056869,
+                1
+              ],
+              "ood": [
+                0.011868540593782801,
+                1
+              ],
+              "coefficients": [
+                0.9,
+                0.9,
+                0.9
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "arch": "BAG",
+      "updates": 72,
+      "metrics": [
+        "cross_entropy",
+        "accuracy"
+      ],
+      "rows": [
+        {
+          "seed": 31,
+          "sizes": [
+            48,
+            16,
+            16,
+            128
+          ],
+          "fixed_validation": [
+            0.6931472487914383,
+            0.5
+          ],
+          "comparisons": {},
+          "invariant_accuracy": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "seed": 47,
+          "sizes": [
+            48,
+            16,
+            16,
+            128
+          ],
+          "fixed_validation": [
+            0.6931471888275168,
+            0.5
+          ],
+          "comparisons": {},
+          "invariant_accuracy": [
+            0.5,
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  ]
+}
