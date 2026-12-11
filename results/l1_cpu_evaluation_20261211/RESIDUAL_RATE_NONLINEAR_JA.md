@@ -20,7 +20,7 @@
 
 目的値の平均、小さいほど良い。ランダム18ケースには悪化の反例は出なかった（0/18）。同じ初期比較では未使用入力も全18ケースで悪化なし。ただしモデルも目標も人工的で、学習時の一般化を測っていない。実測を見て採用した62ステップのうち縮小が必要だったのは1回。順伝播の解析微分を入力方向の中心差分で検算し、最大絶対差は3.27×10⁻¹¹。
 
-[18ケースのコード](../../experiments/l1_cpu_evaluation/residual_rate_nonlinear_l1.py)・[二層のコード](../../experiments/l1_cpu_evaluation/residual_rate_counterexample_l1.py)。次は、人工的な目標微分の代わりに、独立した検証データ上のタスク損失で率を選び、固定率・共通の学習率係数・層別係数を同じデータと予算で比較する。ここでは実行していない。
+[18ケースのコード](../../experiments/l1_cpu_evaluation/residual_rate_nonlinear_l1.py)・[二層のコード](../../experiments/l1_cpu_evaluation/residual_rate_counterexample_l1.py)。次は、人工的な目標微分の代わりに、独立した検証データ上のタスク損失で率を選び、固定の残差率・全層共通の調整可能な残差率・層別の残差率を同じデータと予算で比較する。ここでは実行していない。
 
 ```json
 [
