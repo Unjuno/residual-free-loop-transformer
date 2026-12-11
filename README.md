@@ -95,3 +95,12 @@ Two finite, preregistered studies completed:60 local-adjoint-transport runs and4
 
 ### 2026-12-11 — L1 CPU replay and residual-cap boundary
 The pinned public linear-DAG audit ran all 240 rows on L1; the exact k=8 maximum relative error was 8.54e−16. A separate 891-case frozen FP64 diagnostic maps the denominator-clamp sign reversal region and distinguishes it from a parameter-space sign flip. No training, unpublished JRGO, speed claim, or Test evaluation. [Report and reproducibility](results/l1_cpu_evaluation_20261211/REPORT_JA.md).
+
+### 2026-12-12 — Residual-rate optimization and L1 validation
+
+A conditional method for choosing residual rates across architectures, not a single universal rate. The experiments distinguish the frozen local objective, nonlinear re-evaluation, task loss, and transfer to new structures. All are bounded CPU studies on the existing L1; none use unpublished JRGO or reproduce the original PyTorch training.
+
+- [Optimization rule and fixed-linearization experiment](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_THEORY_JA.md)
+- [Nonlinear counterexample and true rate-gradient check](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_NONLINEAR_JA.md)
+- [Matched learning task](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_TRAINING_JA.md) and [new-seed calibration / shrinkage](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_CALIBRATION_JA.md)
+- [Leave-one-topology-out transfer with public addition data](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_PILOT_TRANSFER_JA.md) and [scale-normalized follow-up](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_PILOT_SCALE_JA.md)
