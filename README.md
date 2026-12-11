@@ -104,3 +104,4 @@ A conditional method for choosing residual rates across architectures, not a sin
 - [Nonlinear counterexample and true rate-gradient check](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_NONLINEAR_JA.md)
 - [Matched learning task](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_TRAINING_JA.md) and [new-seed calibration / shrinkage](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_CALIBRATION_JA.md)
 - [Leave-one-topology-out transfer with public addition data](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_PILOT_TRANSFER_JA.md) and [scale-normalized follow-up](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_PILOT_SCALE_JA.md)
+- [Trained branches on the same public addition generator](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_PILOT_TRAIN_JA.md) and [worst-calibration residual-rate objective](results/l1_cpu_evaluation_20261211/RESIDUAL_RATE_MINIMAX_JA.md)
