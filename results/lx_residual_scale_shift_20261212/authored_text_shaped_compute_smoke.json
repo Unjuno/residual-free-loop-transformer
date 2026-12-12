@@ -1,0 +1,36 @@
+{
+  "scope": "Compute-shape measurement only, synthetic random features and labels, no corpus acquisition, validation selection, or held-out labels. Complete pass under fixed study fuel for one training shape does not establish data preparation, real-task trainability or accuracy.",
+  "plan_commit": "b44f7b5d9140dadc03ac9e460ef971b8b8b93d8d",
+  "runtime_build": "a8db995fed08c4f0b9e81fa763e44b929080354c929ce404053160c78712caaf",
+  "source_sha256": "b2f9c2e7be5fbf5ec172459fe8126ec21973c5cb86088d8b5d34e1a1f5452e61",
+  "source": "import json,numpy as np\nrng=np.random.default_rng(172)\nB,D,V,steps=32,16,32,40\nM=rng.standard_normal((steps,B,D))\nS=rng.standard_normal((steps,B,D))\nY=rng.integers(0,V,size=(steps,B))\np0=(rng.normal(0,.1,(D,D)),np.zeros(D),rng.normal(0,.1,(D,V)),np.zeros(V))\nix=np.arange(B)\nz0=M[0]@p0[0]+p0[1]\nr=max(1e-6,float(np.sqrt(np.mean((z0/(1+np.abs(z0)))**2))))\nlast=[]\nfor alpha in (0.,.25,1.,2.):\n    W,b,A,c=(v.copy() for v in p0)\n    for m,s,y in zip(M,S,Y):\n        z=m@W+b\n        inv=1/(1+np.abs(z))\n        h=z*inv/r+alpha*s\n        logits=h@A+c\n        logits-=np.max(logits,axis=1,keepdims=True)\n        p=np.exp(logits)\n        total=np.sum(p,axis=1,keepdims=True)\n        loss=float(np.mean(np.log(total[:,0])-logits[ix,y]))\n        delta=p/total\n        delta[ix,y]-=1\n        delta/=B\n        signal=(delta@A.T)*inv**2/r\n        W-=.03*(m.T@signal);b-=.03*signal.sum(axis=0)\n        A-=.03*(h.T@delta);c-=.03*delta.sum(axis=0)\n    if not np.isfinite(loss) or not all(np.isfinite(v).all() for v in (W,b,A,c)):\n        raise ValueError(\"synthetic numerical check failed\")\n    last.append(loss)\nprint(json.dumps({\"fixture\":\"synthetic-training-shape-v1\",\"steps_per_rate\":steps,\"rates\":[0,.25,1,2],\"shape\":[B,D,V],\"float\":\"float64\",\"dense_mac\":steps*4*B*(2*D*D+3*D*V),\"terminal_losses\":last},allow_nan=False,separators=(',',':')))\n",
+  "stdout_bytes": 237,
+  "exit_code": 0,
+  "stop_observed": true,
+  "stdout_truncated": false,
+  "fuel": 117613104,
+  "study_fuel_gate": 325000000,
+  "observation": {
+    "fixture": "synthetic-training-shape-v1",
+    "steps_per_rate": 40,
+    "rates": [
+      0,
+      0.25,
+      1,
+      2
+    ],
+    "shape": [
+      32,
+      16,
+      32
+    ],
+    "float": "float64",
+    "dense_mac": 10485760,
+    "terminal_losses": [
+      3.5130771202841204,
+      3.5316254989441926,
+      3.6299147877918987,
+      3.8050254271586024
+    ]
+  }
+}
