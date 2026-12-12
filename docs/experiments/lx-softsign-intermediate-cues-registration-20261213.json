@@ -1,0 +1,54 @@
+{
+  "schema": "rflt.intermediate-cues-registration/v1",
+  "harness_commit": "772646c3744b362f5f4bdaa9833f5cf2cb07a938",
+  "design_commit": "b19ba24e49ecb44d536fc4191e760868fa4bdd33",
+  "runtime_build": "a8db995fed08c4f0b9e81fa763e44b929080354c929ce404053160c78712caaf",
+  "new_seeds": [
+    31121,
+    31123,
+    31139,
+    31147
+  ],
+  "prior_published_distinct_seeds_audited": 47,
+  "overlap": [],
+  "historical_seed_excluded": 27239,
+  "angles": [
+    "pi/6",
+    "pi/3"
+  ],
+  "rate_order": [
+    0,
+    0.25,
+    1,
+    2
+  ],
+  "choice_is_rate_index": true,
+  "nearest_map_indices": [
+    0,
+    3
+  ],
+  "validation_endpoints_indices": [
+    0,
+    3
+  ],
+  "ties": "first listed option",
+  "primary": {
+    "definition": "Average across two angles per seed of endpoint-validation test MSE minus full-validation test MSE.",
+    "min_mean": 0.01,
+    "min_favorable_seeds": 3,
+    "strict_favorable_delta": 0.000001
+  },
+  "gates": {
+    "per_angle_min_learnable_seeds": 3,
+    "learnability_min_gain_over_train_mean": 0.05,
+    "null_max_favorable_seeds": 2,
+    "null_gain_threshold": 0.05,
+    "all_receipts_complete": true,
+    "exclusive_fuel_cap": 325000000,
+    "stdout_max": 3500,
+    "source_max": 16384
+  },
+  "null": "First angle's entire noisy labels independently permuted within train, validation, and test, using PCG64 SeedSequence([seed,0x4D495831,split_id]); same input/splits and no fresh replicate.",
+  "secondary": "Nearest fixed endpoint comparisons and exact difference in selected rates are descriptive. Failure of a gate is inconclusive, not evidence of leakage or equivalence.",
+  "scope": "Single softsign branch, two fixed synthetic cue mixtures, and four new seeds. No general architecture, transfer, or α optimum claim."
+}
