@@ -2,6 +2,19 @@
 
 Public research: residual-free forward computation routes and backward-only gradient transformations. 日本語の研究報告と再現コードを公開する。
 
+## L1での残差係数の追試（2026-12-12〜13 JST）
+
+残差係数 α は、この実験では `非線形分岐の出力 + α × スキップ入力` のスキップ側に掛ける値です。結果は、各課題・学習予算を固定した合成実験に限ります。比較単位はseedであり、同じseedの課題・条件を独立な反復として数えていません。
+
+| 事前登録した比較 | 結果 |
+| --- | --- |
+| [入力スケール変動：検証で選んだ α と固定 α=2](results/lx_residual_scale_shift_20261212/fixed2_independent_evaluation.json) | 8 seed中7件で同じ値を選択。異なる1件では固定値が良く、この条件では選び分けの利点は未判定。 |
+| [等分散の合成2課題：検証選択と固定 α=1／2](results/lx_residual_scale_shift_20261212/matched_pool_skip_cues_independent.json) | 新規8件全てで、2課題平均のテストMSEは検証選択が両固定値より低下。平均差は −0.167677／−0.254859。全件で平均予測は α=0、差の予測は α=2 を選んだ。 |
+| [softsignへの移植：課題別の固定ルールと選び直し](results/lx_residual_scale_shift_20261212/softsign_transfer_independent.json) | 別の新規8件で、移植した (0, 2) が選び直しと全件一致。観測した損失差は0。同等性の証明でも、異なるseed群を用いたtanhとsoftsignの性能比較でもない。 |
+| [中間条件：端点0・2だけの選択と、全4候補からの選択](results/lx_residual_scale_shift_20261212/intermediate_cues_independent.json) | 新規4件で3改善・1同値、平均テストMSEは全候補側が0.052359低く、事前登録基準を満たした。端点のみの場合と選択が異なる箇所では全て α=1。両課題の学習可能性は4/4、シャッフル対照で基準以上の改善は0/4。 |
+
+[中間条件の事前登録](docs/experiments/lx-softsign-intermediate-cues-registration-20261213.json)・[独立に再計算した監査](docs/experiments/lx-intermediate-cues-audit-20261213.md)。ここで示したのは、特定の合成課題と固定計算予算で中間の候補が有用だったことまでです。一般のアーキテクチャでの最適係数や、実テキストでの性能は未確認です。
+
 ## Matched residual controls (2026-12-06 JST)
 - 72 new trainings, 108,000 updates, three new paired seeds; residual on/off × identical routes × identity/Gain2. All 72 independent Test evaluations completed.
 - Memory: A / BCABC reached 100% with and without residuals. Mod4 AB / BC / CA standard backward OOD: residual-free 64.56%, residual 77.06%; residual-free lost in all three seeds. No established accuracy superiority from residual removal.
