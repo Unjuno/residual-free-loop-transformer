@@ -1,0 +1,109 @@
+{
+  "scope": "Historical seed 27239 wiring only; no registered fresh cohort, not evidence for full-grid benefit, and no scope changes based on the historical outcomes.",
+  "plan_commit": "b19ba24e49ecb44d536fc4191e760868fa4bdd33",
+  "runtime_build": "a8db995fed08c4f0b9e81fa763e44b929080354c929ce404053160c78712caaf",
+  "source_sha256": "20102fecad10b1b23e21857a84bc371e439ef8b393e1a4336789036684b698f1",
+  "source_bytes": 15061,
+  "source": "import sys, types\nm=types.ModuleType(\"lx_trainable81_sweep\");sys.modules[\"lx_trainable81_sweep\"]=m\nexec(compile(\"\\\"\\\"\\\"Fixed full trainable residual sweep, one declared seed per L1 job.\\\"\\\"\\\"\\nimport json\\nimport numpy as np\\n\\ndef forward(p,m,s,alpha,r):\\n    u=np.tanh(m@p[:64].reshape(8,8)+p[64:72])\\n    return (u/r+alpha*s)@p[72:80]+p[80]\\n\\ndef gradient(p,m,s,y,alpha,r):\\n    u=np.tanh(m@p[:64].reshape(8,8)+p[64:72])\\n    h=u/r+alpha*s\\n    e=h@p[72:80]+p[80]-y\\n    d=(2/len(y))*e\\n    w=d[:,None]*p[None,72:80]*(1-u*u)/r\\n    grad=np.concatenate(((m.T@w).ravel(),w.sum(axis=0),h.T@d,np.array([d.sum()])))\\n    return float(np.mean(e*e)), grad\\n\\n\\nSEED = None  # An authenticated L1 client replaces this only with one named seed.\\nSEEDS=(191,193,197,199)\\nARCH=(\\\"pooled_mlp\\\",\\\"causal_conv\\\",\\\"causal_attention\\\")\\nTASKS=(\\\"prefix\\\",\\\"last\\\",\\\"mix\\\",\\\"shuffled_mix\\\")\\nRATES=(0.,.25,1.,2.)\\nTRAIN, VAL, TEST = slice(0,64),slice(64,96),slice(96,160)\\n\\ndef make_seed(seed):\\n    rng=np.random.default_rng(seed)\\n    x=rng.standard_normal((160,6,8))\\n    m0=x.mean(axis=1)\\n    m1=x[:,-3:].mean(axis=1)\\n    q=x[:,-1]@(rng.standard_normal((8,8))/np.sqrt(8))\\n    k=x@(rng.standard_normal((8,8))/np.sqrt(8))\\n    a=np.einsum(\\\"nd,ntd->nt\\\",q,k)/np.sqrt(8)\\n    a=np.exp(a-a.max(axis=1,keepdims=True)); a/=a.sum(axis=1,keepdims=True)\\n    m2=np.einsum(\\\"nt,ntd->nd\\\",a,x)\\n    p,l=x[:,:-1,0].mean(axis=1),x[:,-1,0]\\n    y=[v+rng.normal(0,.1,len(x)) for v in (p,l,.5*(p+l))]\\n    c=y[-1].copy()\\n    for sl in (TRAIN,VAL,TEST): c[sl]=rng.permutation(c[sl])\\n    y.append(c)\\n    p0=np.concatenate((rng.normal(0,.15,64),np.zeros(8),rng.normal(0,.15,8),[0.]))\\n    return (m0,m1,m2), x[:,-1], y, p0\\n\\ndef mse(e):\\n    return float(np.mean(e*e))\\n\\ndef run_seed(seed):\\n    assert seed in SEEDS\\n    ms,s,ys,p0=make_seed(seed)\\n    assert p0.size==81 and all(m.shape==(160,8) for m in ms)\\n    norms=[max(1e-6,float(np.sqrt(np.mean(np.tanh(m[TRAIN]@p0[:64].reshape(8,8)+p0[64:72])**2))))\\n           for m in ms]\\n    output={}\\n    for name,y in zip(TASKS,ys):\\n        z=p0[72:].copy()\\n        for _ in range(40):\\n            err=s[TRAIN]@z[:8]+z[8]-y[TRAIN]\\n            z-=.03*(2/64)*np.concatenate((s[TRAIN].T@err,[err.sum()]))\\n        diagnostic=mse(s[TEST]@z[:8]+z[8]-y[TEST])\\n        matrix=[]\\n        for m,r in zip(ms,norms):\\n            line=[]\\n            for alpha in RATES:\\n                p=p0.copy()\\n                for _ in range(40):\\n                    _,g=gradient(p,m[TRAIN],s[TRAIN],y[TRAIN],alpha,r)\\n                    p-=.03*g\\n                assert np.all(np.isfinite(p))\\n                errs=[mse(forward(p,m[sl],s[sl],alpha,r)-y[sl]) for sl in (VAL,TEST)]\\n                assert np.all(np.isfinite(errs))\\n                line.append(errs)\\n            matrix.append(line)\\n        choice=[min(range(len(RATES)),key=lambda i:row[i][0]) for row in matrix]\\n        # Test outcomes preserved for every candidate; choice uses unrounded validation only.\\n        output[name]={\\\"selection\\\":choice,\\\"errors\\\":[[[round(v,7) for v in e] for e in line] for line in matrix],\\n                      \\\"skip_only_test_mse\\\":round(diagnostic,7)}\\n    return {\\\"seed\\\":seed,\\\"architecture\\\":ARCH,\\\"alphas\\\":RATES,\\\"errors_order\\\":[\\\"validation_mse\\\",\\\"heldout_mse\\\"],\\n            \\\"results\\\":output}\\n\\nif __name__==\\\"__main__\\\":\\n    if SEED is None:\\n        import sys\\n        SEED=int(sys.argv[1])\\n    print(json.dumps(run_seed(SEED),separators=(\\\",\\\",\\\":\\\")))\\n\",\"lx_trainable81_sweep\",'exec'),m.__dict__)\nm=types.ModuleType(\"lx_residual_scale_shift\");sys.modules[\"lx_residual_scale_shift\"]=m\nexec(compile(\"\\\"\\\"\\\"Paired held-out input-scale diagnostic; see docs/experiments/lx-residual-input-scale-shift-20261212.md.\\\"\\\"\\\"\\nimport json\\nimport sys\\n\\nimport numpy as np\\nfrom lx_trainable81_sweep import ARCH, RATES, SEEDS, TEST, TRAIN, VAL, forward, gradient\\n\\nSHIFTS = ((1., 1.), (.5, 1.), (2., 1.), (1., .5), (1., 2.))\\nTASKS = (\\\"prefix\\\", \\\"last\\\", \\\"mix\\\")\\n\\n\\ndef mixers(x, wq, wk):\\n    q, k = x[:, -1] @ wq, x @ wk\\n    a = np.einsum(\\\"nd,ntd->nt\\\", q, k) / np.sqrt(8)\\n    a = np.exp(a - a.max(axis=1, keepdims=True))\\n    a /= a.sum(axis=1, keepdims=True)\\n    return x.mean(axis=1), x[:, -3:].mean(axis=1), np.einsum(\\\"nt,ntd->nd\\\", a, x)\\n\\n\\ndef signals(x):\\n    prefix, last = x[:, :-1, 0].mean(axis=1), x[:, -1, 0]\\n    return prefix, last, .5 * (prefix + last)\\n\\n\\ndef inputs(seed):\\n    # Preserve the baseline RNG order, including the shuffled-control draws.\\n    rng = np.random.default_rng(seed)\\n    x = rng.standard_normal((160, 6, 8))\\n    wq, wk = (rng.standard_normal((8, 8)) / np.sqrt(8) for _ in range(2))\\n    noise = tuple(rng.normal(0, .1, len(x)) for _ in TASKS)\\n    targets = tuple(f + e for f, e in zip(signals(x), noise))\\n    dummy = targets[-1].copy()\\n    for sl in (TRAIN, VAL, TEST):\\n        dummy[sl] = rng.permutation(dummy[sl])\\n    p0 = np.concatenate((rng.normal(0, .15, 64), np.zeros(8), rng.normal(0, .15, 8), [0.]))\\n    return x, wq, wk, targets, noise, p0\\n\\n\\ndef heldout(x, noises, c, l):\\n    xx = x[TEST].copy()\\n    xx[:, :-1] *= c\\n    xx[:, -1] *= l\\n    return xx, tuple(f + e[TEST] for f, e in zip(signals(xx), noises))\\n\\n\\ndef mse(residual):\\n    return float(np.mean(residual**2))\\n\\n\\ndef evaluate(seed, tasks=TASKS):\\n    if seed not in SEEDS:\\n        raise ValueError(\\\"seed not preregistered\\\")\\n    return _evaluate(seed, tasks)\\n\\n\\ndef _evaluate(seed, tasks, *, diagnostic=None):\\n    x, wq, wk, targets, noises, p0 = inputs(seed)\\n    ms, skip = mixers(x, wq, wk), x[:, -1]\\n    norms = [max(1e-6, float(np.sqrt(np.mean(np.tanh(m[TRAIN] @ p0[:64].reshape(8, 8) +\\n                        p0[64:72])**2)))) for m in ms]\\n    regimes = []\\n    for c, l in SHIFTS:\\n        xt, yt = heldout(x, noises, c, l)\\n        regimes.append((mixers(xt, wq, wk), xt[:, -1], yt))\\n    for i,y in enumerate(targets):\\n        np.testing.assert_array_equal(regimes[0][2][i], y[TEST])\\n    out = {}\\n    for task in tasks:\\n        i = TASKS.index(task)\\n        y = targets[i]\\n        z = p0[72:].copy()\\n        for _ in range(40):\\n            err = skip[TRAIN] @ z[:8] + z[8] - y[TRAIN]\\n            z -= .03 * (2/64) * np.concatenate((skip[TRAIN].T @ err, [err.sum()]))\\n        error = np.empty((len(ARCH), len(RATES), len(SHIFTS)))\\n        val = np.empty((len(ARCH), len(RATES)))\\n        for a,(m,r) in enumerate(zip(ms, norms)):\\n            for b,alpha in enumerate(RATES):\\n                p = p0.copy()\\n                for _ in range(40):\\n                    _, g = gradient(p, m[TRAIN], skip[TRAIN], y[TRAIN], alpha, r)\\n                    p -= .03*g\\n                if not np.all(np.isfinite(p)):\\n                    raise ValueError(\\\"nonfinite fit\\\")\\n                if diagnostic is not None and task == \\\"mix\\\" and a == 0 and alpha == 1.:\\n                    diagnostic(p, m[TRAIN], skip[TRAIN], r)\\n                val[a,b] = mse(forward(p,m[VAL],skip[VAL],alpha,r) - y[VAL])\\n                for k,(mm,ss,yy) in enumerate(regimes):\\n                    error[a,b,k] = mse(forward(p,mm[a],ss,alpha,r) - yy[i])\\n        skip_err = [mse(s @ z[:8] + z[8] - yy[i]) for _,s,yy in regimes]\\n        v0 = mse(y[TEST] - y[TEST].mean())\\n        if not (np.isfinite(error).all() and np.isfinite(val).all() and\\n                np.isfinite(skip_err).all() and np.isfinite(v0) and v0 > 0):\\n            raise ValueError(\\\"nonfinite output or zero unshifted target variance\\\")\\n        out[task] = dict(selected=val.argmin(axis=1).tolist(), validation=val,\\n                         errors=error, skip=skip_err, base_target_var=v0)\\n    return out\\n\\n\\ndef primary_json(seed):\\n    row = evaluate(seed, (\\\"mix\\\",))[\\\"mix\\\"]\\n    # Each row of mse: [validation-selected, fixed alpha=0, fixed alpha=1].\\n    scores = np.stack([row[\\\"errors\\\"][a, [b, 0, 2]].T for a,b in enumerate(row[\\\"selected\\\"])])\\n    identity = row[\\\"errors\\\"][:, :, 0]\\n    return json.dumps(dict(seed=seed, arch=ARCH, rates=RATES, shifts=SHIFTS, selected=row[\\\"selected\\\"],\\n        mse=scores.tolist(), identity=identity.tolist(), validation=row[\\\"validation\\\"].tolist(),\\n        skip=row[\\\"skip\\\"], base_target_var=row[\\\"base_target_var\\\"]),\\n        allow_nan=False,separators=(\\\",\\\",\\\":\\\"))\\n\\n\\nif __name__ == \\\"__main__\\\":\\n    print(primary_json(int(sys.argv[1])))\\n\",\"lx_residual_scale_shift\",'exec'),m.__dict__)\nm=types.ModuleType(\"lx_matched_cues\");sys.modules[\"lx_matched_cues\"]=m\nexec(compile(\"\\\"\\\"\\\"Matched pool/skip synthetic cues; no fresh seeds are registered here.\\\"\\\"\\\"\\nimport json\\n\\nimport numpy as np\\nimport lx_residual_scale_shift as H\\n\\nSPLITS = (H.TRAIN, H.VAL, H.TEST)\\n\\n\\ndef targets(x, noise):\\n    p = x[:, :-1, 0].mean(axis=1)\\n    l = x[:, -1, 0]\\n    m = x[:, :, 0].mean(axis=1)\\n    return np.stack((np.sqrt(6)*m, (p-l)/np.sqrt(6/5))) + noise\\n\\n\\ndef fit_one(m, s, y, p0, r, alpha, *, backend=H):\\n    p = p0.copy()\\n    tr = H.TRAIN\\n    for _ in range(40):\\n        _, g = backend.gradient(p, m[tr], s[tr], y[tr], alpha, r)\\n        p -= .03*g\\n    if not np.isfinite(p).all():\\n        raise ValueError(\\\"nonfinite fitted model\\\")\\n    return p\\n\\n\\ndef ols_scores(m, s, y):\\n    tr, _, te = SPLITS\\n    cols = (np.ones(len(y)), m[:, 0], s[:, 0])\\n    out = []\\n    for inds in ((0,), (0,1), (0,2), (0,1,2)):\\n        a = np.column_stack([cols[i] for i in inds])\\n        w, _, rank, _ = np.linalg.lstsq(a[tr],y[tr],rcond=None)\\n        if rank != len(inds):\\n            raise ValueError(\\\"rank-deficient baseline\\\")\\n        out.append(H.mse(a[te]@w-y[te]))\\n    return out\\n\\n\\ndef evaluate(x, p0, y, *, backend=H):\\n    tr, va, te = SPLITS\\n    m, s = x.mean(axis=1), x[:,-1]\\n    phi = np.tanh if backend is H else backend.phi\\n    r = max(1e-6,float(np.sqrt(np.mean(phi(m[tr]@p0[:64].reshape(8,8)+p0[64:72])**2))))\\n    rows = []\\n    for yy in y:\\n        ps = [fit_one(m,s,yy,p0,r,a,backend=backend) for a in H.RATES]\\n        val = [H.mse(backend.forward(p,m[va],s[va],a,r)-yy[va]) for p,a in zip(ps,H.RATES)]\\n        selected = int(np.argmin(val))\\n        test = [H.mse(backend.forward(p,m[te],s[te],a,r)-yy[te]) for p,a in zip(ps,H.RATES)]\\n        ols = ols_scores(m,s,yy)\\n        if not np.isfinite(val+test+ols).all():\\n            raise ValueError(\\\"nonfinite evaluation\\\")\\n        rows.append(dict(selected=H.RATES[selected],valid=val,test=test,ols=ols,params=ps,norm=r))\\n    return rows\\n\\n\\ndef report(seed, allowlist, *, backend=H):\\n    if type(seed) is not int or seed not in allowlist:\\n        raise ValueError(\\\"unregistered seed\\\")\\n    x,_,_,_,noises,p0 = H.inputs(seed)\\n    noise = noises[0]\\n    te = H.TEST\\n    m, s = x.mean(axis=1), x[:,-1]\\n    y = targets(x,noise)\\n    cf = x[te].copy()\\n    delta = .5\\n    cf[:,:-1,0] -= delta/5\\n    cf[:,-1,0] += delta\\n    mc, sc = cf.mean(axis=1), cf[:,-1]\\n    yc = targets(cf,noise[te])\\n    def maxerr(v):\\n        return float(np.max(np.abs(v)))\\n    checks = [maxerr(mc-m[te]),maxerr(yc[0]-y[0,te]),maxerr(yc[1]-y[1,te]+6*delta/(5*np.sqrt(6/5)))]\\n    rows = evaluate(x,p0,y,backend=backend)\\n    for row in rows:\\n        pz = row.pop(\\\"params\\\")[H.RATES.index(0.)]\\n        r = row.pop(\\\"norm\\\")\\n        checks.append(maxerr(backend.forward(pz,mc,sc,0.,r)-backend.forward(pz,m[te],s[te],0.,r)))\\n    if not np.isfinite(checks).all() or max(checks)>1e-10:\\n        raise ValueError(\\\"counterfactual mismatch\\\")\\n    return dict(seed=seed,rates=H.RATES,task_order=[\\\"pool\\\",\\\"contrast\\\"],ols_order=[\\\"mean\\\",\\\"pool\\\",\\\"last\\\",\\\"joint\\\"],checks=checks,rows=rows)\\n\\n\\ndef historical_smoke():\\n    out = json.dumps(report(27239,(27239,)),allow_nan=False,separators=(\\\",\\\",\\\":\\\"))\\n    if len(out.encode(\\\"utf-8\\\"))+1>3500:\\n        raise ValueError(\\\"stdout budget exceeded\\\")\\n    return out\\n\",\"lx_matched_cues\",'exec'),m.__dict__)\nm=types.ModuleType(\"lx_softsign\");sys.modules[\"lx_softsign\"]=m\nexec(compile(\"\\\"\\\"\\\"Softsign activation variant of the pinned residual branch.\\\"\\\"\\\"\\nimport numpy as np\\n\\n\\ndef phi(z):\\n    return z/(1+np.abs(z))\\n\\n\\ndef phi_prime(z):\\n    return (1+np.abs(z))**-2\\n\\n\\ndef forward(p,m,s,alpha,r):\\n    u=phi(m@p[:64].reshape(8,8)+p[64:72])\\n    return (u/r+alpha*s)@p[72:80]+p[80]\\n\\n\\ndef gradient(p,m,s,y,alpha,r):\\n    z=m@p[:64].reshape(8,8)+p[64:72]\\n    u=phi(z)\\n    h=u/r+alpha*s\\n    e=h@p[72:80]+p[80]-y\\n    d=(2/len(y))*e\\n    w=d[:,None]*p[None,72:80]*phi_prime(z)/r\\n    grad=np.concatenate(((m.T@w).ravel(),w.sum(axis=0),h.T@d,np.array([d.sum()])))\\n    return float(np.mean(e*e)),grad\\n\",\"lx_softsign\",'exec'),m.__dict__)\nm=types.ModuleType(\"lx_cue_mixture\");sys.modules[\"lx_cue_mixture\"]=m\nexec(compile(\"\\\"\\\"\\\"Historical-only wiring for intermediate matched cues.\\\"\\\"\\\"\\nimport json\\n\\nimport numpy as np\\nimport lx_matched_cues as C\\nimport lx_residual_scale_shift as H\\nimport lx_softsign as S\\n\\nANGLES = (np.pi/6, np.pi/3)\\nRATES = (0., .25, 1., 2.)\\nNULL_TAG = 0x4D495831\\n\\n\\ndef labels(x, noise):\\n    p, c = C.targets(x, np.zeros_like(noise))\\n    return np.stack([np.cos(t)*p + np.sin(t)*c + noise for t in ANGLES])\\n\\n\\ndef null_labels(y, seed):\\n    out = y.copy()\\n    permutations = []\\n    for sid, sl in enumerate(C.SPLITS):\\n        i = np.arange(len(y))[sl]\\n        rng = np.random.Generator(np.random.PCG64(np.random.SeedSequence([seed, NULL_TAG, sid])))\\n        j = rng.permutation(i)\\n        out[i] = y[j]\\n        permutations.append(j)\\n    return out, permutations\\n\\n\\ndef policies(row, map_i):\\n    val, test = row[\\\"valid\\\"], row[\\\"test\\\"]\\n    endpoints = min((0,3), key=val.__getitem__)\\n    full = min(range(4), key=val.__getitem__)\\n    if row[\\\"selected\\\"] != RATES[full]:\\n        raise ValueError(\\\"selection mismatch\\\")\\n    return dict(valid=val,test=test,ols=row[\\\"ols\\\"],choice=[map_i,endpoints,full])\\n\\n\\ndef report(seed, allowlist):\\n    if type(seed) is not int or seed not in allowlist:\\n        raise ValueError(\\\"unregistered seed\\\")\\n    if tuple(H.RATES) != RATES:\\n        raise ValueError(\\\"rate grid changed\\\")\\n    x,_,_,_,noises,p0 = H.inputs(seed)\\n    y = labels(x,noises[0])\\n    null,_ = null_labels(y[0],seed)\\n    a,b,n = C.evaluate(x,p0,np.vstack((y,null)),backend=S)\\n    nfull = min(range(4),key=n[\\\"valid\\\"].__getitem__)\\n    if n[\\\"selected\\\"] != RATES[nfull]:\\n        raise ValueError(\\\"null selection mismatch\\\")\\n    return dict(seed=seed,angles=[\\\"pi/6\\\",\\\"pi/3\\\"],rates=RATES,\\n                policy_order=[\\\"nearest\\\",\\\"endpoint_validation\\\",\\\"full_validation\\\"],\\n                choice_is_rate_index=True,ols_order=[\\\"mean\\\",\\\"pool\\\",\\\"last\\\",\\\"joint\\\"],\\n                rows=[policies(a,0),policies(b,3)],\\n                null=dict(angle=\\\"pi/6\\\",valid=n[\\\"valid\\\"],test=n[\\\"test\\\"],mean_ols=n[\\\"ols\\\"][0],full=nfull))\\n\\n\\ndef historical_smoke():\\n    out = json.dumps(report(27239,(27239,)),allow_nan=False,separators=(\\\",\\\",\\\":\\\"))\\n    if len(out.encode(\\\"utf-8\\\"))+1 > 3500:\\n        raise ValueError(\\\"stdout budget exceeded\\\")\\n    return out\\n\",\"lx_cue_mixture\",'exec'),m.__dict__)\nprint(m.historical_smoke())\n",
+  "stop_observed": true,
+  "exit_code": 0,
+  "stdout_bytes": 1003,
+  "stdout_truncated": false,
+  "fuel": 123234778,
+  "unit_tests": 4,
+  "local_max_abs_difference": 6.661338147750939e-16,
+  "observation": {
+    "seed": 27239,
+    "angles": [
+      "pi/6",
+      "pi/3"
+    ],
+    "rates": [
+      0,
+      0.25,
+      1,
+      2
+    ],
+    "policy_order": [
+      "nearest",
+      "endpoint_validation",
+      "full_validation"
+    ],
+    "choice_is_rate_index": true,
+    "ols_order": [
+      "mean",
+      "pool",
+      "last",
+      "joint"
+    ],
+    "rows": [
+      {
+        "valid": [
+          0.25925788544027123,
+          0.30291338027553794,
+          0.2449634548106356,
+          0.3456183970480946
+        ],
+        "test": [
+          0.2568015644121429,
+          0.26295329764288433,
+          0.329541280083694,
+          0.6186519573377929
+        ],
+        "ols": [
+          1.1936837806895002,
+          0.2335593925110627,
+          1.2782888193352817,
+          0.009217612961244579
+        ],
+        "choice": [
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "valid": [
+          0.7579612329284025,
+          0.7489489867265038,
+          0.10035082864370384,
+          0.06926424249715876
+        ],
+        "test": [
+          0.7536451370785128,
+          0.6533311585847303,
+          0.1029360878182375,
+          0.13346240464523162
+        ],
+        "ols": [
+          1.0511759701780474,
+          0.7052200587072824,
+          0.8436014158881557,
+          0.009217612961244577
+        ],
+        "choice": [
+          3,
+          3,
+          3
+        ]
+      }
+    ],
+    "null": {
+      "angle": "pi/6",
+      "valid": [
+        1.0604920603419163,
+        1.0138308653443735,
+        0.9927351870245475,
+        1.0310998618253626
+      ],
+      "test": [
+        1.5178997662042082,
+        1.5311762993309974,
+        1.474601160641466,
+        1.389484457393042
+      ],
+      "mean_ols": 1.1936837806895002,
+      "full": 2
+    }
+  }
+}
