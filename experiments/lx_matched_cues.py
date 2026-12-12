@@ -14,11 +14,11 @@ def targets(x, noise):
     return np.stack((np.sqrt(6)*m, (p-l)/np.sqrt(6/5))) + noise
 
 
-def fit_one(m, s, y, p0, r, alpha):
+def fit_one(m, s, y, p0, r, alpha, *, backend=H):
     p = p0.copy()
     tr = H.TRAIN
     for _ in range(40):
-        _, g = H.gradient(p, m[tr], s[tr], y[tr], alpha, r)
+        _, g = backend.gradient(p, m[tr], s[tr], y[tr], alpha, r)
         p -= .03*g
     if not np.isfinite(p).all():
         raise ValueError("nonfinite fitted model")
@@ -38,16 +38,17 @@ def ols_scores(m, s, y):
     return out
 
 
-def evaluate(x, p0, y):
+def evaluate(x, p0, y, *, backend=H):
     tr, va, te = SPLITS
     m, s = x.mean(axis=1), x[:,-1]
-    r = max(1e-6,float(np.sqrt(np.mean(np.tanh(m[tr]@p0[:64].reshape(8,8)+p0[64:72])**2))))
+    phi = np.tanh if backend is H else backend.phi
+    r = max(1e-6,float(np.sqrt(np.mean(phi(m[tr]@p0[:64].reshape(8,8)+p0[64:72])**2))))
     rows = []
     for yy in y:
-        ps = [fit_one(m,s,yy,p0,r,a) for a in H.RATES]
-        val = [H.mse(H.forward(p,m[va],s[va],a,r)-yy[va]) for p,a in zip(ps,H.RATES)]
+        ps = [fit_one(m,s,yy,p0,r,a,backend=backend) for a in H.RATES]
+        val = [H.mse(backend.forward(p,m[va],s[va],a,r)-yy[va]) for p,a in zip(ps,H.RATES)]
         selected = int(np.argmin(val))
-        test = [H.mse(H.forward(p,m[te],s[te],a,r)-yy[te]) for p,a in zip(ps,H.RATES)]
+        test = [H.mse(backend.forward(p,m[te],s[te],a,r)-yy[te]) for p,a in zip(ps,H.RATES)]
         ols = ols_scores(m,s,yy)
         if not np.isfinite(val+test+ols).all():
             raise ValueError("nonfinite evaluation")
@@ -55,7 +56,7 @@ def evaluate(x, p0, y):
     return rows
 
 
-def report(seed, allowlist):
+def report(seed, allowlist, *, backend=H):
     if type(seed) is not int or seed not in allowlist:
         raise ValueError("unregistered seed")
     x,_,_,_,noises,p0 = H.inputs(seed)
@@ -72,11 +73,11 @@ def report(seed, allowlist):
     def maxerr(v):
         return float(np.max(np.abs(v)))
     checks = [maxerr(mc-m[te]),maxerr(yc[0]-y[0,te]),maxerr(yc[1]-y[1,te]+6*delta/(5*np.sqrt(6/5)))]
-    rows = evaluate(x,p0,y)
+    rows = evaluate(x,p0,y,backend=backend)
     for row in rows:
         pz = row.pop("params")[H.RATES.index(0.)]
         r = row.pop("norm")
-        checks.append(maxerr(H.forward(pz,mc,sc,0.,r)-H.forward(pz,m[te],s[te],0.,r)))
+        checks.append(maxerr(backend.forward(pz,mc,sc,0.,r)-backend.forward(pz,m[te],s[te],0.,r)))
     if not np.isfinite(checks).all() or max(checks)>1e-10:
         raise ValueError("counterfactual mismatch")
     return dict(seed=seed,rates=H.RATES,task_order=["pool","contrast"],ols_order=["mean","pool","last","joint"],checks=checks,rows=rows)
