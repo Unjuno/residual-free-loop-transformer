@@ -1,0 +1,69 @@
+{
+  "schema": "rflt.matched-cues-registration/v1",
+  "harness_commit": "7f2c9c31f87c5e624255ef4e042afc7e12bd65d2",
+  "analysis_design_commit": "a23532664a9f4827015d97dfe06bc0f359795e36",
+  "runtime_build": "a8db995fed08c4f0b9e81fa763e44b929080354c929ce404053160c78712caaf",
+  "fresh_seeds_ordered": [
+    29159,
+    29173,
+    29179,
+    29183,
+    29191,
+    29201,
+    29207,
+    29209
+  ],
+  "seed_disjointness": {
+    "audited_public_commits": [
+      "e54b2be",
+      "eed03aed",
+      "af3338d",
+      "0b84d8a",
+      "fa241eef",
+      "2e2bcb0",
+      "5b2d3c2",
+      "bd9e5e62",
+      "7f2c9c31"
+    ],
+    "previous_distinct_seeds": 31,
+    "overlap": [],
+    "old_wiring_seed_excluded": 27239,
+    "uncommitted_history_audited": false
+  },
+  "scope": "Two fixed synthetic regression tasks; no fresh outcomes observed before registration, no claims about other architectures or causal dose.",
+  "split_sizes": [
+    64,
+    32,
+    64
+  ],
+  "architecture": "pooled_mlp",
+  "task_order": [
+    "pool",
+    "contrast"
+  ],
+  "mse_scale": "Raw MSE on prespecified unit-variance noiseless signal scale",
+  "rate_order": [
+    0,
+    0.25,
+    1,
+    2
+  ],
+  "per_rate_updates": 40,
+  "decision": {
+    "primary": "For each of fixed1 and fixed2 independently, per seed average across the two paired tasks of (test MSE of validation-selected alpha minus test MSE at that fixed alpha).",
+    "selection_advantage": "Both comparison means <= -0.01; at least 5/8 negative beyond 1e-6 in each; at least 3/8 seeds choose different rates across the two tasks; learnability gate passes on both.",
+    "tie_tolerance": 0.000001,
+    "learnability": "For each task, at least 5/8 seeds have selected test MSE at least 0.05 below the pre-fit train-mean predictor; failure withholds selection claims.",
+    "reports": "Return every seed's task MSE, rates, baseline scores, signs and means for both comparisons, number of differing rates and per-task fixed1-minus-fixed2. Report inconclusive when selection gate fails; no equivalence by null result."
+  },
+  "receipt": {
+    "one_new_job_per_seed": true,
+    "serial": true,
+    "source_cap_bytes": 16384,
+    "stdout_cap_bytes": 3500,
+    "fuel_exclusive_cap": 325000000,
+    "complete_observed_stop": true,
+    "no_retry_on_ambiguity": true,
+    "all_registered_seeds_must_finish": true
+  }
+}
