@@ -1,0 +1,29 @@
+{
+  "scope": "Smoke only; alpha=1, seed 191, mixture. No validation/held-out performance is claimed.",
+  "protocol": "c4c1bae03e2b7a411be953e0426306f3dc4a67cb",
+  "source_sha256": "7c5ebf25dcf72038b8038fb4e07e8b732986d6e760f5bd4d48a9ef47cfb47350",
+  "runtime_build": "a8db995fed08c4f0b9e81fa763e44b929080354c929ce404053160c78712caaf",
+  "fuel": 119714300,
+  "stop_observed": true,
+  "observations": {
+    "gradient_full_vector": true,
+    "alpha_zero_checks": true,
+    "deterministic_repeat": true,
+    "trainable_scalars": 81,
+    "smoke_seed": 191,
+    "training_only": {
+      "pooled_mlp": {
+        "train_start": 0.8582234764198862,
+        "train_end": 0.034302982924740474
+      },
+      "causal_conv": {
+        "train_start": 1.0414144156337346,
+        "train_end": 0.04432628320939062
+      },
+      "causal_attention": {
+        "train_start": 0.6371115111802821,
+        "train_end": 0.038614527098348866
+      }
+    }
+  }
+}
