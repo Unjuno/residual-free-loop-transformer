@@ -1,0 +1,14 @@
+{
+  "seed": 191,
+  "scope": "compatibility only, excluded from replication",
+  "code_commit": "2421d42bf61e730bd7ff6d1660a98dbde65aa0ac",
+  "runtime_build": "a8db995fed08c4f0b9e81fa763e44b929080354c929ce404053160c78712caaf",
+  "source_sha256": "988ee4f63a9431ad16f9356009d651c893088bfc85be04e0dc1f74ae6d81388e",
+  "source_bytes": 9401,
+  "fuel": 219271844,
+  "stdout_bytes": 1770,
+  "truncated": false,
+  "stop_observed": true,
+  "exit_code": 0,
+  "comparison": "exact stdout match with the previous L1 receipt; same-model negative control passed"
+}
