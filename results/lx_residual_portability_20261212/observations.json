@@ -1,0 +1,127 @@
+{
+  "protocol_commit": "5d8fde8a7d80b147f8e38bdfd95840018a5fce19",
+  "source_sha256": "a63af9035e368e9847ce4f9400c0f10ba80f9757e83a833c176d32180ebf0b1f",
+  "runtime_build": "a8db995fed08c4f0b9e81fa763e44b929080354c929ce404053160c78712caaf",
+  "fuel_used": 112747815,
+  "observed_stop": true,
+  "observations": {
+    "12": {
+      "prefix": {
+        "attention": {
+          "alpha": 0,
+          "mse": 0.074948,
+          "no_skip": 0.074948,
+          "standard": 0.19657,
+          "transfer": 0.123587,
+          "transfer_alpha": 0.5
+        },
+        "mlp": {
+          "alpha": 0.5,
+          "mse": 0.195439,
+          "no_skip": 0.173473,
+          "standard": 0.194012,
+          "transfer": 0.173473,
+          "transfer_alpha": 0
+        }
+      },
+      "shuffled": {
+        "attention": {
+          "alpha": 2,
+          "mse": 0.15166,
+          "no_skip": 0.17233,
+          "standard": 0.158948,
+          "transfer": 0.15166,
+          "transfer_alpha": 2
+        },
+        "mlp": {
+          "alpha": 2,
+          "mse": 0.157883,
+          "no_skip": 0.171271,
+          "standard": 0.169672,
+          "transfer": 0.157883,
+          "transfer_alpha": 2
+        }
+      },
+      "skip": {
+        "attention": {
+          "alpha": 2,
+          "mse": 0.180016,
+          "no_skip": 1.022805,
+          "standard": 0.350762,
+          "transfer": 0.180016,
+          "transfer_alpha": 2
+        },
+        "mlp": {
+          "alpha": 2,
+          "mse": 0.028406,
+          "no_skip": 0.291217,
+          "standard": 0.072063,
+          "transfer": 0.028406,
+          "transfer_alpha": 2
+        }
+      }
+    },
+    "71": {
+      "prefix": {
+        "attention": {
+          "alpha": 0,
+          "mse": 0.089784,
+          "no_skip": 0.089784,
+          "standard": 0.0774,
+          "transfer": 0.0774,
+          "transfer_alpha": 1
+        },
+        "mlp": {
+          "alpha": 1,
+          "mse": 0.084605,
+          "no_skip": 0.09645,
+          "standard": 0.084605,
+          "transfer": 0.09645,
+          "transfer_alpha": 0
+        }
+      },
+      "shuffled": {
+        "attention": {
+          "alpha": 2,
+          "mse": 0.061209,
+          "no_skip": 0.090993,
+          "standard": 0.057161,
+          "transfer": 0.061928,
+          "transfer_alpha": 0.5
+        },
+        "mlp": {
+          "alpha": 0.5,
+          "mse": 0.05674,
+          "no_skip": 0.052819,
+          "standard": 0.054722,
+          "transfer": 0.054886,
+          "transfer_alpha": 2
+        }
+      },
+      "skip": {
+        "attention": {
+          "alpha": 2,
+          "mse": 0.127525,
+          "no_skip": 0.682643,
+          "standard": 0.377356,
+          "transfer": 0.127525,
+          "transfer_alpha": 2
+        },
+        "mlp": {
+          "alpha": 2,
+          "mse": 0.019256,
+          "no_skip": 0.188089,
+          "standard": 0.04474,
+          "transfer": 0.019256,
+          "transfer_alpha": 2
+        }
+      }
+    }
+  },
+  "interpretation": [
+    "Synthetic frozen representations; only ridge head fitted. Two fixed seeds are a smoke test, not a generalization result.",
+    "Prefix task: validation selects alpha=0 for attention and alpha=0.5/1 for token MLP. Transferring MLP alpha to attention worsens held-out error in one seed and improves it in the other. No shared optimum is established.",
+    "Skip-only positive control: alpha=2 was selected for both architectures and seeds, beating alpha=0. Alpha=2 is the grid boundary, not an estimated unconstrained optimum.",
+    "Shuffled controls may vary in small samples; no significance claim and no JRGO claim."
+  ]
+}
