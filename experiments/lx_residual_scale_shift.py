@@ -50,6 +50,10 @@ def mse(residual):
 def evaluate(seed, tasks=TASKS):
     if seed not in SEEDS:
         raise ValueError("seed not preregistered")
+    return _evaluate(seed, tasks)
+
+
+def _evaluate(seed, tasks, *, diagnostic=None):
     x, wq, wk, targets, noises, p0 = inputs(seed)
     ms, skip = mixers(x, wq, wk), x[:, -1]
     norms = [max(1e-6, float(np.sqrt(np.mean(np.tanh(m[TRAIN] @ p0[:64].reshape(8, 8) +
@@ -78,6 +82,8 @@ def evaluate(seed, tasks=TASKS):
                     p -= .03*g
                 if not np.all(np.isfinite(p)):
                     raise ValueError("nonfinite fit")
+                if diagnostic is not None and task == "mix" and a == 0 and alpha == 1.:
+                    diagnostic(p, m[TRAIN], skip[TRAIN], r)
                 val[a,b] = mse(forward(p,m[VAL],skip[VAL],alpha,r) - y[VAL])
                 for k,(mm,ss,yy) in enumerate(regimes):
                     error[a,b,k] = mse(forward(p,mm[a],ss,alpha,r) - yy[i])
