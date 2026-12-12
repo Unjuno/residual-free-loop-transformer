@@ -1,0 +1,138 @@
+{
+  "protocol_commit": "ab412c0dc76dd9abafbc2b93a5015f0ae78ba948",
+  "source_sha256": "d26239cee577f47aa577a9b42717a047a33e1bb493d221a8c37a96561bba921c",
+  "runtime_build": "a8db995fed08c4f0b9e81fa763e44b929080354c929ce404053160c78712caaf",
+  "fuel": 114172587,
+  "stop_observed": true,
+  "design": "Frozen pooled MLP vs frozen causal attention; train/validation/test = 48/24/24; fixed seed, train-only RMS/feature transforms, validation-only selection.",
+  "observations": {
+    "columns": [
+      "selected_rate",
+      "transfer_rate",
+      "fixed_0_nmse",
+      "fixed_1_nmse",
+      "selected_nmse",
+      "transfer_nmse",
+      "equal_ratio_max_delta"
+    ],
+    "seeds": {
+      "17": {
+        "prefix/attention": [
+          0,
+          0,
+          0.5445243,
+          1.1839326,
+          0.5445243,
+          0.5445243,
+          0
+        ],
+        "prefix/mlp": [
+          0,
+          0,
+          0.8707225,
+          1.3372171,
+          0.8707225,
+          0.8707225,
+          0
+        ],
+        "shuffle_control/attention": [
+          0.5,
+          2,
+          1.6031535,
+          1.6002572,
+          1.5597935,
+          1.6112927,
+          0
+        ],
+        "shuffle_control/mlp": [
+          2,
+          0.5,
+          1.4760107,
+          1.3283116,
+          1.3606751,
+          1.3709985,
+          0
+        ],
+        "skip_control/attention": [
+          2,
+          2,
+          0.730483,
+          0.1929295,
+          0.0968368,
+          0.0968368,
+          0
+        ],
+        "skip_control/mlp": [
+          2,
+          2,
+          0.7274847,
+          0.3145271,
+          0.1447896,
+          0.1447896,
+          0
+        ]
+      },
+      "29": {
+        "prefix/attention": [
+          0,
+          0,
+          0.7066159,
+          1.2372368,
+          0.7066159,
+          0.7066159,
+          0
+        ],
+        "prefix/mlp": [
+          0,
+          0,
+          0.4775707,
+          0.8903732,
+          0.4775707,
+          0.4775707,
+          0
+        ],
+        "shuffle_control/attention": [
+          0,
+          0,
+          1.3878503,
+          1.3512301,
+          1.3878503,
+          1.3878503,
+          0
+        ],
+        "shuffle_control/mlp": [
+          0,
+          0,
+          1.4260773,
+          1.5037795,
+          1.4260773,
+          1.4260773,
+          0
+        ],
+        "skip_control/attention": [
+          2,
+          2,
+          0.4812218,
+          0.137169,
+          0.080556,
+          0.080556,
+          0
+        ],
+        "skip_control/mlp": [
+          2,
+          2,
+          0.7980043,
+          0.3711087,
+          0.1536345,
+          0.1536345,
+          0
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Equal-ratio invariance follows from positive common scaling before standardization; it is a check of this test's parameterization, not a property of all neural optimizers or architectures.",
+    "Both mixers chose zero on prefix and grid endpoint two on skip-only in each seed. That supports target dependence for this setup; it does not establish a transferable nontrivial optimum, or performance on end-to-end training.",
+    "Shuffled-control changes are mixed; two seeds are not an estimate of significance. The separate branches see all tokens but have different pooling mechanisms."
+  ]
+}
