@@ -1,0 +1,54 @@
+{
+  "schema": "rflt.softsign-transfer-registration/v1",
+  "design_commit": "1949d07deb35b9e20491d6323e31a9c940692a15",
+  "harness_commit": "06e1dce93c1726cac80a711e593508a8f6349688",
+  "runtime_build": "a8db995fed08c4f0b9e81fa763e44b929080354c929ce404053160c78712caaf",
+  "fresh_seeds_ordered": [
+    30307,
+    30313,
+    30319,
+    30323,
+    30341,
+    30347,
+    30367,
+    30389
+  ],
+  "published_prior_seeds_checked": 39,
+  "overlap": [],
+  "excluded_historical_seed": 27239,
+  "task_order": [
+    "pool",
+    "contrast"
+  ],
+  "rate_order": [
+    0,
+    0.25,
+    1,
+    2
+  ],
+  "transfer_alpha": [
+    0,
+    2
+  ],
+  "baseline_fixed_alphas": [
+    1,
+    2
+  ],
+  "preselection": "Use validation minimum with first index for ties. Reported selected is a coefficient, map back to rate index.",
+  "decision": {
+    "learnability": "Each task requires target-selected test MSE lower than train-mean prediction MSE by >=0.05 in >=5/8 seeds.",
+    "regret": "Per seed and task, test MSE of transferred alpha minus that of target-branch validation-selected alpha. Flag material failure only after learnability if task mean >0.01 and >=5/8 regrets >1e-6 on either task. Low observed regret only if both task means <=0.01 and <=2/8 per task with regret >0.01; otherwise inconclusive.",
+    "practical_utility": "Also report two-task average map-minus-fixed1 and map-minus-fixed2 across seeds. Useful against these specific fixed policies only if both means <=-0.01 and >=5/8 negative beyond 1e-6 for both, with learnability passed.",
+    "disagreement": "On each task, count rates different from the map. Zero is structural matching on this batch; one or two gives low variation; three or more is an actual comparison. No equivalence test or proof. No interior optimum claimed at grid ceiling 2."
+  },
+  "diagnostic_controls": {
+    "max_counterfactual_absolute_error": 1e-10,
+    "require_complete_finite_results": true,
+    "source_bytes_max": 16384,
+    "stdout_bytes_max": 3500,
+    "fuel_exclusive_cap": 325000000,
+    "each_seed_one_serial_job": true,
+    "no_retry_on_ambiguity": true
+  },
+  "scope": "Single softsign variant with unchanged features, shared readout and fitting budget. No new outcomes accessed at registration; no general or causal claim; cannot separate changed optimization dynamics from capacity."
+}
